@@ -1,0 +1,39 @@
+titel: "Das erste Gespräch"
+kurz: "Einfach drauflos fragen – wie bei einem Menschen."
+dauer: 6
+text: |
+  Jetzt wird es spannend: Sie stellen ChatGPT Ihre erste Frage.
+
+  ## So einfach geht's
+  Unten in der App ist ein **Eingabefeld**. Tippen Sie hinein, schreiben Sie Ihre Frage und tippen Sie auf den **Pfeil** daneben. Nach ein paar Sekunden erscheint die Antwort.
+
+  ## Ganz normal schreiben
+  Sie müssen keine besonderen Befehle lernen. Schreiben Sie so, wie Sie einen Menschen fragen würden – gerne mit „Bitte“, aber das ist kein Muss. Tippfehler sind kein Problem, ChatGPT versteht Sie trotzdem.
+
+  ## Nachfragen ist erwünscht
+  Das Besondere: Sie können **nachhaken**. ChatGPT merkt sich, worüber Sie gerade sprechen. Ist die Antwort zu lang, schreiben Sie einfach „Bitte kürzer“. Ist etwas unklar, schreiben Sie „Was meinst du mit …?“. ChatGPT duzt übrigens meistens – Sie dürfen es auch duzen.
+
+  ## Ein neues Thema beginnen
+  Wenn Sie über etwas ganz anderes sprechen wollen, starten Sie am besten ein **neues Gespräch**. Dafür gibt es oben ein Symbol mit einem Stift auf einem Blatt. Ihre alten Gespräche finden Sie über das Menü oben links wieder.
+merksatz: "Fragen Sie ChatGPT so, wie Sie einen Menschen fragen würden – und haken Sie ruhig nach."
+uebung:
+  schritte:
+    - "Öffnen Sie die ChatGPT-App."
+    - "Kopieren Sie die Frage unten und setzen Sie sie ins Eingabefeld ein – oder tippen Sie selbst etwas."
+    - "Tippen Sie auf den Pfeil und lesen Sie die Antwort."
+    - "Schreiben Sie danach: „Das war mir zu lang, bitte in drei Sätzen.“"
+  frage: "Ich bin 70 Jahre alt und probiere dich zum ersten Mal aus. Erkläre mir in einfachen Worten, wobei du mir im Alltag helfen kannst. Nenne fünf Beispiele."
+quiz:
+  - frage: "Die Antwort ist Ihnen zu lang. Was tun Sie?"
+    antworten:
+      - "Die App löschen und neu installieren"
+      - "Einfach schreiben: „Bitte kürzer“"
+      - "Gar nichts, man muss mit der Antwort leben"
+    richtig: 2
+    erklaerung: "Sie können jederzeit nachhaken. ChatGPT passt die Antwort an Ihre Wünsche an."
+  - frage: "Müssen Sie besondere Befehle lernen?"
+    antworten:
+      - "Ja, eine eigene Computersprache"
+      - "Nein, ganz normale Sprache genügt"
+    richtig: 2
+    erklaerung: "Genau das ist das Neue an ChatGPT: Sie schreiben oder sprechen ganz normal."

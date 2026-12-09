@@ -1,0 +1,41 @@
+titel: "ChatGPT auf das iPhone holen"
+kurz: "Die richtige App finden, installieren und anmelden."
+dauer: 8
+text: |
+  In dieser Lektion holen Sie sich ChatGPT auf Ihr iPhone. Das dauert nur ein paar Minuten und ist kostenlos.
+
+  ## Achtung, Nachahmer!
+  Im App Store gibt es viele Apps mit ähnlichen Namen, die Geld verlangen oder Werbung zeigen. Die echte App heißt **„ChatGPT“** und der Anbieter ist **„OpenAI“**. Achten Sie genau darauf.
+
+  ## Kostet das etwas?
+  Die **kostenlose Version reicht für diesen Kurs völlig aus**. Es gibt auch ein Bezahl-Abo. Das brauchen Sie nicht – lassen Sie sich nicht drängen, wenn die App es Ihnen anbietet. Ein „Später“ oder das kleine „X“ genügt.
+
+  ## Anmelden
+  Damit ChatGPT Ihre Gespräche speichern kann, legen Sie ein Konto an. Am einfachsten geht das mit **„Mit Apple fortfahren“**: Dann nutzt die App Ihre Apple-ID, und Sie brauchen sich kein neues Passwort zu merken.
+
+  ## Wenn etwas anders aussieht
+  Apps werden regelmäßig verändert. Wenn ein Knopf anders heißt oder woanders sitzt als hier beschrieben: keine Sorge. Schauen Sie in Ruhe, was am ehesten passt – kaputt machen können Sie nichts. Und im Zweifel einfach nachfragen.
+merksatz: "Die echte App heißt „ChatGPT“ vom Anbieter „OpenAI“. Die kostenlose Version genügt."
+uebung:
+  titel: "So geht's Schritt für Schritt"
+  schritte:
+    - "Öffnen Sie den App Store (das blaue Symbol mit dem „A“)."
+    - "Tippen Sie unten rechts auf die Lupe und geben Sie „ChatGPT“ ein."
+    - "Prüfen Sie: Unter dem Namen steht „OpenAI“. Tippen Sie dann auf „Laden“ und bestätigen Sie wie gewohnt."
+    - "Öffnen Sie die App und tippen Sie auf „Mit Apple fortfahren“. Folgen Sie den Hinweisen."
+    - "Wenn die App ein Abo anbietet: ablehnen bzw. schließen."
+    - "Fertig, wenn Sie unten ein Eingabefeld sehen, in dem etwas steht wie „Frag irgendwas“."
+quiz:
+  - frage: "Woran erkennen Sie die echte ChatGPT-App im App Store?"
+    antworten:
+      - "An den meisten Sternen"
+      - "Am Anbieter „OpenAI“ unter dem Namen"
+      - "Daran, dass sie Geld kostet"
+    richtig: 2
+    erklaerung: "Es gibt viele Nachahmer. Die echte App kommt von OpenAI – das steht direkt unter dem App-Namen."
+  - frage: "Brauchen Sie für diesen Kurs das Bezahl-Abo?"
+    antworten:
+      - "Ja, sonst funktioniert nichts."
+      - "Nein, die kostenlose Version reicht."
+    richtig: 2
+    erklaerung: "Alle Übungen funktionieren mit der kostenlosen Version. Das Abo-Angebot dürfen Sie getrost wegklicken."

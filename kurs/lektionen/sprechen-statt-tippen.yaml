@@ -1,0 +1,41 @@
+titel: "Sprechen statt tippen"
+kurz: "Mit ChatGPT reden wie am Telefon."
+dauer: 6
+text: |
+  Tippen auf dem kleinen iPhone-Bildschirm ist mühsam. Die gute Nachricht: Sie können mit ChatGPT auch **sprechen**.
+
+  ## Möglichkeit 1: Diktieren
+  Neben dem Eingabefeld sehen Sie ein kleines **Mikrofon**. Tippen Sie darauf, sprechen Sie Ihre Frage und tippen Sie danach auf das Häkchen. Ihre Worte erscheinen als Text im Eingabefeld. Sie können ihn noch prüfen und dann abschicken.
+
+  ## Möglichkeit 2: Unterhaltung mit Stimme
+  Rechts neben dem Eingabefeld gibt es ein weiteres Symbol, das wie eine **kleine Schallwelle** aussieht (mehrere senkrechte Striche). Tippen Sie darauf, startet ein richtiges **Gespräch**: Sie sprechen, ChatGPT antwortet mit einer Stimme – fast wie am Telefon. Sie können es sogar unterbrechen, wenn Ihnen etwas zu lang wird.
+
+  Beim ersten Mal fragt das iPhone, ob ChatGPT das Mikrofon benutzen darf. Tippen Sie auf **„Erlauben“**.
+
+  ## Tipps
+  - Sprechen Sie in normalem Tempo, wie mit einem Menschen. Sie müssen nicht besonders laut oder langsam sprechen.
+  - In einer ruhigen Umgebung klappt es am besten.
+  - Zum Beenden des Sprach-Gesprächs tippen Sie auf das **X** bzw. „Beenden“.
+  - Hinterher können Sie das ganze Gespräch noch einmal nachlesen.
+merksatz: "Mikrofon = Diktieren. Schallwellen-Symbol = richtiges Gespräch mit Stimme."
+uebung:
+  schritte:
+    - "Öffnen Sie ChatGPT und tippen Sie auf das Schallwellen-Symbol rechts neben dem Eingabefeld."
+    - "Erlauben Sie den Zugriff aufs Mikrofon, falls gefragt."
+    - "Sagen Sie zum Beispiel: „Ich möchte am Wochenende einen Vogelkasten mit meinen Enkeln bauen. Was brauchen wir dafür?“"
+    - "Hören Sie zu und stellen Sie eine Rückfrage, zum Beispiel: „Welches Holz eignet sich am besten?“"
+    - "Beenden Sie das Gespräch und schauen Sie sich den Text dazu an."
+quiz:
+  - frage: "Mit welchem Symbol starten Sie ein Gespräch, bei dem ChatGPT mit Stimme antwortet?"
+    antworten:
+      - "Mit dem Schallwellen-Symbol neben dem Eingabefeld"
+      - "Mit dem Lautstärke-Knopf am iPhone"
+      - "Das geht nur am Computer"
+    richtig: 1
+    erklaerung: "Das Schallwellen-Symbol startet den Sprachmodus. Das Mikrofon daneben wandelt nur Ihre Sprache in Text um."
+  - frage: "Was antworten Sie, wenn das iPhone fragt, ob ChatGPT das Mikrofon benutzen darf?"
+    antworten:
+      - "„Nicht erlauben“ – sonst ist das iPhone kaputt"
+      - "„Erlauben“ – sonst kann ChatGPT Sie nicht hören"
+    richtig: 2
+    erklaerung: "Ohne Ihre Erlaubnis kann ChatGPT nicht hören, was Sie sagen. Sie können die Erlaubnis in den Einstellungen jederzeit zurücknehmen."

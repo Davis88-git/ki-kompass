@@ -1,0 +1,45 @@
+titel: "Gut fragen – bessere Antworten"
+kurz: "Mit drei einfachen Kniffen bekommen Sie viel bessere Ergebnisse."
+dauer: 7
+text: |
+  ChatGPT ist wie ein neuer Mitarbeiter: Je besser Sie einen Auftrag beschreiben, desto besser das Ergebnis. Als früherer Berater kennen Sie das – ein gutes Briefing ist die halbe Miete.
+
+  ## Kniff 1: Sagen Sie, wer Sie sind
+  „Ich bin 70, kein Computerexperte und möchte …“ – schon passt ChatGPT seine Sprache an und lässt Fachchinesisch weg.
+
+  ## Kniff 2: Sagen Sie, was Sie genau wollen
+  Statt „Erzähl mir was über Rasen“ lieber: „Mein Rasen hat braune Flecken. Woran kann das liegen, und was kann ich im Herbst dagegen tun?“
+
+  ## Kniff 3: Sagen Sie, wie die Antwort aussehen soll
+  - „Bitte in fünf kurzen Punkten.“
+  - „Bitte so, dass es ein Zehnjähriger versteht.“
+  - „Bitte als Tabelle.“
+  - „Bitte nur auf Deutsch und ohne englische Begriffe.“
+
+  ## Und dann: weiterfeilen
+  Die erste Antwort ist selten perfekt. Sagen Sie, was Ihnen fehlt: „Gut, aber ausführlicher zu Punkt 3.“ oder „Das kenne ich schon, gibt es noch andere Ideen?“
+
+  ## Ein Vorher-Nachher-Beispiel
+  - Vorher: „Geschenk Enkel“
+  - Nachher: „Mein Enkel wird 8 und interessiert sich für Dinosaurier und Werkzeug. Schlage mir fünf Geschenkideen bis 30 Euro vor, die man nicht mit dem Handy spielt.“
+merksatz: "Wer bin ich? Was will ich? Wie soll die Antwort aussehen? – Je genauer der Auftrag, desto besser das Ergebnis."
+uebung:
+  schritte:
+    - "Kopieren Sie die Frage unten und setzen Sie sie in ChatGPT ein."
+    - "Passen Sie sie vorher ruhig an Ihr echtes Problem an."
+    - "Feilen Sie danach an der Antwort: Bitten Sie um eine kürzere oder ausführlichere Fassung."
+  frage: "Ich bin 70 Jahre alt und handwerklich geschickt, aber kein Elektriker. Eine Steckdose in meiner Werkstatt funktioniert nicht mehr. Welche einfachen und sicheren Dinge kann ich selbst prüfen, und ab wann sollte ich einen Elektriker rufen? Bitte in kurzen Punkten."
+quiz:
+  - frage: "Welche Frage bringt vermutlich die bessere Antwort?"
+    antworten:
+      - "„Urlaub“"
+      - "„Wir sind zwei Rentner und suchen für Mai einen ruhigen Urlaub an der Ostsee, gut mit dem Auto erreichbar. Bitte drei Vorschläge.“"
+    richtig: 2
+    erklaerung: "Je mehr ChatGPT über Sie und Ihr Ziel weiß, desto passender wird die Antwort."
+  - frage: "Die erste Antwort passt noch nicht ganz. Was ist am sinnvollsten?"
+    antworten:
+      - "Aufgeben"
+      - "Sagen, was fehlt, und um eine Überarbeitung bitten"
+      - "Dieselbe Frage genau gleich noch einmal stellen"
+    richtig: 2
+    erklaerung: "Im Gespräch weiterfeilen ist die eigentliche Stärke von ChatGPT."

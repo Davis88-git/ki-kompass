@@ -1,0 +1,45 @@
+# Lehrplan: Reihenfolge der Module und Lektionen. Jede ID verweist auf kurs/lektionen/<id>.yaml.
+# Neue Lektion: Datei anlegen, hier eintragen, pushen. Dateien, die hier nicht stehen, gelten als Entwurf.
+titel: "Künstliche Intelligenz – verstehen und nutzen"
+untertitel: "Ein Kurs in kleinen Schritten. Ohne Fachchinesisch, ohne Englisch, in Ihrem Tempo."
+
+module:
+  - titel: "Was ist KI eigentlich?"
+    symbol: "🧭"
+    lektionen:
+      - was-ist-ki
+      - ki-im-alltag
+      - wie-chatgpt-funktioniert
+
+  - titel: "Erste Schritte mit ChatGPT"
+    symbol: "👣"
+    lektionen:
+      - chatgpt-einrichten
+      - erstes-gespraech
+      - sprechen-statt-tippen
+      - gut-fragen
+
+  - titel: "KI im Alltag"
+    symbol: "🛠️"
+    lektionen:
+      - briefe-und-texte
+      - fotos-zeigen
+      - reisen-und-uebersetzen
+      - werkstatt-und-garten
+      - mit-den-enkeln
+      - beraterwissen
+
+  - titel: "Mit Verstand und Vorsicht"
+    symbol: "🛡️"
+    lektionen:
+      - ki-irrt-sich
+      - datenschutz
+      - betrug-erkennen
+      - echt-oder-gefaelscht
+
+  - titel: "KI in der Welt"
+    symbol: "🌍"
+    lektionen:
+      - ki-und-arbeit
+      - regeln-fuer-ki
+      - wie-geht-es-weiter

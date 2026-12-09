@@ -1,0 +1,14 @@
+{% extends "base.html.j2" %}
+{% block title %}Begriffe von A bis Z · {{ site.title }}{% endblock %}
+{% block main %}
+<h1>📖 Begriffe von A bis Z</h1>
+<p class="lead">Die wichtigsten Wörter rund um KI – kurz und einfach erklärt.</p>
+<dl class="glossar">
+{% for term in terms %}
+  <div class="card term">
+    <dt>{{ term.begriff }}</dt>
+    <dd>{{ term.erklaerung }}</dd>
+  </div>
+{% endfor %}
+</dl>
+{% endblock %}

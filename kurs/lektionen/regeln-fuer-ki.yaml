@@ -1,0 +1,42 @@
+titel: "Regeln für die KI"
+kurz: "Was Europa vorschreibt und warum das für Sie wichtig ist."
+dauer: 6
+text: |
+  KI ist mächtig – und deshalb gibt es inzwischen Regeln dafür. Europa hat dabei als erste Region der Welt ein großes, umfassendes KI-Gesetz beschlossen.
+
+  ## Das KI-Gesetz der EU
+  Es heißt offiziell **„KI-Verordnung“**, oft hört man den englischen Namen **„AI Act“** (sprich: „Äi-Ai-Äkt“). Es ist 2024 in Kraft getreten und gilt **Schritt für Schritt**: Manche Teile gelten schon, andere kommen in den nächsten Jahren dazu.
+
+  ## Die Grundidee: je riskanter, desto strenger
+  - **Verboten** sind besonders gefährliche Anwendungen, zum Beispiel ein „Punktesystem“, mit dem der Staat das Verhalten seiner Bürger bewertet, oder KI, die Menschen gezielt manipuliert.
+  - **Streng geregelt** ist KI in sensiblen Bereichen, etwa bei Bewerbungen, Krediten, in der Medizin oder in Fahrzeugen. Hier muss sorgfältig geprüft und dokumentiert werden.
+  - **Transparenz:** Wer mit einem Chatbot spricht, soll das wissen. KI-erzeugte Bilder, Videos und Stimmen sollen als solche erkennbar sein.
+  - **Wenig Regeln** gibt es für harmlose Anwendungen wie Spam-Filter oder KI in Videospielen.
+
+  ## Was heißt das für Sie?
+  - Sie haben ein Recht darauf zu erfahren, wenn Sie mit einer KI und nicht mit einem Menschen sprechen.
+  - Wichtige Entscheidungen über Menschen sollen nicht blind einer Maschine überlassen werden.
+  - Trotzdem: Betrüger halten sich nicht an Gesetze. Ihre eigene Vorsicht bleibt wichtig.
+
+  ## Und der Datenschutz?
+  Daneben gilt weiterhin die **Datenschutz-Grundverordnung (DSGVO)**. Sie gibt Ihnen zum Beispiel das Recht zu erfahren, welche Daten eine Firma über Sie speichert.
+merksatz: "Europas KI-Gesetz regelt nach Risiko: Gefährliches ist verboten, Sensibles streng geprüft. Sie sollen erfahren, wenn Sie mit einer KI sprechen."
+uebung:
+  schritte:
+    - "Kopieren Sie die Frage unten in ChatGPT."
+    - "Vergleichen Sie die Antwort mit dieser Lektion: Passt das zusammen?"
+  frage: "Erkläre mir in einfachen Worten, was die KI-Verordnung der EU für mich als Rentner in Deutschland bedeutet. Was ist schon in Kraft und was kommt noch? Bitte nur Dinge, bei denen du dir sicher bist, und sag mir, wo ich das offiziell nachlesen kann."
+quiz:
+  - frage: "Nach welchem Prinzip regelt das KI-Gesetz der EU?"
+    antworten:
+      - "Alles ist verboten."
+      - "Je riskanter eine Anwendung, desto strenger die Regeln."
+      - "Es gibt gar keine Regeln."
+    richtig: 2
+    erklaerung: "Harmloses ist kaum geregelt, Sensibles streng, besonders Gefährliches verboten."
+  - frage: "Was sollen Sie laut KI-Gesetz erfahren?"
+    antworten:
+      - "Ob Sie gerade mit einem Chatbot statt mit einem Menschen sprechen"
+      - "Wie die KI programmiert wurde, Zeile für Zeile"
+    richtig: 1
+    erklaerung: "Transparenz ist ein Kernpunkt: Sie sollen wissen, wann eine KI im Spiel ist."

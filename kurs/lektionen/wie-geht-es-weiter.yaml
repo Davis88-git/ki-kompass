@@ -1,0 +1,41 @@
+titel: "Wie geht es weiter?"
+kurz: "Ein Blick nach vorn – und wie Sie am Ball bleiben."
+dauer: 5
+text: |
+  Herzlichen Glückwunsch – Sie sind bei der letzten Lektion angekommen! Sie wissen jetzt, was KI ist, wie man sie nutzt und worauf man achten muss. Damit wissen Sie mehr als viele andere.
+
+  ## Was als Nächstes kommt
+  Die Entwicklung geht schnell weiter. Ein paar Dinge, über die Sie in den Nachrichten lesen werden:
+  - **KI-Assistenten, die Aufgaben erledigen:** nicht nur antworten, sondern zum Beispiel einen Tisch reservieren oder Formulare ausfüllen. Man nennt das oft **„KI-Agenten“**.
+  - **KI im Auto:** vom Sprachassistenten bis zum Fahren ohne Fahrer, das in einigen Städten der Welt schon getestet wird.
+  - **KI in der Medizin:** bessere Früherkennung von Krankheiten, Hilfe bei der Entwicklung neuer Medikamente.
+  - **KI im Haus:** Assistenten, die mit dem Fernseher, der Heizung und dem Licht sprechen.
+
+  ## Gelassen bleiben
+  Nicht jede Neuigkeit ist eine Revolution. Vieles wird groß angekündigt und kommt später oder anders. Mit den drei Fragen aus der Lektion „Echt oder gefälscht?“ und Ihrer Lebenserfahrung können Sie Neuigkeiten gut einordnen.
+
+  ## So bleiben Sie am Ball
+  - **Jede Woche die KI-Nachrichten** hier im KI-Kompass lesen – einfach erklärt.
+  - **Ein bisschen jeden Tag:** Fragen Sie ChatGPT, wenn Ihnen im Alltag eine Frage einfällt. Übung macht den Meister.
+  - **Darüber reden:** Erzählen Sie in der Familie, was Sie ausprobiert haben. Sie werden staunen, wie viel Sie inzwischen mitreden können.
+  - **Lektionen wiederholen:** Sie können jede Lektion jederzeit wieder öffnen.
+merksatz: "Neugierig bleiben, ruhig ausprobieren, kritisch nachfragen – dann sind Sie für alles Neue gut gerüstet."
+uebung:
+  titel: "Ihre persönliche Abschlussübung"
+  schritte:
+    - "Kopieren Sie die Frage unten in ChatGPT."
+    - "Probieren Sie in der nächsten Woche mindestens einen der Vorschläge aus."
+  frage: "Ich habe gerade einen Einsteigerkurs über KI abgeschlossen. Ich bin 70, war Unternehmensberater, bin handwerklich begabt und habe sechs Enkelkinder. Schlage mir sieben kleine Ideen vor, wie ich dich in der nächsten Woche im Alltag nutzen kann – für jeden Tag eine."
+quiz:
+  - frage: "Was sind „KI-Agenten“?"
+    antworten:
+      - "KI-Assistenten, die nicht nur antworten, sondern auch Aufgaben für Sie erledigen"
+      - "Geheimagenten, die mit KI arbeiten"
+    richtig: 1
+    erklaerung: "KI-Agenten sollen zum Beispiel selbstständig Termine buchen oder Formulare ausfüllen. Das ist gerade in der Entwicklung."
+  - frage: "Wie bleiben Sie am besten am Ball?"
+    antworten:
+      - "Regelmäßig ein bisschen ausprobieren und die Wochen-Nachrichten lesen"
+      - "Alle technischen Fachbücher auf Englisch lesen"
+    richtig: 1
+    erklaerung: "Kleine, regelmäßige Schritte bringen am meisten – ganz in Ihrem Tempo."

@@ -1,0 +1,43 @@
+titel: "Fotos zeigen und fragen"
+kurz: "ChatGPT kann sehen: Pflanzen, Schilder, Bedienungsanleitungen und mehr."
+dauer: 7
+text: |
+  ChatGPT kann nicht nur lesen, sondern auch **Bilder anschauen**. Sie machen ein Foto, schicken es mit einer Frage – und bekommen eine Antwort.
+
+  ## Was man damit machen kann
+  - **Pflanze oder Pilz?** „Was ist das für eine Pflanze in meinem Garten?“ (Achtung: Bei Pilzen und Beeren **niemals** allein auf die KI verlassen!)
+  - **Werkzeug und Technik:** „Was bedeutet diese Fehlermeldung an meiner Heizung?“
+  - **Kleingedrucktes:** „Fasse mir diesen Beipackzettel in einfachen Worten zusammen.“
+  - **Speisekarte im Urlaub:** „Was ist das für ein Gericht?“
+  - **Kühlschrank:** „Was kann ich aus diesen Zutaten kochen?“
+
+  ## So geht's
+  Links neben dem Eingabefeld ist ein **Plus-Zeichen (+)**. Tippen Sie darauf. Jetzt können Sie entweder die **Kamera** wählen und ein neues Foto machen oder ein vorhandenes Bild aus Ihren **Fotos** auswählen. Schreiben Sie dann Ihre Frage dazu und schicken Sie beides ab.
+
+  Beim ersten Mal fragt das iPhone, ob ChatGPT auf Kamera oder Fotos zugreifen darf. Für diese Funktion müssen Sie das erlauben. Bei den Fotos können Sie auch nur einzelne Bilder freigeben.
+
+  ## Wichtig
+  - Fotografieren Sie **keine Ausweise, Bankkarten oder Briefe mit Kontonummern**.
+  - Bei Gesundheitsfragen ist die Antwort ein erster Hinweis – **kein Ersatz für den Arzt**.
+  - Auch hier gilt: KI kann sich irren. Bei allem, was gefährlich sein könnte (Pilze, Elektrik, Medikamente), fragen Sie zusätzlich einen Fachmann.
+merksatz: "Plus-Zeichen → Foto → Frage dazu. Bei Pilzen, Medikamenten und Elektrik entscheidet immer ein Fachmann."
+uebung:
+  schritte:
+    - "Suchen Sie sich etwas in der Nähe: eine Pflanze, ein Werkzeug oder ein Schild."
+    - "Tippen Sie in ChatGPT auf das Plus-Zeichen und dann auf „Kamera“. Machen Sie ein Foto."
+    - "Kopieren Sie die Frage unten, setzen Sie sie ein und schicken Sie alles ab."
+  frage: "Was ist auf diesem Foto zu sehen? Erkläre es mir in einfachen Worten und sag mir eine interessante Kleinigkeit dazu."
+quiz:
+  - frage: "Sie haben im Wald einen Pilz gefunden. ChatGPT sagt, er sei essbar. Was tun Sie?"
+    antworten:
+      - "Sofort in die Pfanne damit"
+      - "Nicht essen – nur ein Pilzsachverständiger kann das sicher beurteilen"
+    richtig: 2
+    erklaerung: "Pilze verwechselt selbst die beste KI. Bei allem Gefährlichen hat der Fachmann das letzte Wort."
+  - frage: "Welches Foto sollten Sie ChatGPT besser nicht schicken?"
+    antworten:
+      - "Eine Rose aus dem Garten"
+      - "Ihren Personalausweis"
+      - "Eine Speisekarte"
+    richtig: 2
+    erklaerung: "Ausweise, Bankkarten und Kontoauszüge gehören nicht in einen Chat mit einer KI."

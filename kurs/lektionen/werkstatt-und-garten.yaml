@@ -1,0 +1,44 @@
+titel: "In Werkstatt, Haus und Garten"
+kurz: "Ein Ratgeber, der rund um die Uhr Zeit für Ihre Projekte hat."
+dauer: 7
+text: |
+  Für Handwerker ist ChatGPT wie ein erfahrener Kollege, den man jederzeit anrufen kann. Er hat nicht immer recht – aber oft eine gute Idee.
+
+  ## Planen und rechnen
+  - „Ich will eine Terrasse aus Lärchenholz bauen, 4 mal 3 Meter. Wie viele Dielen und Schrauben brauche ich ungefähr?“
+  - „Welche Wandfarbe eignet sich für einen feuchten Keller?“
+  - „Wie viel Estrich brauche ich für einen Raum von 12 Quadratmetern bei 5 Zentimetern Höhe?“
+
+  Bei Rechnungen gilt: Lassen Sie sich den **Rechenweg zeigen** („Bitte zeig mir, wie du gerechnet hast“). So sehen Sie sofort, ob etwas nicht stimmt.
+
+  ## Probleme lösen
+  - Ein Foto vom tropfenden Wasserhahn: „Woran liegt das, und wie repariere ich das?“
+  - „Mein Rasenmäher springt nach dem Winter nicht an. Was kann ich der Reihe nach prüfen?“
+  - „Wann schneide ich am besten meine Apfelbäume?“
+
+  ## Schritt-für-Schritt-Anleitungen
+  ChatGPT kann eine Anleitung in kleine Schritte aufteilen. Bitten Sie zum Beispiel: „Erkläre mir nur den ersten Schritt. Wenn ich fertig bin, sage ich ‚weiter‘.“ So haben Sie in der Werkstatt immer nur das vor Augen, was gerade dran ist.
+
+  ## Sicherheit geht vor
+  Bei **Strom, Gas, Statik und Dacharbeiten** gilt: Die KI ersetzt keinen Fachbetrieb. Was eine Erlaubnis oder Abnahme braucht, bleibt Sache des Fachmanns.
+merksatz: "Lassen Sie sich Rechenwege zeigen und Anleitungen Schritt für Schritt geben. Bei Strom, Gas und Statik entscheidet der Fachbetrieb."
+uebung:
+  schritte:
+    - "Denken Sie an ein kleines Projekt, das Sie schon lange machen wollten."
+    - "Kopieren Sie die Frage unten, setzen Sie Ihr Projekt ein und schicken Sie sie ab."
+    - "Antworten Sie jeweils mit „weiter“, wenn Sie den Schritt verstanden haben."
+  frage: "Ich möchte ein einfaches Hochbeet aus Holz für meinen Garten bauen, etwa 2 Meter lang. Ich habe eine gut ausgestattete Werkstatt. Erstelle mir eine Material- und Werkzeugliste und erkläre dann nur den ersten Bauschritt. Ich sage ‚weiter‘, wenn ich bereit für den nächsten bin."
+quiz:
+  - frage: "Wie können Sie prüfen, ob ChatGPT richtig gerechnet hat?"
+    antworten:
+      - "Um den Rechenweg bitten und ihn nachvollziehen"
+      - "Gar nicht, Computer rechnen immer richtig"
+    richtig: 1
+    erklaerung: "Sprachmodelle verrechnen sich manchmal. Mit dem Rechenweg erkennen Sie Fehler schnell."
+  - frage: "Wobei ersetzt ChatGPT auf keinen Fall den Fachbetrieb?"
+    antworten:
+      - "Bei der Wahl der Gartenblumen"
+      - "Bei Arbeiten an der Gasleitung"
+      - "Bei einer Einkaufsliste für den Baumarkt"
+    richtig: 2
+    erklaerung: "Gas, Strom und Statik sind gefährlich und rechtlich geregelt. Hier ist die KI höchstens Ideengeber."

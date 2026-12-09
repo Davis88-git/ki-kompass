@@ -1,0 +1,39 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ site.title }} – {{ course.titel }}{% endblock %}
+{% block main %}
+<section class="hero">
+  <h1>{{ course.titel }}</h1>
+{% if course.untertitel %}
+  <p class="lead">{{ course.untertitel }}</p>
+{% endif %}
+  <a class="btn big" href="{{ order[0] }}.html" data-weiter>▶ Los geht's mit Lektion 1</a>
+  <progress class="progress" max="{{ total }}" value="0" data-fortschritt aria-label="Fortschritt"></progress>
+  <p class="muted" data-fortschritt-text>{{ total }} Lektionen · jede dauert nur ein paar Minuten</p>
+</section>
+{% if latest %}
+<a class="card teaser" href="nachrichten.html">
+  <span class="kicker">📰 KI-Nachrichten der Woche · {{ latest.label }}</span>
+  <span class="teaser-title">{{ latest.entries[0].headline }}</span>
+  <span class="muted">{{ latest.entries|length }} Meldung{% if latest.entries|length != 1 %}en{% endif %}, einfach erklärt →</span>
+</a>
+{% endif %}
+{% for module in modules %}
+<section class="modul">
+  <h2>{{ module.symbol }} Teil {{ module.index }}: {{ module.titel }}</h2>
+  <ol class="lessons">
+{% for l in module.lessons %}
+    <li data-lektion="{{ l.id }}" data-label="Lektion {{ l.number }}: {{ l.titel }}">
+      <a class="card lesson-link" href="{{ l.id }}.html">
+        <span class="num" aria-hidden="true">{{ l.number }}</span>
+        <span class="lesson-body">
+          <span class="lesson-title">{{ l.titel }}</span>
+          <span class="muted">{{ l.kurz }}</span>
+          <span class="meta">ca. {{ l.dauer }} Min.{% if l.audio %} · 🎧 zum Anhören{% endif %}<span class="done-mark"> · ✓ erledigt</span></span>
+        </span>
+      </a>
+    </li>
+{% endfor %}
+  </ol>
+</section>
+{% endfor %}
+{% endblock %}

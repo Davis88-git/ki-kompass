@@ -1,0 +1,42 @@
+titel: "KI steckt schon in Ihrem iPhone"
+kurz: "Sie nutzen KI wahrscheinlich längst – ohne es zu merken."
+dauer: 5
+text: |
+  Die gute Nachricht zuerst: Sie fangen nicht bei null an. Viele Dinge, die Sie schon kennen, funktionieren mit KI.
+
+  ## Beispiele aus dem Alltag
+  - **Siri**: Wenn Sie Ihr iPhone etwas fragen und es Ihre Stimme versteht, ist das KI.
+  - **Diktieren**: Wenn Sie eine Nachricht sprechen statt tippen und das iPhone daraus Text macht – auch das ist KI.
+  - **Fotos**: Die Fotos-App findet Bilder, wenn Sie „Hund“ oder „Strand“ in die Suche eingeben. Sie erkennt sogar Gesichter Ihrer Familie.
+  - **Navi**: Google Maps oder Apple Karten schätzen, wie lange Sie im Stau stehen werden. Dafür werten sie die Bewegungen vieler Autos aus.
+  - **Übersetzen**: Programme wie die Übersetzen-App oder DeepL übersetzen ganze Texte in Sekunden.
+  - **Spam-Filter**: Ihr E-Mail-Programm sortiert unerwünschte Werbung aus, weil es gelernt hat, wie sie aussieht.
+
+  ## Was ist neu?
+  Diese älteren KI-Helfer können jeweils **eine** Sache gut. Neu sind Programme wie **ChatGPT**, die sehr viele verschiedene Aufgaben übernehmen können: Briefe schreiben, Fragen beantworten, Fotos beschreiben, Rezepte vorschlagen, übersetzen, erklären. Man nennt sie oft **KI-Assistenten** oder **Chatbots** (sprich: „Tschätt-Bots“, von „chatten“ = plaudern).
+
+  ## Wer bietet so etwas an?
+  ChatGPT kommt von der amerikanischen Firma **OpenAI**. Es gibt ähnliche Assistenten von anderen Firmen, zum Beispiel **Gemini** von Google, **Copilot** von Microsoft oder **Claude** von Anthropic. Sie funktionieren alle ähnlich. In diesem Kurs üben wir mit ChatGPT – was Sie lernen, gilt aber auch für die anderen.
+merksatz: "KI ist nicht neu in Ihrem Leben: Siri, Diktieren, Fotosuche und Navi nutzen sie längst. Neu sind Assistenten wie ChatGPT, die fast alles ein bisschen können."
+uebung:
+  titel: "Probieren Sie es aus – ganz ohne ChatGPT"
+  schritte:
+    - "Öffnen Sie die Fotos-App auf Ihrem iPhone."
+    - "Tippen Sie unten auf die Lupe (Suche)."
+    - "Geben Sie ein Wort ein, zum Beispiel „Garten“, „Kuchen“ oder „Auto“."
+    - "Staunen Sie: Das iPhone findet passende Bilder, obwohl Sie sie nie beschriftet haben. Das ist KI."
+quiz:
+  - frage: "Welches dieser Dinge nutzt KI?"
+    antworten:
+      - "Ein Taschenrechner, der 2 + 2 rechnet"
+      - "Die Fotos-App, die bei der Suche „Hund“ Ihre Hundefotos findet"
+      - "Eine Taschenlampe"
+    richtig: 2
+    erklaerung: "Die Fotos-App hat gelernt, was auf Bildern zu sehen ist. Ein Taschenrechner folgt dagegen nur festen Rechenregeln."
+  - frage: "Was ist das Besondere an ChatGPT im Vergleich zu älteren KI-Helfern?"
+    antworten:
+      - "Es kann viele verschiedene Aufgaben in normaler Sprache erledigen."
+      - "Es kann nur Fotos sortieren."
+      - "Es funktioniert ohne Strom."
+    richtig: 1
+    erklaerung: "Ältere KI-Helfer können meist genau eine Sache. ChatGPT und ähnliche Assistenten sind Allrounder, mit denen man sich wie mit einem Menschen unterhält."

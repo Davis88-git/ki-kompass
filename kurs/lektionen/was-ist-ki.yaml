@@ -1,0 +1,37 @@
+titel: "Was ist künstliche Intelligenz?"
+kurz: "Eine einfache Erklärung – ganz ohne Technik-Wissen."
+dauer: 5
+text: |
+  Überall hört man im Moment von **künstlicher Intelligenz**, kurz **KI**. Was steckt dahinter?
+
+  ## Ein Computer, der aus Beispielen lernt
+  Ein normales Computerprogramm macht genau das, was ein Mensch ihm Schritt für Schritt vorgeschrieben hat. Wie bei einem Kochrezept.
+
+  Eine KI funktioniert anders. Man gibt ihr sehr, sehr viele Beispiele, und sie findet darin selbst die Muster. Zeigt man ihr zum Beispiel Millionen Fotos von Katzen, erkennt sie danach auch auf einem neuen Foto eine Katze – obwohl ihr niemand erklärt hat, was Schnurrhaare sind.
+
+  ## Ein Vergleich aus dem Handwerk
+  Ein Lehrling lernt nicht nur aus dem Lehrbuch. Er schaut dem Meister über die Schulter, macht es nach, immer wieder. Irgendwann hat er ein Gefühl dafür, wie es richtig geht. Ganz ähnlich lernt eine KI – nur mit unvorstellbar vielen Beispielen und ohne zu verstehen, was sie da eigentlich tut.
+
+  ## Was KI nicht ist
+  - KI ist **kein Mensch** und hat kein Bewusstsein, keine Gefühle und keine eigene Meinung.
+  - KI ist **nicht allwissend**. Sie kann sich irren, und manchmal klingt sie dabei sehr überzeugt.
+  - KI ist **kein Zauber**. Es ist Rechentechnik, die in den letzten Jahren sehr viel besser geworden ist.
+
+  ## Warum gerade jetzt alle darüber reden
+  Seit Ende 2022 gibt es Programme wie **ChatGPT**, mit denen jeder in ganz normaler Sprache „reden“ kann. Man schreibt oder spricht eine Frage – und bekommt eine Antwort, als würde man sich mit einem Menschen unterhalten. Das hat vieles verändert, und genau darum geht es in diesem Kurs.
+merksatz: "KI ist ein Computerprogramm, das aus sehr vielen Beispielen lernt. Es ist nützlich, aber kein Mensch und nicht unfehlbar."
+quiz:
+  - frage: "Wie lernt eine KI?"
+    antworten:
+      - "Ein Mensch schreibt ihr jede Regel einzeln vor."
+      - "Sie findet Muster in sehr vielen Beispielen."
+      - "Sie liest heimlich unsere Gedanken."
+    richtig: 2
+    erklaerung: "Eine KI wird mit sehr vielen Beispielen „trainiert“ und erkennt darin Muster – ähnlich wie ein Lehrling durch Zuschauen und Üben."
+  - frage: "Welche Aussage stimmt?"
+    antworten:
+      - "KI hat Gefühle wie ein Mensch."
+      - "KI hat immer recht."
+      - "KI kann sich irren – auch wenn sie überzeugt klingt."
+    richtig: 3
+    erklaerung: "KI ist ein Werkzeug. Es kann Fehler machen, und deshalb lohnt es sich, wichtige Dinge nachzuprüfen."

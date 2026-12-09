@@ -1,0 +1,46 @@
+titel: "Echt oder gefälscht?"
+kurz: "KI-Bilder, KI-Videos und Falschmeldungen erkennen."
+dauer: 7
+text: |
+  KI kann Fotos und Videos erzeugen, die völlig echt aussehen – von Ereignissen, die nie stattgefunden haben. Solche Fälschungen nennt man **„Deepfakes“** (sprich: „Diep-Fäiks“, etwa: „tiefe Fälschungen“).
+
+  ## Wo Sie ihnen begegnen
+  - In WhatsApp-Gruppen und auf Facebook, oft mit dem Satz „Das zeigen die Medien nicht!“
+  - In Werbung: Ein bekannter Fernsehmoderator „empfiehlt“ angeblich eine Geldanlage oder ein Wundermittel. Das ist fast immer gefälscht.
+  - Bei politischen Themen, um Menschen zu empören.
+
+  ## Woran man Fälschungen manchmal erkennt
+  - Hände mit zu vielen oder seltsamen Fingern
+  - Schrift im Hintergrund, die keinen Sinn ergibt
+  - Zu glatte Haut, merkwürdige Ohren, Schmuck oder Brillen
+  - Lippen, die nicht ganz zum Gesagten passen
+
+  Aber Vorsicht: Die Fälschungen werden immer besser. Auf solche Fehler allein ist bald kein Verlass mehr.
+
+  ## Die bessere Methode: drei Fragen
+  - **Wer hat das verbreitet?** Eine bekannte Zeitung oder ein Sender – oder „ein Freund von einem Freund“?
+  - **Berichten andere darüber?** Wenn etwas wirklich Großes passiert ist, steht es auch bei der Tagesschau oder in Ihrer Zeitung.
+  - **Was will es bei mir auslösen?** Starke Wut oder Angst ist ein Warnsignal. Falschmeldungen wollen, dass Sie schnell weiterleiten.
+
+  ## Im Zweifel: nicht weiterleiten
+  Wenn Sie unsicher sind, leiten Sie es einfach nicht weiter. Faktenchecker wie der **ARD-Faktenfinder** oder **Correctiv** prüfen viele verbreitete Behauptungen.
+merksatz: "Wer hat's verbreitet? Berichten andere darüber? Will es mich wütend machen? Im Zweifel: nicht weiterleiten."
+uebung:
+  schritte:
+    - "Denken Sie an eine Nachricht, ein Bild oder ein Video, das Ihnen zuletzt komisch vorkam."
+    - "Kopieren Sie die Frage unten in ChatGPT und beschreiben Sie den Inhalt in eigenen Worten."
+    - "Wenn ChatGPT etwas über aktuelle Ereignisse sagt: Prüfen Sie es zusätzlich auf tagesschau.de nach."
+  frage: "In einer WhatsApp-Gruppe wurde folgende Nachricht geteilt: [hier beschreiben]. Welche Warnzeichen für eine Falschmeldung erkennst du, und wie kann ich selbst prüfen, ob es stimmt?"
+quiz:
+  - frage: "Ein Video zeigt einen bekannten Moderator, der eine Geldanlage mit 500 % Gewinn empfiehlt. Was ist das wahrscheinlich?"
+    antworten:
+      - "Ein echter Geheimtipp"
+      - "Eine Fälschung, um Menschen um ihr Geld zu bringen"
+    richtig: 2
+    erklaerung: "Prominente werden mit KI täuschend echt nachgemacht, um für Betrug zu werben."
+  - frage: "Was ist das sicherste Mittel, wenn Sie unsicher sind?"
+    antworten:
+      - "Schnell an alle weiterleiten, damit sie gewarnt sind"
+      - "Nicht weiterleiten und bei verlässlichen Medien nachsehen"
+    richtig: 2
+    erklaerung: "Falschmeldungen leben vom schnellen Weiterleiten. Einmal innehalten hilft schon."

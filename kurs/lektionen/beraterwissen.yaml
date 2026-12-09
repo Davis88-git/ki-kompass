@@ -1,0 +1,41 @@
+titel: "Ihr Beraterwissen trifft KI"
+kurz: "Zusammenfassen, strukturieren, Gegenargumente finden – wie ein Sparringspartner."
+dauer: 7
+text: |
+  Als Unternehmensberater haben Sie jahrelang Informationen sortiert, Probleme strukturiert und Entscheidungen vorbereitet. Genau dabei ist ChatGPT richtig gut – und Ihre Erfahrung hilft Ihnen, die Ergebnisse kritisch zu bewerten.
+
+  ## Zusammenfassen
+  Einen langen Zeitungsartikel, ein Vereinsprotokoll oder die Nebenkostenabrechnung einfügen und schreiben: „Fasse das in fünf Punkten zusammen. Was ist für mich wichtig?“
+
+  ## Strukturieren
+  „Ich überlege, unser Haus altersgerecht umzubauen. Hilf mir, die Entscheidung zu strukturieren: Welche Fragen sollte ich klären, und in welcher Reihenfolge?“ ChatGPT liefert gern eine Gliederung, eine Pro-und-Contra-Liste oder eine Tabelle.
+
+  ## Sparringspartner
+  Bitten Sie ausdrücklich um Widerspruch: „Hier ist mein Plan. Spiele den kritischen Gegenpart und nenne die drei größten Schwachstellen.“ Von sich aus ist ChatGPT nämlich gern etwas zu freundlich und gibt Ihnen recht.
+
+  ## Rollen vergeben
+  „Antworte wie ein erfahrener Steuerberater“ oder „Erkläre es wie ein Lehrer für Zehnjährige“ – mit einer Rolle ändern sich Blickwinkel und Tonfall.
+
+  ## Wo die Grenzen liegen
+  - ChatGPT kennt Ihre Lage nur so gut, wie Sie sie beschreiben.
+  - Zahlen, Gesetze und Steuerregeln können veraltet oder falsch sein – bei wichtigen Entscheidungen fragen Sie zusätzlich eine Fachperson.
+  - Vertrauliche Unterlagen (zum Beispiel aus einem Ehrenamt oder von Bekannten) gehören nicht in den Chat.
+merksatz: "Nutzen Sie ChatGPT als Sparringspartner: zum Zusammenfassen, Strukturieren und für Gegenargumente. Das Urteil bleibt bei Ihnen."
+uebung:
+  schritte:
+    - "Kopieren Sie die Frage und setzen Sie sie in ChatGPT ein – oder nehmen Sie eine echte Entscheidung, die gerade ansteht."
+    - "Schreiben Sie danach: „Und jetzt bitte als kritischer Gegenspieler: Was spricht dagegen?“"
+  frage: "Ich bin 70 und überlege, mir ein Elektroauto zu kaufen. Ich fahre etwa 8.000 Kilometer im Jahr, habe eine Garage und fahre zweimal im Jahr in den Urlaub nach Österreich. Hilf mir, die Entscheidung zu strukturieren: Welche Fragen sollte ich klären? Bitte als übersichtliche Liste."
+quiz:
+  - frage: "Wie bekommen Sie von ChatGPT ehrliche Kritik an Ihrem Plan?"
+    antworten:
+      - "Gar nicht, ChatGPT ist immer begeistert."
+      - "Ausdrücklich um die größten Schwachstellen bitten."
+    richtig: 2
+    erklaerung: "Von sich aus ist ChatGPT eher zustimmend. Bitten Sie gezielt um Gegenargumente."
+  - frage: "Was gehört nicht in den Chat?"
+    antworten:
+      - "Ein öffentlicher Zeitungsartikel"
+      - "Vertrauliche Unterlagen von Bekannten oder aus dem Ehrenamt"
+    richtig: 2
+    erklaerung: "Was Ihnen anvertraut wurde, sollte nicht bei einer fremden Firma landen."

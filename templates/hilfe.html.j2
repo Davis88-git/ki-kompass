@@ -1,0 +1,57 @@
+{% extends "base.html.j2" %}
+{% block title %}Hilfe · {{ site.title }}{% endblock %}
+{% block main %}
+<div id="lesetext">
+<h1>❔ So benutzen Sie den {{ site.title }}</h1>
+
+<section class="card">
+  <h2>Lernen in Ihrem Tempo</h2>
+  <p>Der Kurs hat {{ total }} kurze Lektionen. Jede dauert nur wenige Minuten. Machen Sie so viele, wie Sie Lust haben – eine am Tag ist ein gutes Tempo.</p>
+  <p>Auf der <a href="./">Übersicht</a> bringt Sie der große Knopf immer zur nächsten Lektion.</p>
+</section>
+
+<section class="card">
+  <h2>Lesen oder hören</h2>
+  <ul>
+    <li><strong>🎧 Als Gespräch anhören:</strong> Zwei Stimmen besprechen die Lektion wie in einer Radiosendung.</li>
+    <li><strong>🔊 Text vorlesen lassen:</strong> Das iPhone liest Ihnen den Text der Lektion vor.</li>
+    <li><strong>A− / A+</strong> oben rechts macht die Schrift kleiner oder größer.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Üben mit ChatGPT</h2>
+  <p>In vielen Lektionen gibt es eine kleine Übung. Mit „📋 Frage kopieren“ merkt sich das iPhone die Frage. Öffnen Sie dann die ChatGPT-App, tippen Sie lange in das Eingabefeld und wählen Sie „Einsetzen“.</p>
+  <p>Sie können nichts kaputt machen. Probieren ist ausdrücklich erwünscht!</p>
+</section>
+
+<section class="card">
+  <h2>Als App auf dem Home-Bildschirm</h2>
+  <ol>
+    <li>Diese Seite in Safari öffnen.</li>
+    <li>Auf das Teilen-Symbol tippen (Quadrat mit Pfeil nach oben – bei neueren iPhones zuerst auf „…“).</li>
+    <li>„Zum Home-Bildschirm“ wählen und auf „Hinzufügen“ tippen.</li>
+  </ol>
+  <p>Ab dann öffnen Sie den {{ site.title }} mit dem 🧭-Symbol wie jede andere App.</p>
+</section>
+</div>
+
+<section class="card">
+  <h2>Ihr Fortschritt</h2>
+  <p>Welche Lektionen Sie erledigt haben, merkt sich nur dieses iPhone. Es wird nichts ins Internet geschickt, und Sie brauchen kein Konto.</p>
+  <button type="button" class="btn secondary" data-zuruecksetzen>Fortschritt zurücksetzen</button>
+</section>
+
+{% if site.help_link %}
+<section class="card">
+  <h2>Fragen?</h2>
+  <p>Wenn etwas unklar ist oder nicht klappt: einfach fragen!</p>
+  <a class="btn" href="{{ site.help_link }}">💬 {{ site.help_text }}</a>
+</section>
+{% endif %}
+
+<section class="card">
+  <h2>Über diesen Kurs</h2>
+  <p class="small">Die Lektionstexte wurden mit KI-Unterstützung geschrieben und von Hand geprüft. Die Hörfassungen und die Wochen-Nachrichten erstellt eine KI (Google Gemini) – sie können Fehler enthalten. Ohne Werbung und ohne Anmeldung.</p>
+</section>
+{% endblock %}

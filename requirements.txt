@@ -1,0 +1,8 @@
+# Laufzeit-Abhängigkeiten, bewusst exakt gepinnt (wie daily-ai-briefing; Updates gezielt testen)
+feedparser==6.0.14
+google-genai==3.7.0
+Jinja2==3.1.6
+lameenc==1.9.0
+pydantic==2.14.4
+PyYAML==6.0.4
+tzdata==2026.6

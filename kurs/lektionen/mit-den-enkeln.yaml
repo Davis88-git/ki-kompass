@@ -1,0 +1,43 @@
+titel: "Opa mit KI: Ideen für die Enkel"
+kurz: "Gute-Nacht-Geschichten, Rätsel, Basteleien – und die Welt der Enkel verstehen."
+dauer: 7
+text: |
+  Mit sechs Enkelkindern ist immer etwas los. ChatGPT kann ein wunderbarer Ideengeber sein – und Ihnen helfen zu verstehen, womit sich die Kinder beschäftigen.
+
+  ## Geschichten erfinden
+  „Erfinde eine Gute-Nacht-Geschichte über einen Igel, der Schreiner werden will. Für ein Kind von 5 Jahren, etwa 5 Minuten zum Vorlesen.“ Noch schöner: Bauen Sie die Namen, Haustiere oder Lieblingsspielzeuge der Enkel ein. Die Kinder werden staunen.
+
+  ## Basteln und Werken
+  „Welche einfachen Holzprojekte kann ich mit einem 9-Jährigen an einem Nachmittag bauen?“ – ChatGPT schlägt Projekte vor, passend zum Alter und zu Ihrem Werkzeug.
+
+  ## Rätsel und Spiele
+  - „Denk dir zehn Rätsel für eine Schnitzeljagd im Garten aus, für Kinder zwischen 6 und 10.“
+  - „Welche Spiele kann man ohne Handy auf einer langen Autofahrt spielen?“
+
+  ## Hausaufgaben-Hilfe
+  „Erkläre mir den Satz des Pythagoras so, dass ich ihn meiner Enkelin erklären kann.“ So helfen Sie, ohne einfach die Lösung zu verraten.
+
+  ## Die Welt der Enkel verstehen
+  Was ist eigentlich „TikTok“? Was meint ein Teenager mit „cringe“? Fragen Sie ChatGPT – ohne Angst, sich zu blamieren.
+
+  ## Ein Wort zur Vorsicht
+  Fotos der Enkel und ihre vollständigen Namen gehören nicht in den Chat. Ein Vorname oder ein Spitzname genügt für eine schöne Geschichte.
+merksatz: "ChatGPT ist ein unerschöpflicher Ideengeber für Geschichten, Rätsel und Basteleien. Vornamen reichen – Fotos der Enkel bleiben privat."
+uebung:
+  schritte:
+    - "Kopieren Sie die Frage und setzen Sie sie in ChatGPT ein. Ändern Sie Namen, Alter und Thema nach Ihren Enkeln."
+    - "Gefällt Ihnen die Geschichte? Lassen Sie sie sich im Sprachmodus vorlesen – oder lesen Sie sie beim nächsten Besuch selbst vor."
+  frage: "Erfinde eine kurze Gute-Nacht-Geschichte für meinen Enkel Max (6 Jahre). Er liebt Bagger und hat einen Hund namens Bello. In der Geschichte soll Opa vorkommen, der in seiner Werkstatt etwas baut. Höchstens 5 Minuten Vorlesezeit, mit einem fröhlichen Ende."
+quiz:
+  - frage: "Was brauchen Sie für eine persönliche Geschichte für Ihr Enkelkind?"
+    antworten:
+      - "Den Vornamen und ein paar Vorlieben"
+      - "Ein Foto, den vollen Namen und die Adresse"
+    richtig: 1
+    erklaerung: "Vorname und Lieblingsdinge genügen völlig. Fotos und genaue Angaben der Kinder bleiben besser privat."
+  - frage: "Wie helfen Sie bei den Hausaufgaben am besten?"
+    antworten:
+      - "Von ChatGPT die Lösung abschreiben lassen"
+      - "Sich das Thema von ChatGPT erklären lassen und es dann selbst mit dem Kind besprechen"
+    richtig: 2
+    erklaerung: "So lernt das Kind wirklich etwas – und Sie gleich mit."

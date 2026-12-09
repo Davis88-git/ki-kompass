@@ -1,0 +1,92 @@
+# KI-Kompass – zentrale Konfiguration. Die Kursinhalte liegen in kurs/ (siehe README).
+
+site:
+  title: "KI-Kompass"
+  short_name: "KI-Kompass"         # Name unter dem Homescreen-Icon (kurz halten)
+  description: "Künstliche Intelligenz verstehen und nutzen – in Ihrem Tempo"
+  timezone: "Europe/Berlin"
+  # Knopf "Marco fragen" (auf jeder Lektion und der Hilfe-Seite). Leer = kein Knopf.
+  # Achtung: Repo und Seite sind öffentlich – eine Telefonnummer stünde dann im Netz.
+  # Beispiele: "https://wa.me/4917012345678" (WhatsApp), "sms:+4917012345678", "mailto:name@example.org"
+  help_text: "Marco fragen"
+  help_link: ""
+
+# Wer lernt hier? Fließt in die Hörfassungen und die Wochen-Nachrichten ein.
+audience: >-
+  Ein Mann um die 70 aus Deutschland, Einsteiger ohne Vorkenntnisse und ohne Englischkenntnisse.
+  Früher Unternehmensberater, handwerklich interessiert, Großvater mehrerer Enkelkinder.
+  Nutzt ein iPhone und lernt mit der ChatGPT-App.
+
+models:
+  primary: "gemini-3.8-flash"
+  fallback: "gemini-3.5-flash-lite"
+  thinking_level: null             # null = Modell-Standard; sonst minimal | low | medium | high
+  request_timeout_seconds: 300
+  max_attempts: 3
+  retry_backoff_seconds: [30, 120]
+
+# Hörfassung je Lektion: Gemini schreibt aus dem Lektionstext einen Dialog (kurs/skripte/<id>.json, prüfbar),
+# Gemini-TTS vertont ihn (audio/<id>-<hash>.mp3). Nur fehlende/veraltete Lektionen werden erzeugt.
+audio:
+  enabled: true
+  max_lessons_per_run: 4           # Free-Tier-Limit schonen; der nächste Lauf macht weiter
+  max_minutes: 8
+  words_per_minute: 130            # ruhiges Sprechtempo
+  tts_model: "gemini-3.8-flash-tts"
+  tts_fallback: "gemini-3.8-flash-lite-tts"
+  max_words_per_request: 650
+  time_budget_seconds: 600         # je Lektion
+  bitrate_kbps: 40                 # MP3 mono; 6 Min. ≈ 1,8 MB
+  hosts:                           # genau zwei; Stimmen: ai.google.dev/gemini-api/docs/speech-generation
+    - name: "Anna"                 # erklärt
+      voice: "Sulafat"
+      style: "warm, patient, speaks slowly and clearly in German"
+    - name: "Thomas"               # fragt wie ein Einsteiger nach
+      voice: "Achird"
+      style: "friendly, curious, relaxed, speaks clearly in German"
+
+# KI-Nachrichten der Woche – einfach erklärt (nur deutschsprachige Quellen, damit die Originalartikel lesbar sind).
+news:
+  enabled: true
+  audience: >-
+    Ein Mann um die 70, KI-Einsteiger ohne Englischkenntnisse, früher Unternehmensberater, handwerklich
+    interessiert, Großvater mehrerer Enkelkinder. Will verstehen, was in der Welt der KI passiert, und
+    wissen, was davon ihn im Alltag betrifft.
+  items_per_week: 3
+  keep_weeks: 12                   # so viele Wochen bleiben im Archiv sichtbar
+  lookback_hours: 170              # 7 Tage + Puffer
+  overlap_hours: 6
+  max_items_per_feed: 40
+  max_candidates: 200
+  snippet_chars: 300
+  seen_retention_days: 30
+  topics:
+    - "Sicherheit: Betrug mit KI, gefälschte Stimmen, Bilder und Videos, Warnungen der Polizei oder Verbraucherschützer"
+    - "Neuerungen in ChatGPT, Siri und anderen KI-Assistenten, die ein normaler Nutzer sofort ausprobieren kann"
+    - "KI im Alltag: Gesundheit, Mobilität, Einkaufen, Behörden, Familie"
+    - "Große Meilensteine und Entscheidungen, über die man spricht (Politik, Gesetze wie der EU AI Act, große Firmen)"
+    - "KI und Arbeit: Beratung, Handwerk, Mittelstand"
+  exclusions:
+    - "Börsenkurse, Finanzierungsrunden und Firmenbewertungen"
+    - "Technische Details für Entwickler (Programmierung, Benchmarks, Modell-Architektur)"
+    - "Gerüchte, Spekulation, Clickbait, Werbung und Rabattaktionen"
+    - "Meldungen ohne klaren KI-Bezug"
+  fetch:
+    timeout_seconds: 20
+    max_workers: 6
+    user_agent: "Mozilla/5.0 (compatible; KIKompass/1.0)"
+  feeds:                           # geprüft am 09.12.2026
+    - name: "heise online"
+      url: "https://www.heise.de/thema/Kuenstliche-Intelligenz.xml"
+    - name: "tagesschau"
+      url: "https://www.tagesschau.de/wirtschaft/digitales/index~rss2.xml"
+    - name: "tagesschau Wissen"
+      url: "https://www.tagesschau.de/wissen/index~rss2.xml"
+    - name: "SPIEGEL Netzwelt"
+      url: "https://www.spiegel.de/netzwelt/index.rss"
+    - name: "netzpolitik.org"
+      url: "https://netzpolitik.org/feed/"
+    - name: "The Decoder"
+      url: "https://the-decoder.de/feed/"
+    - name: "t3n"
+      url: "https://t3n.de/tag/kuenstliche-intelligenz/rss.xml"

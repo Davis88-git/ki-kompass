@@ -1,0 +1,40 @@
+titel: "Briefe, E-Mails und Glückwünsche"
+kurz: "ChatGPT als Schreibhilfe – vom Ärger mit der Versicherung bis zur Geburtstagskarte."
+dauer: 7
+text: |
+  Eine der größten Stärken von ChatGPT ist das **Schreiben**. Es formuliert schnell, höflich und ohne Rechtschreibfehler.
+
+  ## Wofür das gut ist
+  - Ein Schreiben an die Versicherung, die Hausverwaltung oder eine Behörde
+  - Eine Beschwerde, die bestimmt, aber freundlich klingt
+  - Glückwünsche zum Geburtstag, zur Hochzeit oder zur Konfirmation
+  - Eine kleine Rede für die Familienfeier
+  - Einen langen, komplizierten Brief **zusammenfassen** oder in einfachen Worten erklären lassen
+
+  ## So gehen Sie vor
+  Erzählen Sie ChatGPT das Wichtigste in Stichworten: An wen? Worum geht es? Welcher Ton? Dann bekommen Sie einen Entwurf. Den passen Sie an, bis er sich nach Ihnen anhört – zum Beispiel mit „Bitte etwas persönlicher“ oder „Bitte förmlicher“.
+
+  ## Wichtig
+  - **Lesen Sie jeden Text vor dem Abschicken selbst durch.** Stimmen Namen, Daten und Beträge?
+  - **Persönliche Daten weglassen**: Versicherungsnummer, Kontonummer oder Adresse müssen Sie ChatGPT nicht verraten. Schreiben Sie stattdessen „[Nummer]“ und tragen Sie sie danach selbst ein. Mehr dazu in der Lektion über Datenschutz.
+  - Bei wirklich wichtigen rechtlichen Dingen ersetzt ChatGPT keinen Anwalt oder Verbraucherschutz.
+merksatz: "ChatGPT schreibt den Entwurf – Sie prüfen, passen an und unterschreiben. Persönliche Nummern tragen Sie selbst ein."
+uebung:
+  schritte:
+    - "Kopieren Sie die Frage und setzen Sie sie in ChatGPT ein. Ändern Sie Name und Alter nach Belieben."
+    - "Bitten Sie danach um eine zweite, lustigere Fassung."
+    - "Gefällt Ihnen eine? Dann können Sie den Text lange antippen, „Kopieren“ wählen und in eine Nachricht einfügen."
+  frage: "Schreibe mir einen kurzen, herzlichen Geburtstagsgruß für meine Enkelin Lena, die 12 wird. Sie reitet gern und liest viel. Der Gruß soll von Opa kommen und höchstens vier Sätze lang sein."
+quiz:
+  - frage: "ChatGPT hat einen Brief an Ihre Versicherung geschrieben. Was tun Sie vor dem Abschicken?"
+    antworten:
+      - "Nichts, ChatGPT macht keine Fehler."
+      - "Selbst durchlesen und Namen, Daten und Beträge prüfen."
+    richtig: 2
+    erklaerung: "Sie sind der Absender. ChatGPT kann sich irren oder etwas falsch verstanden haben."
+  - frage: "Ihre Versicherungsnummer im Brief …"
+    antworten:
+      - "… schreiben Sie lieber erst hinterher selbst hinein."
+      - "… müssen Sie ChatGPT unbedingt verraten."
+    richtig: 1
+    erklaerung: "Persönliche Daten gehören nicht in den Chat. Ein Platzhalter wie „[Nummer]“ reicht völlig."

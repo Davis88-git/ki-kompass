@@ -1,0 +1,87 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ l.titel }} · {{ site.title }}{% endblock %}
+{% block main %}
+<p class="kicker crumb"><a href="./">Übersicht</a> · Teil {{ l.module_index }}: {{ l.module }} · Lektion {{ l.number }} von {{ total }}</p>
+<div id="lesetext">
+  <h1>{{ l.titel }}</h1>
+  <p class="lead">{{ l.kurz }}</p>
+  <p class="muted">⏱ ca. {{ l.dauer }} Minuten · Sie können jederzeit pausieren.</p>
+</div>
+
+<section class="card listen" aria-label="Anhören">
+{% if l.audio %}
+  <p class="listen-head"><strong>🎧 Als Gespräch anhören</strong> · ca. {{ l.audio.minutes }} Min.</p>
+  <audio controls preload="none" src="{{ l.audio.src }}" data-title="{{ l.titel }}"></audio>
+  <p class="muted small">Zwei KI-Stimmen besprechen diese Lektion.</p>
+{% endif %}
+  <button type="button" class="btn secondary" data-vorlesen="#lesetext, #lektion">🔊 Text vorlesen lassen</button>
+{% if l.audio %}
+  <details class="transcript">
+    <summary>Gespräch zum Mitlesen</summary>
+{% for turn in l.audio.turns %}
+    <p><strong>{{ turn.speaker }}:</strong> {{ turn.text }}</p>
+{% endfor %}
+  </details>
+{% endif %}
+</section>
+
+<article class="lesson" id="lektion">
+{{ l.text }}
+  <aside class="merksatz">
+    <p class="label">💡 Merksatz</p>
+    <p>{{ l.merksatz }}</p>
+  </aside>
+{% if l.uebung %}
+  <section class="uebung">
+    <h2>✋ {{ l.uebung.titel }}</h2>
+    <ol>
+{% for schritt in l.uebung.schritte %}
+      <li>{{ schritt }}</li>
+{% endfor %}
+    </ol>
+{% if l.uebung.frage %}
+    <p class="label">Diese Frage können Sie in ChatGPT eingeben:</p>
+    <blockquote class="prompt" id="frage-{{ l.id }}">{{ l.uebung.frage }}</blockquote>
+    <button type="button" class="btn secondary" data-kopieren="frage-{{ l.id }}">📋 Frage kopieren</button>
+    <p class="muted small">Danach in ChatGPT lange auf das Eingabefeld tippen und „Einsetzen“ wählen.</p>
+{% endif %}
+  </section>
+{% endif %}
+</article>
+
+{% if l.quiz %}
+<section class="quiz">
+  <h2>❓ Kurz nachgedacht</h2>
+  <p class="muted">Tippen Sie auf die Antwort, die Sie für richtig halten. Es gibt keine Noten.</p>
+{% for q in l.quiz %}
+  <div class="card frage" data-frage data-richtig="{{ q.richtig }}">
+    <p class="frage-text"><strong>{{ loop.index }}. {{ q.frage }}</strong></p>
+{% for a in q.antworten %}
+    <button type="button" class="answer" data-antwort="{{ loop.index0 }}">{{ a }}</button>
+{% endfor %}
+    <div class="feedback" data-rueckmeldung hidden>
+      <p><strong data-ergebnis></strong> {{ q.erklaerung }}</p>
+    </div>
+  </div>
+{% endfor %}
+</section>
+{% endif %}
+
+<section class="finish">
+  <a class="btn big" href="{% if l.next %}{{ l.next.id }}.html{% else %}./{% endif %}" data-erledigt="{{ l.id }}">✓ Erledigt{% if l.next %} – weiter{% else %} – zur Übersicht{% endif %}</a>
+{% if l.next %}
+  <p class="muted">Als Nächstes: {{ l.next.titel }}</p>
+{% else %}
+  <p class="muted">Das war die letzte Lektion. Herzlichen Glückwunsch!</p>
+{% endif %}
+  <p class="pager">
+{% if l.prev %}
+    <a href="{{ l.prev.id }}.html">← Zurück</a>
+{% endif %}
+    <a href="./">Zur Übersicht</a>
+  </p>
+{% if site.help_link %}
+  <a class="btn secondary" href="{{ site.help_link }}">💬 Frage zu dieser Lektion? {{ site.help_text }}</a>
+{% endif %}
+</section>
+{% endblock %}

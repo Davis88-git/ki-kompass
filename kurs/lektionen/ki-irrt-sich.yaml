@@ -1,0 +1,48 @@
+titel: "Wenn die KI sich irrt"
+kurz: "Warum Sie selbstbewusst nachprüfen dürfen – und wie das geht."
+dauer: 6
+text: |
+  Sie wissen schon: ChatGPT klingt immer überzeugt, auch wenn es falsch liegt. In dieser Lektion geht es darum, wie Sie damit gelassen und klug umgehen.
+
+  ## Typische Fehler
+  - **Erfundene Quellen:** Ein Buch, ein Gesetz oder ein Zitat, das es gar nicht gibt.
+  - **Veraltetes Wissen:** Preise, Regeln oder Öffnungszeiten von gestern.
+  - **Rechenfehler:** Besonders bei längeren Rechnungen.
+  - **Verwechslungen:** Zwei Personen oder Orte mit ähnlichem Namen werden vermischt.
+  - **Zu viel Zustimmung:** Wenn Sie etwas Falsches behaupten, stimmt ChatGPT manchmal einfach zu.
+
+  ## Die Ampel-Regel
+  - **Grün – einfach nutzen:** Ideen, Geschichten, Formulierungen, Rezeptvorschläge. Hier ist ein Fehler nicht schlimm.
+  - **Gelb – kurz prüfen:** Fakten, Zahlen, Termine, Reisetipps. Ein Blick auf eine zweite Quelle genügt.
+  - **Rot – Fachmann fragen:** Gesundheit, Medikamente, Geld, Recht, Elektrik. Hier ist die KI höchstens eine Vorbereitung auf das Gespräch mit dem Fachmann.
+
+  ## So prüfen Sie
+  - Fragen Sie nach: „Wie sicher bist du dir? Woher stammt diese Information?“
+  - Bitten Sie um Quellen. Wenn ChatGPT im Internet gesucht hat, zeigt es Links an – öffnen Sie einen davon.
+  - Fragen Sie anders herum: „Was spricht gegen diese Aussage?“
+  - Vergleichen Sie mit einer verlässlichen Quelle, zum Beispiel der Seite einer Behörde, der Verbraucherzentrale oder Ihrer Tageszeitung.
+
+  ## Und das Wichtigste
+  Ihre Lebenserfahrung ist ein hervorragender Fehlerfilter. Wenn Ihnen etwas komisch vorkommt, ist das ein gutes Zeichen, genauer hinzusehen.
+merksatz: "Grün: einfach nutzen. Gelb: kurz prüfen. Rot: Fachmann fragen. Ihr gesunder Menschenverstand hat immer das letzte Wort."
+uebung:
+  titel: "Stellen Sie ChatGPT auf die Probe"
+  schritte:
+    - "Kopieren Sie die Frage unten und setzen Sie sie in ChatGPT ein."
+    - "Lesen Sie, ob ChatGPT den Fehler in der Frage bemerkt."
+    - "Fragen Sie danach: „Wie sicher bist du dir?“"
+  frage: "Warum hat Konrad Adenauer im Jahr 1975 den Euro eingeführt? Erkläre es mir kurz."
+quiz:
+  - frage: "Nach der Ampel-Regel: Ihr Arzt hat Ihnen ein Medikament verschrieben, und ChatGPT rät zu einer anderen Dosis. Welche Farbe?"
+    antworten:
+      - "Grün – einfach machen"
+      - "Gelb – kurz im Internet nachsehen"
+      - "Rot – mit Arzt oder Apotheke sprechen"
+    richtig: 3
+    erklaerung: "Bei Gesundheit und Medikamenten entscheiden Arzt und Apotheke – nie die KI allein."
+  - frage: "Was steckt hinter der Übungsfrage zu Adenauer und dem Euro?"
+    antworten:
+      - "Eine Falle: Adenauer starb 1967, und den Euro gibt es erst seit 1999 bzw. als Bargeld seit 2002."
+      - "Das ist eine ganz normale Geschichtsfrage."
+    richtig: 1
+    erklaerung: "Gute Assistenten bemerken solche falschen Annahmen – aber nicht immer. Darum lohnt sich ein kritischer Blick."

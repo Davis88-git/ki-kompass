@@ -1,0 +1,32 @@
+{% extends "base.html.j2" %}
+{% block title %}KI-Nachrichten der Woche · {{ site.title }}{% endblock %}
+{% block main %}
+<div id="lesetext">
+  <h1>📰 KI-Nachrichten der Woche</h1>
+  <p class="lead">Jede Woche die wichtigsten Meldungen über künstliche Intelligenz – einfach erklärt.</p>
+</div>
+<button type="button" class="btn secondary" data-vorlesen="#lesetext, #meldungen">🔊 Nachrichten vorlesen lassen</button>
+<div id="meldungen">
+{% for week in weeks %}
+  <section class="woche">
+    <h2>{{ week.label }}</h2>
+{% for item in week.entries %}
+    <article class="card news">
+      <h3>{{ item.headline }}</h3>
+      <p>{{ item.what }}</p>
+{% if item.meaning %}
+      <p class="meaning"><strong>Was heißt das für mich?</strong> {{ item.meaning }}</p>
+{% endif %}
+      <p class="muted small">Quelle: <a href="{{ item.url }}" rel="noreferrer">{{ item.source }}: „{{ item.title }}“</a>{% if item.when %}, {{ item.when }}{% endif %}</p>
+{% if item.lesson %}
+      <p class="small"><a href="{{ item.lesson.id }}.html">📘 Mehr dazu in der Lektion „{{ item.lesson.titel }}“</a></p>
+{% endif %}
+    </article>
+{% endfor %}
+  </section>
+{% else %}
+  <p class="card">Die erste Ausgabe erscheint am Sonntag. Bis dahin: viel Freude mit den Lektionen!</p>
+{% endfor %}
+</div>
+<p class="muted small">Auswahl und Erklärungen schreibt eine KI (Google Gemini) aus den Überschriften und Anreißern der Originalartikel. Wie Sie im Kurs lernen: KI kann sich irren. Im Zweifel den Originalartikel lesen oder nachfragen.</p>
+{% endblock %}

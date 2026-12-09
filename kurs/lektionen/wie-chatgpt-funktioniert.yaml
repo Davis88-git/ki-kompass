@@ -1,0 +1,37 @@
+titel: "Wie ChatGPT „denkt“"
+kurz: "Warum die Antworten so gut klingen – und trotzdem falsch sein können."
+dauer: 6
+text: |
+  Wenn man zum ersten Mal mit ChatGPT schreibt, wirkt es, als säße ein sehr belesener Mensch am anderen Ende. Was passiert da wirklich?
+
+  ## Ein riesiger Lückentext
+  ChatGPT hat Unmengen an Texten „gelesen“: Bücher, Webseiten, Zeitungsartikel. Daraus hat es gelernt, welche Wörter typischerweise aufeinander folgen.
+
+  Wenn Sie „Morgenstund hat …“ hören, ergänzen Sie sofort „Gold im Mund“. Genau so arbeitet ChatGPT – nur bei ganzen Sätzen und Absätzen. Es baut die Antwort Wort für Wort zusammen und wählt jeweils ein Wort, das gut passt.
+
+  Fachleute nennen so ein Programm ein **Sprachmodell**.
+
+  ## Was daraus folgt
+  - **Die Antworten klingen fast immer gut.** Das Programm ist ein Meister der Sprache.
+  - **Gut klingen heißt nicht richtig sein.** ChatGPT prüft nicht wie ein Lexikon nach, ob etwas stimmt. Manchmal erfindet es Dinge, die plausibel klingen. Das nennt man **„Halluzinieren“**.
+  - **Es hat kein Gedächtnis wie ein Mensch.** Was in einem Gespräch gesagt wurde, kann es berücksichtigen. Es „kennt“ Sie aber nicht wie ein Freund.
+  - **Es weiß nicht immer, was heute passiert ist.** Neuere Versionen können im Internet nachschauen und zeigen dann ihre Quellen an.
+
+  ## Ein guter Vergleich
+  Stellen Sie sich einen sehr belesenen, hilfsbereiten Praktikanten vor. Er hat fast alles schon einmal gelesen, formuliert ausgezeichnet und ist nie beleidigt. Aber: Er gibt nie zu, wenn er etwas nicht genau weiß. Seine Arbeit ist eine große Hilfe – wichtige Dinge sehen Sie trotzdem selbst noch einmal durch.
+merksatz: "ChatGPT setzt Antworten Wort für Wort aus gelernten Mustern zusammen. Darum klingt es immer gut – ist aber nicht immer richtig."
+quiz:
+  - frage: "Was bedeutet „Halluzinieren“ bei einer KI?"
+    antworten:
+      - "Die KI ist müde und braucht eine Pause."
+      - "Die KI erfindet etwas, das überzeugend klingt, aber nicht stimmt."
+      - "Die KI malt bunte Bilder."
+    richtig: 2
+    erklaerung: "Weil ChatGPT Wörter nach Mustern aneinanderreiht, kann es Dinge erfinden – etwa ein Buch, das es gar nicht gibt. Darum wichtige Angaben prüfen."
+  - frage: "Welcher Vergleich passt am besten zu ChatGPT?"
+    antworten:
+      - "Ein allwissendes Lexikon"
+      - "Ein belesener Praktikant, dessen Arbeit man prüft"
+      - "Ein Freund, der einen seit Jahren kennt"
+    richtig: 2
+    erklaerung: "ChatGPT ist eine große Hilfe, formuliert hervorragend – aber wie bei einem Praktikanten sollte man wichtige Ergebnisse gegenlesen."

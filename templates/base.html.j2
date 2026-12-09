@@ -1,0 +1,61 @@
+{% set css %}{% include "style.css" %}{% endset %}
+{% set headjs %}{% include "head.js" %}{% endset %}
+{% set js %}{% include "app.js" %}{% endset %}
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src {{ css|csp_hash }}; script-src {{ headjs|csp_hash }} {{ js|csp_hash }}; connect-src 'self'; img-src 'self'; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf8f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
+<meta name="description" content="{{ site.description }}">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="{{ site.short_name }}">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="kompass-version" content="{{ version }}">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>{{ headjs }}</script>
+<style>{{ css }}</style>
+</head>
+<body data-order="{{ order|join(' ') }}">
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="./">🧭 {{ site.title }}</a>
+    <div class="size" role="group" aria-label="Schriftgröße">
+      <button type="button" data-schrift="-1" aria-label="Schrift kleiner">A−</button>
+      <button type="button" data-schrift="1" aria-label="Schrift größer">A+</button>
+    </div>
+  </div>
+</header>
+<div class="wrap" data-installhinweis hidden>
+  <div class="hint">
+    <p><strong>Tipp:</strong> Legen Sie den {{ site.title }} auf Ihren Home-Bildschirm. Dann finden Sie ihn wie eine App und Ihr Fortschritt bleibt gespeichert.</p>
+    <p>So geht's: auf das <strong>Teilen-Symbol</strong> tippen (Quadrat mit Pfeil nach oben – bei neueren iPhones zuerst auf <strong>„…“</strong>), dann <strong>„Zum Home-Bildschirm“</strong> und <strong>„Hinzufügen“</strong>.</p>
+    <button type="button" class="btn small">Verstanden</button>
+  </div>
+</div>
+<main class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="footer wrap">
+  <nav class="footnav" aria-label="Bereiche">
+    <a href="./"{% if page == "index" %} aria-current="page"{% endif %}>🏠 Übersicht</a>
+    <a href="nachrichten.html"{% if page == "nachrichten" %} aria-current="page"{% endif %}>📰 Nachrichten</a>
+    <a href="glossar.html"{% if page == "glossar" %} aria-current="page"{% endif %}>📖 Begriffe</a>
+    <a href="hilfe.html"{% if page == "hilfe" %} aria-current="page"{% endif %}>❔ Hilfe</a>
+  </nav>
+  <p>{{ stamp }}</p>
+</footer>
+<script>{{ js }}</script>
+</body>
+</html>

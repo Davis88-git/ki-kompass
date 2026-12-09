@@ -1,0 +1,39 @@
+titel: "Reisen und Übersetzen"
+kurz: "Ein Dolmetscher in der Hosentasche – und ein Reiseplaner dazu."
+dauer: 6
+text: |
+  Sie sprechen kein Englisch? Für ChatGPT kein Problem. Es versteht und spricht Dutzende Sprachen – und es kann für Sie übersetzen.
+
+  ## Übersetzen lassen
+  - **Texte:** „Übersetze mir diese E-Mail aus dem Englischen ins Deutsche.“
+  - **Fotos:** Ein Schild, eine Speisekarte oder eine Gebrauchsanweisung fotografieren und fragen: „Was steht hier auf Deutsch?“
+  - **Vorbereiten:** „Wie sage ich auf Italienisch: Ich hätte gern einen Tisch für zwei Personen?“ – ChatGPT schreibt dazu gern auf, wie man es ausspricht.
+
+  ## Dolmetschen im Gespräch
+  Im Sprachmodus (Schallwellen-Symbol) können Sie sagen: „Bitte dolmetsche ab jetzt: Was ich auf Deutsch sage, sagst du auf Spanisch, und was die andere Person auf Spanisch sagt, sagst du mir auf Deutsch.“ Dann halten Sie das iPhone zwischen sich und Ihr Gegenüber. Das klappt erstaunlich gut – ist aber nicht perfekt.
+
+  ## Reisen planen
+  - „Wir sind zwei Rentner und fahren im Juni für eine Woche an den Gardasee. Was sollten wir uns ansehen? Bitte nichts, wo man weit laufen muss.“
+  - „Erstelle mir eine Packliste für eine Woche Wanderurlaub in Südtirol.“
+
+  ## Aber prüfen!
+  Öffnungszeiten, Preise und Fahrpläne können veraltet oder falsch sein. Schauen Sie für solche Angaben auf die offizielle Seite oder fragen Sie im Hotel nach.
+merksatz: "ChatGPT übersetzt Texte, Fotos und sogar Gespräche. Öffnungszeiten und Preise prüfen Sie aber immer nach."
+uebung:
+  schritte:
+    - "Kopieren Sie die Frage unten und setzen Sie sie in ChatGPT ein."
+    - "Lassen Sie sich danach im Sprachmodus einen der Sätze laut vorsprechen und sprechen Sie ihn nach."
+  frage: "Ich fahre bald nach Italien und spreche kein Wort Italienisch. Bring mir die fünf wichtigsten Sätze für Restaurant und Hotel bei. Schreib zu jedem Satz die deutsche Bedeutung und wie man ihn ausspricht."
+quiz:
+  - frage: "Sie haben eine E-Mail auf Englisch bekommen. Was können Sie tun?"
+    antworten:
+      - "Den Text in ChatGPT einfügen und um eine Übersetzung ins Deutsche bitten"
+      - "Nichts, ohne Englischkenntnisse geht es nicht"
+    richtig: 1
+    erklaerung: "ChatGPT übersetzt zuverlässig in beide Richtungen. Achtung nur bei E-Mails von Unbekannten – das könnte Betrug sein. Dazu später mehr."
+  - frage: "ChatGPT nennt Ihnen die Öffnungszeiten eines Museums. Wie verlässlich ist das?"
+    antworten:
+      - "Absolut verlässlich"
+      - "Ein guter Anhaltspunkt – auf der Museumsseite noch einmal nachsehen"
+    richtig: 2
+    erklaerung: "Solche Angaben ändern sich und können veraltet sein. Die offizielle Quelle hat Vorrang."

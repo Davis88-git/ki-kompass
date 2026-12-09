@@ -1,0 +1,54 @@
+titel: "Betrug mit KI erkennen"
+kurz: "Der Enkeltrick mit nachgemachter Stimme – und wie Sie sich schützen."
+dauer: 8
+text: |
+  Diese Lektion ist vielleicht die wichtigste im ganzen Kurs. Betrüger nutzen KI nämlich auch – und ältere Menschen sind ein beliebtes Ziel.
+
+  ## Der neue Enkeltrick
+  Mit KI lässt sich eine Stimme nachmachen. Dafür genügen Betrügern manchmal schon wenige Sekunden Tonaufnahme, zum Beispiel aus einem Video im Internet. Dann ruft „der Enkel“ an, weint, hatte einen Unfall oder ist in Schwierigkeiten – und braucht **sofort Geld**. Die Stimme klingt täuschend echt.
+
+  ## Woran Sie Betrug erkennen
+  - **Zeitdruck:** „Es muss jetzt sofort sein!“
+  - **Geheimhaltung:** „Sag niemandem etwas, auch nicht Mama!“
+  - **Geld:** Überweisung, Bargeld an einen „Boten“, Gutscheinkarten oder Kryptowährung.
+  - **Ungewöhnliche Nummer:** „Mein Handy ist kaputt, das ist eine neue Nummer.“
+  - **Starke Gefühle:** Angst, Mitleid, Panik – damit niemand in Ruhe nachdenkt.
+
+  ## Ihr Schutzschild: das Familien-Codewort
+  Vereinbaren Sie mit Ihren Kindern und Enkeln ein **geheimes Codewort**, das nur die Familie kennt. Ruft jemand in Not an, fragen Sie nach dem Codewort. Eine KI kennt es nicht.
+
+  ## Die goldene Regel
+  **Auflegen und zurückrufen.** Legen Sie auf und rufen Sie die Person unter der Nummer an, die Sie schon lange gespeichert haben. Ist alles in Ordnung, klärt sich der Spuk in einer Minute. Echte Familie versteht das immer.
+
+  ## Auch bei Nachrichten und E-Mails
+  KI schreibt heute fehlerfreie, persönliche Betrugs-Nachrichten. Früher halfen Rechtschreibfehler als Warnzeichen – darauf ist kein Verlass mehr. Klicken Sie nicht auf Links in unerwarteten Nachrichten von „Bank“, „Paketdienst“ oder „Finanzamt“.
+
+  ## Im Ernstfall
+  Wählen Sie die **110**. Die Polizei hilft – und lieber einmal zu viel angerufen als einmal zu wenig.
+merksatz: "Zeitdruck + Geheimhaltung + Geld = Betrug. Auflegen, unter der bekannten Nummer zurückrufen, nach dem Familien-Codewort fragen."
+uebung:
+  titel: "Machen Sie Ihre Familie sicher"
+  schritte:
+    - "Überlegen Sie sich ein Codewort, das nicht im Internet steht – also nicht den Namen des Hundes oder den Wohnort."
+    - "Sprechen Sie beim nächsten Familientreffen darüber. Erklären Sie auch den Enkeln, warum es wichtig ist."
+    - "Wenn Sie üben möchten: Kopieren Sie die Frage unten in ChatGPT und spielen Sie einen Betrugsanruf durch."
+  frage: "Ich möchte üben, einen Enkeltrick-Anruf zu erkennen. Spiel bitte einen Betrüger, der sich am Telefon als mein Enkel ausgibt. Ich versuche, dich zu entlarven. Wenn ich nach dem Familien-Codewort frage oder sage, dass ich zurückrufe, beende die Übung und erkläre mir, welche Warnzeichen es im Gespräch gab."
+quiz:
+  - frage: "Ihr „Enkel“ ruft von einer fremden Nummer an und braucht dringend 5.000 Euro. Was tun Sie?"
+    antworten:
+      - "Schnell zur Bank gehen, er klingt ja wie mein Enkel"
+      - "Auflegen und den Enkel unter seiner bekannten Nummer zurückrufen"
+    richtig: 2
+    erklaerung: "Stimmen können heute mit KI gefälscht werden. Der Rückruf unter der bekannten Nummer entlarvt jeden Betrüger."
+  - frage: "Welches Codewort ist gut geeignet?"
+    antworten:
+      - "Der Name des Hundes, der auf Facebook zu sehen ist"
+      - "Ein Wort, das nur die Familie kennt und nirgends im Internet steht"
+    richtig: 2
+    erklaerung: "Betrüger durchsuchen soziale Netzwerke. Das Codewort muss ein echtes Familiengeheimnis sein."
+  - frage: "Eine E-Mail ohne Rechtschreibfehler – ist sie deshalb echt?"
+    antworten:
+      - "Ja, Betrüger machen immer Fehler"
+      - "Nein, mit KI schreiben auch Betrüger fehlerfrei"
+    richtig: 2
+    erklaerung: "Fehlerfreie Sprache ist kein Echtheitsbeweis mehr. Achten Sie auf Druck, Geld und unerwartete Links."
