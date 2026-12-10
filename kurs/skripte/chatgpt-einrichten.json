@@ -1,0 +1,44 @@
+{
+ "lektion": "chatgpt-einrichten",
+ "quelle": "fbc4c7f742",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Schön, dass Sie wieder dabei sind. Heute holen wir uns ChatGPT direkt auf Ihr iPhone. Das dauert nur ein paar Minuten und ist völlig kostenlos."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Da freue ich mich schon drauf. Aber im App Store gibt es doch bestimmt ganz viele verschiedene Apps, oder? Worauf muss ich da achten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das ist ein sehr wichtiger Punkt, Thomas. Es gibt viele Nachahmer, die Geld verlangen. Die echte App heißt ganz schlicht ChatGPT und der Anbieter ist OpenAI. Achten Sie genau auf diesen Namen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn die App nach Geld fragt oder mir ein Abo andrehen will?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die kostenlose Version reicht für unseren Kurs völlig aus. Lassen Sie sich nicht drängen, wenn die App ein Bezahl-Abo anbietet. Ein Tipp auf Später oder das kleine Kreuz genügt völlig."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich mir denn dafür ein ganz neues Passwort merken?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, das ist das Schöne am iPhone. Sie können einfach Mit Apple fortfahren wählen. Dann nutzt die App Ihre bekannte Apple-ID und Sie müssen kein neues Passwort lernen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt ja wirklich unkompliziert. Und wenn bei mir auf dem Bildschirm etwas ganz anders aussieht als bei Ihnen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Keine Sorge, Apps verändern sich ab und zu. Sie können absolut nichts kaputt machen. Schauen Sie in Ruhe, was passt, und im Zweifel fragen Sie einfach nach. Merken Sie sich für heute: Die echte App heißt ChatGPT vom Anbieter OpenAI und die kostenlose Version genügt völlig. Probieren Sie es am besten gleich einmal aus, indem Sie den App Store auf Ihrem iPhone öffnen und die Schritte in Ruhe durchgehen."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "lektion": "ki-im-alltag",
+ "quelle": "de283fe648",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zur zweiten Lektion. Heute geht es um eine überraschende Nachricht: Künstliche Intelligenz steckt bereits mitten in Ihrem iPhone."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wirklich? Ich dachte immer, KI wäre etwas ganz Neues, das ich erst mühsam von Grund auf lernen muss."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, Sie fangen keineswegs bei null an. Viele Dinge, die Sie schon lange ganz selbstverständlich nutzen, funktionieren mit künstlicher Intelligenz."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "An welche Dinge denken Sie da zum Beispiel bei meinem iPhone?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Denken Sie an Siri. Wenn Sie Ihr iPhone etwas fragen und es Ihre gesprochene Stimme versteht, ist das künstliche Intelligenz. Auch wenn Sie eine Nachricht diktieren statt mühsam zu tippen und das Telefon daraus Text macht, arbeitet KI im Hintergrund."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das nutze ich tatsächlich ab und zu. Und wie sieht es mit den Fotos aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau dort auch. Wenn Sie in Ihrer Fotos-App nach Wörtern wie Hund oder Strand suchen, findet das Telefon diese Bilder sofort. Es erkennt sogar die Gesichter Ihrer Familie ganz von allein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Stimmt, das hat mich schon oft gewundert. Gibt es noch weitere Helfer im Alltag?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, Ihr Navigationsprogramm wie Apple Karten oder Google Maps. Es schätzt, wie lange Sie im Stau stehen werden, indem es die Bewegungen vieler Autos auswertet. Auch Ihr E-Mail-Programm sortiert unerwünschte Werbung aus, weil es gelernt hat, wie Spam aussieht. Und Programme wie die Übersetzen-App oder DeepL übertragen ganze Texte in Sekunden in andere Sprachen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Aber was ist denn dann das Neue an Programmen wie ChatGPT?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die älteren Helfer können jeweils nur eine einzige Sache gut. Neu sind Programme wie ChatGPT, die sehr viele verschiedene Aufgaben auf einmal übernehmen können. Sie schreiben Briefe, beantworten Fragen, beschreiben Fotos, schlagen Rezepte vor und erklären Dinge."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man hört dafür oft den Begriff Chatbot. Was bedeutet das genau?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Man spricht es Tschätt-Bot aus. Das kommt vom englischen Wort chatten, was einfach plaudern bedeutet. Man nennt sie auch KI-Assistenten. ChatGPT stammt von der amerikanischen Firma OpenAI. Es gibt auch ähnliche Helfer von anderen Firmen, wie Gemini von Google, Copilot von Microsoft oder Claude von Anthropic."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich die jetzt alle lernen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, überhaupt nicht. Sie funktionieren alle sehr ähnlich. In diesem Kurs üben wir mit ChatGPT, aber alles, was Sie hier lernen, gilt genauso für die anderen Programme."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das beruhigt mich sehr. Welchen Gedanken sollte man aus dieser Lektion mitnehmen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: KI ist nicht neu in Ihrem Leben: Siri, Diktieren, Fotosuche und Navi nutzen sie längst. Neu sind Assistenten wie ChatGPT, die fast alles ein bisschen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dazu auch eine kleine Übung für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, und zwar ganz ohne ChatGPT. Öffnen Sie einfach die Fotos-App auf Ihrem iPhone und tippen Sie unten auf die Lupe für die Suche. Tippen Sie ein Wort wie Garten, Kuchen oder Auto ein und staunen Sie: Das Telefon findet die passenden Bilder, obwohl Sie sie nie beschriftet haben. Probieren Sie das gleich einmal aus!"
+  }
+ ]
+}

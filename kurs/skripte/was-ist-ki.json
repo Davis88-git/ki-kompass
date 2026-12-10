@@ -1,0 +1,72 @@
+{
+ "lektion": "was-ist-ki",
+ "quelle": "0243c4ed45",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zu unserer ersten Lektion. Heute geht es um eine Frage, die sich derzeit viele Menschen stellen: Was genau ist eigentlich künstliche Intelligenz, kurz KI?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir. Man hört das Wort ja im Moment wirklich überall. Aber Anna, wie funktioniert so etwas? Computer gibt es schließlich schon lange."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein normales Computerprogramm arbeitet genau das ab, was ein Mensch ihm Schritt für Schritt vorgeschrieben hat. Das ist wie bei einem Kochrezept, an das man sich exakt halten muss."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und eine künstliche Intelligenz macht das nicht so?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, eine KI lernt aus Beispielen. Wenn man ihr viele Millionen Fotos von Katzen zeigt, findet sie darin ganz von selbst Muster. Danach erkennt sie auch auf einem neuen Foto eine Katze, obwohl ihr niemand erklärt hat, was Schnurrhaare sind."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt fast wie im Handwerk. Ein Lehrling lernt ja auch nicht nur aus dem Lehrbuch, sondern schaut dem Meister über die Schulter. Er macht es immer wieder nach, bis er ein Gefühl dafür hat."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein sehr schöner Vergleich. Genau so lernt die KI, nur eben mit unvorstellbar vielen Beispielen. Allerdings gibt es einen großen Unterschied: Die KI versteht überhaupt nicht, was sie da tut."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Sie denkt also nicht wie ein Mensch?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig. Eine KI ist kein Mensch, sie hat kein Bewusstsein, keine Gefühle und keine eigene Meinung. Sie ist auch kein Zauber, sondern reine Rechentechnik, die in den letzten Jahren einfach viel besser geworden ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann man ihr denn immer vertrauen, oder macht sie auch Fehler?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie ist keineswegs allwissend. Eine KI kann sich irren, und manchmal klingt sie dabei trotzdem sehr überzeugt. Man sollte ihre Antworten also stets mit gesundem Menschenverstand betrachten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Warum reden denn ausgerechnet jetzt alle darüber?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Weil es seit Ende 2022 Programme wie ChatGPT gibt. Damit kann jeder in ganz normaler Sprache reden. Man schreibt oder spricht einfach eine Frage hinein und bekommt eine Antwort, als würde man sich mit einem Menschen unterhalten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt wirklich spannend und eröffnet ganz neue Möglichkeiten."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau darum geht es in diesem Kurs. Zum Abschluss dieser ersten Einheit kommt hier unser Merksatz für Sie: KI ist ein Computerprogramm, das aus sehr vielen Beispielen lernt. Es ist nützlich, aber kein Mensch und nicht unfehlbar."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Behalten Sie diesen Gedanken im Kopf. Wir freuen uns schon auf die nächste Lektion mit Ihnen."
+  }
+ ]
+}

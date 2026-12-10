@@ -1,0 +1,68 @@
+{
+ "lektion": "wie-chatgpt-funktioniert",
+ "quelle": "c9a558b4ec",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen zu unserer heutigen Lektion! Wir sprechen darüber, wie ChatGPT eigentlich denkt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Ja, Anna, wenn man mit dem Programm schreibt, wirkt es ja fast so, als säße da ein sehr belesener Mensch am anderen Ende. Was passiert denn da wirklich?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Man kann sich das wie einen riesigen Lückentext vorstellen. ChatGPT hat Unmengen an Texten gelesen, wie Bücher, Webseiten und Zeitungsartikel. Daraus hat es gelernt, welche Wörter typischerweise aufeinander folgen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein Lückentext? Wie darf man sich das im Alltag vorstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Wenn Sie hören Morgenstund hat, dann ergänzen Sie sofort Gold im Mund. Genau so arbeitet ChatGPT, nur bei ganzen Sätzen und Absätzen. Es baut die Antwort Wort für Wort zusammen und wählt jeweils ein Wort, das gut passt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstehe, Fachleute nennen so etwas wohl ein Sprachmodell. Und weil es so viele Texte kennt, klingen die Antworten fast immer gut."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau, es ist ein wahrer Meister der Sprache. Aber Vorsicht: Gut klingen heißt nicht richtig sein. ChatGPT prüft nicht wie ein Lexikon nach, ob etwas stimmt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das heißt, das Programm kann auch mal danebenliegen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, manchmal erfindet es Dinge, die plausibel klingen. Fachleute nennen das Halluzinieren. Zudem hat es kein Gedächtnis wie ein Mensch. Es kann zwar berücksichtigen, was im aktuellen Gespräch gesagt wurde, aber es kennt Sie nicht wie ein Freund."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Weiß ChatGPT denn eigentlich, was heute in der Welt passiert ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nicht immer. Neuere Versionen können zwar im Internet nachschauen und zeigen dann ihre Quellen an, aber von Natur aus weiß es Tagesaktuelles nicht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dafür ein passendes Bild, das man sich gut merken kann?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Stellen Sie sich einen sehr belesenen, hilfsbereiten Praktikanten vor. Er hat fast alles schon einmal gelesen, formuliert ausgezeichnet und ist nie beleidigt. Aber er gibt nie zu, wenn er etwas nicht genau weiß."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Seine Arbeit ist also eine große Hilfe, aber wichtige Dinge sieht man trotzdem selbst noch einmal durch."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Besser könnte man es nicht sagen. Unser Merksatz lautet: ChatGPT setzt Antworten Wort für Wort aus gelernten Mustern zusammen. Darum klingt es immer gut – ist aber nicht immer richtig. Behalten Sie das im Hinterkopf, wenn Sie die App bedienen!"
+  }
+ ]
+}
