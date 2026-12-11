@@ -1,0 +1,68 @@
+{
+ "lektion": "sprechen-statt-tippen",
+ "quelle": "cc9e916e56",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Schön, dass Sie wieder dabei sind. Heute lernen wir, wie Sie mit ChatGPT ganz einfach sprechen können, anstatt mühsam auf dem kleinen Bildschirm zu tippen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist eine große Erleichterung. Auf den kleinen Tasten vertippt man sich ja doch recht schnell. Welche Möglichkeiten gibt es denn?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die erste Möglichkeit ist das Diktieren. Neben dem Eingabefeld sehen Sie ein kleines Mikrofon. Tippen Sie darauf, sprechen Sie Ihre Frage und tippen Sie danach auf das Häkchen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und dann erscheint meine Frage einfach als Text im Feld?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Sie können den Text in Ruhe noch einmal prüfen und dann abschicken. Fragt Ihr iPhone beim ersten Mal nach dem Zugriff auf das Mikrofon, tippen Sie einfach auf Erlauben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt unkompliziert. Und was ist die zweite Möglichkeit?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das ist eine richtige Unterhaltung mit Stimme. Rechts neben dem Eingabefeld gibt es ein Symbol mit mehreren senkrechten Strichen, das wie eine kleine Schallwelle aussieht. Wenn Sie darauf tippen, antwortet ChatGPT mit einer Stimme, fast wie am Telefon."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann ich ChatGPT dann auch unterbrechen, wenn mir eine Antwort zu ausführlich wird?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, Sie können das Gespräch jederzeit unterbrechen. Sprechen Sie einfach in normalem Tempo, wie mit einem Menschen. Am besten klappt das in einer ruhigen Umgebung."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie beende ich so eine Unterhaltung wieder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dazu tippen Sie einfach auf das Kreuz oder auf Beenden. Hinterher können Sie das ganze Gespräch sogar noch einmal als Text nachlesen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Sehr praktisch. Was ist unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der Merksatz lautet: Mikrofon ist gleich Diktieren. Schallwellen-Symbol ist gleich richtiges Gespräch mit Stimme."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das lässt sich leicht behalten."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie es doch gleich aus! Tippen Sie auf das Schallwellen-Symbol und sagen Sie zum Beispiel: Ich möchte am Wochenende einen Vogelkasten mit meinen Enkeln bauen. Was brauchen wir dafür? Stellen Sie gern eine Rückfrage und schauen Sie sich danach den Text an."
+  }
+ ]
+}

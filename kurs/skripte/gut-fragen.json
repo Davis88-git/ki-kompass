@@ -1,0 +1,68 @@
+{
+ "lektion": "gut-fragen",
+ "quelle": "983bb2fada",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute geht es darum, wie Sie mit geschickten Fragen viel bessere Antworten von ChatGPT bekommen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Anna, manchmal tippe ich eine Frage ein und die Antwort passt einfach nicht so recht. Woran liegt das?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehen Sie ChatGPT wie einen neuen Mitarbeiter: Je besser Sie den Auftrag beschreiben, desto besser wird das Ergebnis. Als früherer Berater wissen Sie ja, ein gutes Briefing ist die halbe Miete."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein! Aber wie gebe ich der KI denn so eine gute Arbeitsanweisung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dazu gibt es drei einfache Kniffe. Der erste Kniff: Sagen Sie, wer Sie sind. Wenn Sie schreiben: Ich bin 70, kein Computerexperte und möchte etwas Bestimmtes, dann lässt ChatGPT das Fachchinesisch sofort weg."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist schon mal sehr hilfreich. Und wie lautet der zweite Kniff?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sagen Sie genau, was Sie wollen. Statt nur zu schreiben: Erzähl mir was über Rasen, fragen Sie lieber: Mein Rasen hat braune Flecken. Woran kann das liegen, und was kann ich im Herbst dagegen tun?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Klar, dann weiß die KI genau, worauf es ankommt. Was ist der dritte Kniff?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sagen Sie, wie die Antwort aussehen soll. Zum Beispiel: Bitte in fünf kurzen Punkten, als Tabelle, nur auf Deutsch ohne englische Begriffe, oder so erklärt, dass es ein Zehnjähriger versteht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das passt ja wunderbar, wenn man Geschenke für die Enkelkinder sucht!"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Schreiben Sie nicht bloß: Geschenk Enkel. Formulieren Sie lieber: Mein Enkel wird 8 und interessiert sich für Dinosaurier und Werkzeug. Schlage mir fünf Geschenkideen bis 30 Euro vor, die man nicht mit dem Handy spielt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was mache ich, wenn die Antwort trotzdem noch nicht perfekt ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann feilen Sie einfach weiter. Sagen Sie: Gut, aber bitte ausführlicher zu Punkt 3. Oder: Das kenne ich schon, gibt es noch andere Ideen?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man führt also einfach ein ganz normales Gespräch weiter."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Unser Merksatz für heute lautet: Wer bin ich? Was will ich? Wie soll die Antwort aussehen? Je genauer der Auftrag, desto besser das Ergebnis. Probieren Sie jetzt gleich unsere Übung zur Steckdose in der Werkstatt aus und feilen Sie an der Antwort!"
+  }
+ ]
+}

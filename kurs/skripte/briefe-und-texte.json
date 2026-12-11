@@ -1,0 +1,60 @@
+{
+ "lektion": "briefe-und-texte",
+ "quelle": "1fb28e9582",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Heute geht es um eine der größten Stärken von ChatGPT: das Schreiben von Briefen, E-Mails und Glückwünschen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt sehr praktisch. Wobei kann mir das Programm denn im Alltag helfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zum Beispiel bei einem Schreiben an die Versicherung, die Hausverwaltung oder eine Behörde. Auch Beschwerden, die bestimmt, aber freundlich klingen sollen, gelingen damit leicht. Ebenso Glückwünsche zum Geburtstag oder eine kleine Rede für die Familienfeier."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie gehe ich da am besten vor? Muss ich schon vorher ganze Sätze formulieren?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, Stichworte genügen völlig. Erzählen Sie ChatGPT einfach: An wen schreiben Sie, worum geht es und welcher Ton ist gewünscht? Sie bekommen sofort einen schnellen Entwurf ohne Rechtschreibfehler."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn mir der Entwurf noch nicht ganz gefällt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann schreiben Sie einfach: Bitte etwas persönlicher oder bitte förmlicher. Sie passen den Text so lange an, bis er sich wirklich nach Ihnen anhört."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dabei auch Dinge, auf die man achten sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz wichtig: Lesen Sie jeden Text vor dem Abschicken selbst durch. Prüfen Sie Namen, Daten und Beträge. Persönliche Angaben wie Kontonummer, Versicherungsnummer oder Adresse lassen Sie weg und tragen sie erst später selbst ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstehe, und bei wichtigen rechtlichen Angelegenheiten ersetzt das Programm natürlich keinen Anwalt oder Verbraucherschutz. Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "ChatGPT schreibt den Entwurf – Sie prüfen, passen an und unterschreiben. Persönliche Nummern tragen Sie selbst ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das kann man sich gut merken. Haben wir auch wieder eine kleine Übung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja! Lassen Sie ChatGPT doch einmal einen herzlichen Geburtstagsgruß für eine Enkelin verfassen und bitten Sie danach um eine zweite, lustigere Fassung. Probieren Sie es einfach gleich in Ihrer App aus!"
+  }
+ ]
+}

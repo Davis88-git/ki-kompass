@@ -1,0 +1,68 @@
+{
+ "lektion": "erstes-gespraech",
+ "quelle": "0e43edede5",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Heute wird es besonders spannend, denn Sie führen Ihr allererstes Gespräch mit ChatGPT."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Da bin ich neugierig. Wie fange ich denn überhaupt an?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz einfach. Unten in der App sehen Sie ein Eingabefeld. Tippen Sie hinein, schreiben Sie Ihre Frage und tippen Sie danach auf den Pfeil daneben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und dann muss ich warten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nur ein paar Sekunden, dann erscheint schon die Antwort. Sie müssen dafür keine besonderen Befehle lernen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich denn auf eine ganz bestimmte Wortwahl achten oder Angst vor Tippfehlern haben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Überhaupt nicht. Schreiben Sie einfach so, wie Sie einen Menschen fragen würden. Tippfehler sind kein Problem, ChatGPT versteht Sie trotzdem. Sie dürfen gerne Bitte schreiben, aber es ist kein Muss."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was mache ich, wenn mir die Antwort nicht gefällt oder sie zu kompliziert ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das ist das Besondere: Sie können jederzeit nachhaken. ChatGPT merkt sich, worüber Sie sprechen. Ist ein Text zu lang, schreiben Sie einfach: Bitte kürzer. Ist etwas unklar, fragen Sie: Was meinst du mit diesem Wort?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Darf ich die künstliche Intelligenz denn duzen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, absolut. ChatGPT duzt Sie meistens auch. Und wenn Sie über ein völlig neues Thema sprechen wollen, tippen Sie oben einfach auf das Symbol mit dem Stift auf dem Blatt. Alte Unterhaltungen finden Sie oben links im Menü wieder."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt wirklich unkompliziert. Wie lautet unser heutiger Merksatz?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Fragen Sie ChatGPT so, wie Sie einen Menschen fragen würden, und haken Sie ruhig nach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und jetzt sollten wir das gleich mal ausprobieren, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Öffnen Sie die App und tippen Sie Ihre erste Frage ein. Fragen Sie zum Beispiel, wobei Ihnen die App im Alltag helfen kann. Wenn die Antwort da ist, schreiben Sie einfach hinterher: Das war mir zu lang, bitte in drei Sätzen. Probieren Sie es direkt aus!"
+  }
+ ]
+}
