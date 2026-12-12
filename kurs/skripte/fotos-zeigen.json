@@ -1,0 +1,76 @@
+{
+ "lektion": "fotos-zeigen",
+ "quelle": "db8f1245fd",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zu unserer heutigen Lektion. Wir schauen uns an, wie Sie ChatGPT Fotos zeigen und Fragen dazu stellen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt spannend. Die künstliche Intelligenz kann also nicht nur geschriebenen Text lesen, sondern auch Bilder betrachten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz genau. Sie machen einfach ein Foto, schicken es mit Ihrer Frage ab und bekommen eine Antwort."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wofür kann man das im Alltag denn gebrauchen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Da gibt es viele Möglichkeiten. Im Garten können Sie fragen, was das für eine Pflanze ist, oder in der Werkstatt, was eine Fehlermeldung an der Heizung bedeutet. Sie können auch einen Beipackzettel fotografieren und sich das Kleingedruckte in einfachen Worten zusammenfassen lassen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist praktisch. Im Urlaub geht das sicher auch mit einer fremden Speisekarte, oder zu Hause mit dem Inhalt des Kühlschranks, wenn man wissen will, was man kochen kann."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Und es geht ganz unkompliziert: Links neben dem Eingabefeld ist ein Plus-Zeichen. Wenn Sie darauf tippen, können Sie die Kamera wählen für ein neues Foto oder ein Bild aus Ihren vorhandenen Fotos aussuchen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich dem Telefon dafür erst etwas erlauben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, beim ersten Mal fragt Ihr iPhone, ob ChatGPT auf die Kamera oder Ihre Fotos zugreifen darf. Das müssen Sie erlauben. Bei den Fotos können Sie auch nur einzelne Bilder freigeben. Danach tippen Sie Ihre Frage ein und schicken alles ab."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es Dinge, bei denen man vorsichtig sein sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Fotografieren Sie bitte keine Ausweise, Bankkarten oder Briefe mit Kontonummern. Zudem kann sich die künstliche Intelligenz irren. Bei Gesundheitsfragen ist die Antwort nur ein erster Hinweis und kein Ersatz für einen Arzt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Also bei Pilzen, Beeren, Elektrik oder Medikamenten niemals allein auf die Antwort vertrauen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig, bei allem, was gefährlich sein könnte, fragen Sie bitte zusätzlich immer einen Fachmann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der Merksatz lautet: Plus-Zeichen, Foto, Frage dazu. Bei Pilzen, Medikamenten und Elektrik entscheidet immer ein Fachmann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Haben wir dazu auch wieder eine kleine Übung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, probieren Sie es gleich aus. Suchen Sie sich eine Pflanze, ein Werkzeug oder ein Schild in der Nähe. Tippen Sie auf das Plus-Zeichen, wählen Sie die Kamera und machen Sie ein Foto. Fragen Sie dann: Was ist auf diesem Foto zu sehen? Erkläre es mir in einfachen Worten und sag mir eine interessante Kleinigkeit dazu."
+  }
+ ]
+}

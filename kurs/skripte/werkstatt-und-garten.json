@@ -1,0 +1,76 @@
+{
+ "lektion": "werkstatt-und-garten",
+ "quelle": "49253487d3",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute sprechen wir darüber, wie Ihnen ChatGPT in der Werkstatt, im Haus und im Garten helfen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Grüß Sie! Das klingt spannend. Kann mir die künstliche Intelligenz denn wirklich beim praktischen Heimwerken helfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz bestimmt. Man kann sich ChatGPT wie einen erfahrenen Kollegen vorstellen, den man jederzeit anrufen kann. Er hat nicht immer recht, aber oft eine sehr gute Idee."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und bei welchen Aufgaben hilft dieser Kollege am besten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zum Beispiel beim Planen und Berechnen. Sie können fragen, wie viele Dielen und Schrauben Sie für eine Terrasse aus Lärchenholz brauchen oder wie viel Estrich für einen Raum nötig ist. Auch welche Wandfarbe für einen feuchten Keller passt, weiß das Programm."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Rechnet das System denn immer ganz genau?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nicht zwingend. Lassen Sie sich daher am besten immer den Rechenweg zeigen. Sagen Sie einfach: Bitte zeig mir, wie du gerechnet hast. So sehen Sie sofort, ob das Ergebnis stimmt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein guter Rat. Hilft das Ganze auch bei der Fehlersuche?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Sie können ein Foto von einem tropfenden Wasserhahn machen und nach der Reparatur fragen. Sie können auch fragen, was Sie prüfen sollten, wenn der Rasenmäher nach dem Winter nicht anspringt, oder wann man am besten Apfelbäume schneidet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Beim Arbeiten habe ich aber ungern lange Texte vor mir."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dafür gibt es eine praktische Lösung: Bitten Sie einfach darum, Ihnen nur den ersten Schritt zu erklären. Sagen Sie dazu: Wenn ich fertig bin, sage ich weiter. So haben Sie immer nur das im Blick, woran Sie gerade arbeiten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es denn Arbeiten, bei denen man vorsichtig sein muss?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, Sicherheit geht immer vor. Bei Strom, Gas, Statik und Dacharbeiten ersetzt die künstliche Intelligenz keinen Fachbetrieb. Was eine Erlaubnis oder eine Abnahme braucht, bleibt Sache des Fachmanns."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr wichtiger Punkt. Was nehmen wir als Merksatz mit?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Lassen Sie sich Rechenwege zeigen und Anleitungen Schritt für Schritt geben. Bei Strom, Gas und Statik entscheidet der Fachbetrieb."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und für heute gibt es auch wieder eine kleine Übung, nicht wahr?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Denken Sie an ein kleines Projekt, etwa ein einfaches Hochbeet aus Holz für den Garten. Bitten Sie um eine Material- und Werkzeugliste und nur den ersten Schritt, und antworten Sie dann mit weiter. Probieren Sie es einfach gleich einmal aus!"
+  }
+ ]
+}
