@@ -1,0 +1,64 @@
+{
+ "lektion": "beraterwissen",
+ "quelle": "76e8562436",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Schön, dass Sie wieder dabei sind. Heute geht es darum, wie Sie Ihr eigenes Wissen und Ihre Erfahrung mit ChatGPT verbinden können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir. Anna, als früherer Berater hat man doch jahrelang Informationen sortiert und Entscheidungen vorbereitet. Kann die künstliche Intelligenz da überhaupt mithalten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie ist genau dabei richtig gut! ChatGPT hilft Ihnen beim Zusammenfassen und Strukturieren. Sie können zum Beispiel ein Vereinsprotokoll oder die Nebenkostenabrechnung einfügen und fragen: Fasse das in fünf Punkten zusammen, was ist für mich wichtig?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart Zeit beim Lesen. Und wie hilft das bei einer eigenen Entscheidung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Wenn Sie zum Beispiel überlegen, Ihr Haus altersgerecht umzubauen, fragen Sie einfach: Welche Fragen sollte ich klären und in welcher Reihenfolge? ChatGPT liefert Ihnen dazu eine übersichtliche Gliederung, eine Tabelle oder eine Liste mit Argumenten dafür und dagegen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Aber stimmt das Programm einem nicht meistens einfach nur zu?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau, von sich aus ist ChatGPT oft etwas zu freundlich. Nutzen Sie die App deshalb als Sparringspartner, also als Trainingspartner für das Denken. Bitten Sie ausdrücklich um Widerspruch: Spiele den kritischen Gegenpart und nenne mir die drei größten Schwachstellen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man verlangt also gezielt Gegenwind. Kann man der App dafür auch eine bestimmte Rolle geben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja. Schreiben Sie zum Beispiel: Antworte wie ein erfahrener Steuerberater. Oder: Erkläre es wie ein Lehrer für Zehnjährige. Dadurch verändern sich Tonfall und Blickwinkel."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist praktisch. Wo liegen denn die Grenzen bei der Sache?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das Programm kennt Ihre Lage nur so gut, wie Sie sie beschreiben. Außerdem können Zahlen, Gesetze und Steuerregeln veraltet oder falsch sein. Fragen Sie bei wichtigen Schritten eine Fachperson und geben Sie keine vertraulichen Unterlagen in den Chat ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstanden, die Verantwortung bleibt bei einem selbst. Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hier ist er: Nutzen Sie ChatGPT als Sparringspartner: zum Zusammenfassen, Strukturieren und für Gegenargumente. Das Urteil bleibt bei Ihnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich in der Übung aus. Lassen Sie sich bei einer Frage zum Kauf eines Elektroautos helfen und verlangen Sie danach den kritischen Gegenspieler. Viel Erfolg dabei!"
+  }
+ ]
+}

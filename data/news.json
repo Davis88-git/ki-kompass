@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "wochen": [
+  {
+   "woche": "2026-W50",
+   "erstellt": "2026-12-13T20:05:41Z",
+   "modell": "gemini-3.8-flash",
+   "meldungen": [
+    {
+     "title": "KI in der Verwaltung: Bund will vollautomatische Bescheide per Gesetz erlauben",
+     "url": "https://www.heise.de/news/KI-in-der-Verwaltung-Bund-will-vollautomatische-Bescheide-per-Gesetz-erlauben-11556280.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+     "source": "heise online",
+     "published": "2026-12-10T14:25:00Z",
+     "headline": "Behörden: Bund plant automatische Bescheide durch KI",
+     "what": "Die Bundesregierung plant ein neues Gesetz für die öffentliche Verwaltung. Künftig soll künstliche Intelligenz einfache Massenverfahren eigenständig entscheiden dürfen. Zudem sollen bestimmte Anträge nach drei Monaten Wartezeit automatisch als genehmigt gelten.",
+     "meaning": "Für Sie bedeutet das, dass behördliche Anträge in Zukunft schneller bearbeitet werden könnten, manche Entscheidungen allerdings direkt vom Computer gefällt werden.",
+     "lesson": "regeln-fuer-ki"
+    },
+    {
+     "title": "Lokale KI macht Tippen überflüssig | c't 3003",
+     "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+     "source": "heise online",
+     "published": "2026-12-11T14:00:00Z",
+     "headline": "Sprache statt Tastatur: Diktieren mit lokaler KI im Test",
+     "what": "Die Fachzeitschrift c't hat Diktierprogramme getestet, die auf künstlicher Intelligenz beruhen. Diese wandeln gesprochene Worte zwei- bis dreimal schneller in geschriebenen Text um als das normale Tippen. Die getesteten Programme laufen direkt auf dem eigenen Gerät und kommen ohne Datenübertragung ins Internet (Cloud) sowie ohne Monatsabo aus.",
+     "meaning": "Sie können längere Texte oder Notizen künftig einfach flüssig einsprechen, anstatt mühsam jeden Buchstaben einzeln auf der Tastatur zu tippen.",
+     "lesson": "sprechen-statt-tippen"
+    },
+    {
+     "title": "Trotz OpenAI-Partnerschaft: Mattel entwickelt kein KI-Spielzeug für Kinder",
+     "url": "https://www.heise.de/news/Trotz-OpenAI-Partnerschaft-Mattel-entwickelt-kein-KI-Spielzeug-fuer-Kinder-11556226.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+     "source": "heise online",
+     "published": "2026-12-10T13:23:00Z",
+     "headline": "Schutz im Kinderzimmer: Mattel verzichtet auf KI in Spielzeugen",
+     "what": "Der große Spielwarenhersteller Mattel hat entschieden, vorerst kein Spielzeug mit künstlicher Intelligenz für Kinder zu entwickeln. Hintergrund sind wachsende rechtliche Hürden durch Gesetzgeber und Einschränkungen durch Händler.",
+     "meaning": "Wenn Sie nach Geschenken für Ihre Enkelkinder suchen, müssen Sie bei dieser Marke keine Sorge vor unkontrollierbaren Sprachfunktionen oder Datenaufzeichnungen im Kinderzimmer haben.",
+     "lesson": "mit-den-enkeln"
+    }
+   ]
+  }
+ ]
+}

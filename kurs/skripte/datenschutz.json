@@ -1,0 +1,64 @@
+{
+ "lektion": "datenschutz",
+ "quelle": "d10dabcc62",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Heute sprechen wir darüber, was Sie ChatGPT anvertrauen können und was Sie lieber für sich behalten sollten. Denn alles, was Sie schreiben oder zeigen, wird an die Firma OpenAI geschickt und dort verarbeitet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich mir da jetzt Sorgen machen, Anna? Wie entscheide ich denn im Alltag, was ich eingeben darf?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, Angst müssen Sie nicht haben, aber ein wenig Aufmerksamkeit hilft. Merken Sie sich einfach die Postkarten-Regel: Schreiben Sie der KI nur das, was Sie auch auf eine offene Postkarte schreiben würden. Da könnte der Briefträger mitlesen, und es wäre nicht schlimm."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein anschauliches Bild. Was gehört denn auf keinen Fall in den Chat?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Niemals Passwörter, PINs oder TANs. Auch keine Kontonummern, Kreditkartendaten, Steuer- oder Ausweisnummern. Zeigen Sie der App auch keine Fotos von Ausweisen oder Kontoauszügen. Ebenso tabu sind genaue Gesundheitsdaten mit Ihrem Namen oder Geheimnisse anderer Menschen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstanden. Und was darf ich ChatGPT ohne Bedenken fragen oder zeigen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz vieles! Allgemeine Fragen zu Gesundheit, Geld oder Recht sind völlig in Ordnung, solange keine echten Namen oder Nummern dabei sind. Auch Ihr Alter, Ihre Hobbys, Vornamen aus der Familie oder Fotos von Pflanzen, Werkzeugen und Speisekarten können Sie bedenkenlos teilen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es denn auch einen Schalter, damit meine Unterhaltungen nicht zur Verbesserung der KI genutzt werden?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, in den Einstellungen. Tippen Sie oben links auf das Menü mit den Strichen, dann auf Ihren Namen oder auf Einstellungen. Unter Datenkontrollen finden Sie einen Schalter, der in etwa Das Modell für alle verbessern heißt. Den können Sie einfach ausschalten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn ich mal ein altes Gespräch ganz löschen möchte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das geht auch im Menü oben links. Halten Sie das Gespräch dort einfach länger mit dem Finger gedrückt, dann können Sie es löschen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie lautet unser heutiger Merksatz?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Postkarten-Regel: Nur schreiben, was auch auf einer Postkarte stehen dürfte. Passwörter, Nummern und Ausweise nie."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie es am besten gleich aus: Öffnen Sie die Einstellungen in der App und prüfen Sie den Schalter bei den Datenkontrollen. Wenn Sie ihn nicht finden, fragen Sie einfach ChatGPT selbst danach!"
+  }
+ ]
+}
