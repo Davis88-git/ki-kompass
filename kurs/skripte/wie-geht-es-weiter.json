@@ -1,0 +1,52 @@
+{
+ "lektion": "wie-geht-es-weiter",
+ "quelle": "e150de5c35",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlichen Glückwunsch! Sie sind bei der letzten Lektion unseres Kurses angekommen. Heute sprechen wir darüber, wie es nun weitergeht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Auch von mir einen herzlichen Glückwunsch! Sie wissen jetzt, was künstliche Intelligenz ist, wie man sie nutzt und worauf man achten muss. Damit wissen Sie bereits mehr als viele andere. Anna, worüber werden wir in nächster Zeit in den Nachrichten hören?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die Entwicklung geht schnell weiter. Ein großes Thema sind sogenannte KI-Agenten. Das sind Assistenten, die nicht nur antworten, sondern eigenständig Aufgaben erledigen, wie einen Tisch im Restaurant zu reservieren oder Formulare auszufüllen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt spannend. Und wo wird künstliche Intelligenz sonst noch eingesetzt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Im Auto reicht es vom verbesserten Sprachassistenten bis zum Fahren ohne Fahrer, was in manchen Städten der Welt schon getestet wird. In der Medizin hilft KI bei der Früherkennung von Krankheiten und der Entwicklung neuer Medikamente. Und im Haus sprechen Assistenten künftig mit Heizung, Fernseher und Licht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das sind viele Neuerungen auf einmal. Wie geht man am besten damit um, ohne sich überfordert zu fühlen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Bleiben Sie einfach gelassen. Nicht jede Neuigkeit ist eine Revolution, und vieles kommt später oder anders als angekündigt. Mit Ihrer Lebenserfahrung und den drei Fragen aus der Lektion über echte und gefälschte Inhalte können Sie Nachrichten bestens einordnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie bleibt man im Alltag am Ball?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz entspannt. Lesen Sie jede Woche die einfach erklärten KI-Nachrichten hier im KI-Kompass. Fragen Sie ChatGPT jeden Tag eine Kleinigkeit, wenn Ihnen im Alltag etwas einfällt, denn Übung macht den Meister. Erzählen Sie in der Familie davon, und öffnen Sie die Lektionen bei Bedarf einfach noch einmal."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Für den Abschluss gibt es auch wieder eine schöne Übung. Kopieren Sie den vorgegebenen Fragetext in ChatGPT und lassen Sie sich sieben alltagstaugliche Vorschläge für Ihre Woche machen. Probieren Sie in den nächsten Tagen mindestens einen davon aus."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz für Ihre Zukunft mit der künstlichen Intelligenz lautet: Neugierig bleiben, ruhig ausprobieren, kritisch nachfragen – dann sind Sie für alles Neue gut gerüstet. Wir wünschen Ihnen weiterhin viel Freude beim Entdecken!"
+  }
+ ]
+}

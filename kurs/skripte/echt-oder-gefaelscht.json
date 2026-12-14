@@ -1,0 +1,68 @@
+{
+ "lektion": "echt-oder-gefaelscht",
+ "quelle": "4dd5c0d77b",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Schön, dass Sie wieder dabei sind. Heute sprechen wir über die Frage: Ist ein Bild oder Video echt oder gefälscht?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Künstliche Intelligenz kann ja inzwischen täuschend echte Aufnahmen erzeugen. Wie nennt man solche Fälschungen noch gleich?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Man nennt sie Deepfakes, gesprochen Diep-Fäiks, also tiefe Fälschungen. Damit können Fotos und Videos von Ereignissen erzeugt werden, die nie stattgefunden haben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wo begegnet man diesen Fälschungen denn typischerweise?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Häufig in WhatsApp-Gruppen oder auf Facebook, oft mit dem Satz: Das zeigen die Medien nicht! Auch in der Werbung sieht man sie, wenn bekannte Fernsehmoderatoren angeblich eine Geldanlage oder ein Wundermittel empfehlen. Das ist fast immer gefälscht. Und bei politischen Themen tauchen sie auf, um Menschen zu empören."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es denn typische Bildfehler, an denen man das erkennen kann?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Manchmal schon. Achten Sie auf Hände mit zu vielen oder seltsamen Fingern und auf Schrift im Hintergrund, die keinen Sinn ergibt. Auch zu glatte Haut, merkwürdige Ohren, Brillen oder Schmuck fallen auf. Bei Videos passen mitunter die Lippen nicht ganz zum Gesagten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Also reicht es, auf solche Details zu achten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Leider nein, denn die Fälschungen werden immer besser. Nutzen Sie lieber drei einfache Fragen zur Prüfung. Erstens: Wer hat das verbreitet? Ein bekannter Sender, eine Zeitung oder nur ein Freund von einem Freund?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie lauten die anderen beiden Fragen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zweitens: Berichten andere darüber? Wenn etwas Großes passiert, steht es auch bei der Tagesschau oder in Ihrer Zeitung. Drittens: Was will es bei mir auslösen? Starke Wut oder Angst ist ein Warnsignal, denn Falschmeldungen wollen schnelle Weiterleitungen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn man sich trotzdem nicht sicher ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann gilt: Im Zweifel einfach nicht weiterleiten! Sie können auch bei Faktencheckern wie dem ARD-Faktenfinder oder Correctiv nachsehen, die viele Behauptungen prüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Merken wir uns also: Wer hat es verbreitet? Berichten andere darüber? Will es mich wütend machen? Im Zweifel: nicht weiterleiten."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Probieren Sie es gern in Ihrer ChatGPT-App aus. Beschreiben Sie eine Nachricht, die Ihnen komisch vorkam, und fragen Sie nach Warnzeichen. Wenn ChatGPT von aktuellen Ereignissen berichtet, prüfen Sie es zusätzlich auf tagesschau.de nach."
+  }
+ ]
+}
