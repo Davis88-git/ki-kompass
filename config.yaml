@@ -5,17 +5,14 @@ site:
   short_name: "KI-Kompass"         # Name unter dem Homescreen-Icon (kurz halten)
   description: "Künstliche Intelligenz verstehen und nutzen – in Ihrem Tempo"
   timezone: "Europe/Berlin"
-  # Knopf "Marco fragen" (auf jeder Lektion und der Hilfe-Seite). Leer = kein Knopf.
-  # Achtung: Repo und Seite sind öffentlich – eine Telefonnummer stünde dann im Netz.
-  # Beispiele: "https://wa.me/4917012345678" (WhatsApp), "sms:+4917012345678", "mailto:name@example.org"
-  help_text: "Marco fragen"
-  help_link: ""
+  # Persönliches (Name, Interessen, KI-App, Helfer-Kontakt) steht NICHT hier, sondern im Profil, das jede
+  # Person im Browser anlegt (Seite "Mein Profil") – es bleibt auf dem Gerät.
 
-# Wer lernt hier? Fließt in die Hörfassungen und die Wochen-Nachrichten ein.
+# Wer lernt hier? Fließt in die Hörfassungen ein – allgemein halten, sie sind für alle gleich.
 audience: >-
-  Ein Mann um die 70 aus Deutschland, Einsteiger ohne Vorkenntnisse und ohne Englischkenntnisse.
-  Früher Unternehmensberater, handwerklich interessiert, Großvater mehrerer Enkelkinder.
-  Nutzt ein iPhone und lernt mit der ChatGPT-App.
+  Erwachsene Einsteiger jeden Alters aus dem deutschsprachigen Raum, ohne Vorkenntnisse und ohne
+  Englischkenntnisse. Sie nutzen ein Smartphone und lernen mit einem KI-Assistenten ihrer Wahl
+  (z. B. ChatGPT, Gemini, Claude oder Copilot).
 
 models:
   primary: "gemini-3.8-flash"
@@ -49,9 +46,8 @@ audio:
 news:
   enabled: true
   audience: >-
-    Ein Mann um die 70, KI-Einsteiger ohne Englischkenntnisse, früher Unternehmensberater, handwerklich
-    interessiert, Großvater mehrerer Enkelkinder. Will verstehen, was in der Welt der KI passiert, und
-    wissen, was davon ihn im Alltag betrifft.
+    Erwachsene KI-Einsteiger jeden Alters ohne Englischkenntnisse und ohne Technik-Vorwissen. Sie wollen
+    verstehen, was in der Welt der KI passiert, und wissen, was davon sie im Alltag betrifft.
   items_per_week: 3
   keep_weeks: 12                   # so viele Wochen bleiben im Archiv sichtbar
   lookback_hours: 170              # 7 Tage + Puffer
@@ -62,10 +58,10 @@ news:
   seen_retention_days: 30
   topics:
     - "Sicherheit: Betrug mit KI, gefälschte Stimmen, Bilder und Videos, Warnungen der Polizei oder Verbraucherschützer"
-    - "Neuerungen in ChatGPT, Siri und anderen KI-Assistenten, die ein normaler Nutzer sofort ausprobieren kann"
-    - "KI im Alltag: Gesundheit, Mobilität, Einkaufen, Behörden, Familie"
+    - "Neuerungen in ChatGPT, Gemini, Claude, Copilot, Siri und anderen KI-Assistenten, die ein normaler Nutzer sofort ausprobieren kann"
+    - "KI im Alltag: Gesundheit, Mobilität, Einkaufen, Behörden, Familie, Haus und Garten, Reisen"
     - "Große Meilensteine und Entscheidungen, über die man spricht (Politik, Gesetze wie der EU AI Act, große Firmen)"
-    - "KI und Arbeit: Beratung, Handwerk, Mittelstand"
+    - "KI und Arbeit: Büro, Handwerk, Mittelstand, Ehrenamt"
   exclusions:
     - "Börsenkurse, Finanzierungsrunden und Firmenbewertungen"
     - "Technische Details für Entwickler (Programmierung, Benchmarks, Modell-Architektur)"

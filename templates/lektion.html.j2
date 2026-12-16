@@ -1,11 +1,11 @@
 {% extends "base.html.j2" %}
 {% block title %}{{ l.titel }} · {{ site.title }}{% endblock %}
 {% block main %}
-<p class="kicker crumb"><a href="./">Übersicht</a> · Teil {{ l.module_index }}: {{ l.module }} · Lektion {{ l.number }} von {{ total }}</p>
+<p class="kicker crumb"><a href="./">Übersicht</a> · Teil {{ l.module_index }}: {{ l.module }} · <span data-position="{{ l.id }}">Lektion {{ l.number }} von {{ total }}</span></p>
 <div id="lesetext">
   <h1>{{ l.titel }}</h1>
   <p class="lead">{{ l.kurz }}</p>
-  <p class="muted">⏱ ca. {{ l.dauer }} Minuten · Sie können jederzeit pausieren.</p>
+  <p class="muted">⏱ ca. {{ l.dauer }} Minuten{% if l.interesse_label %} · Wahl-Thema „{{ l.interesse_label }}“{% endif %} · Sie können jederzeit pausieren.</p>
 </div>
 
 <section class="card listen" aria-label="Anhören">
@@ -31,19 +31,38 @@
     <p class="label">💡 Merksatz</p>
     <p>{{ l.merksatz }}</p>
   </aside>
+{% if l.anleitung %}
+  <section class="card anleitung">
+    <h2>📱 {{ l.anleitung.titel }}</h2>
+{% for v in l.anleitung.varianten %}
+    <div data-assistent="{{ v.key }}"{% if not v.standard %} hidden{% endif %}>
+      <p class="label">{{ v.name }}</p>
+      <ol>
+{% for schritt in v.schritte %}
+        <li>{{ schritt }}</li>
+{% endfor %}
+      </ol>
+{% if v.hinweis %}
+      <p class="muted small">{{ v.hinweis }}</p>
+{% endif %}
+    </div>
+{% endfor %}
+    <p class="muted small" data-andere-app>Sie nutzen eine andere App? <a href="profil.html">In „Mein Profil“ einstellen</a></p>
+  </section>
+{% endif %}
 {% if l.uebung %}
   <section class="uebung">
-    <h2>✋ {{ l.uebung.titel }}</h2>
+    <h2>✋ <span data-vorlage="{{ l.uebung.titel.vorlage }}">{{ l.uebung.titel.text }}</span></h2>
     <ol>
 {% for schritt in l.uebung.schritte %}
-      <li>{{ schritt }}</li>
+      <li data-vorlage="{{ schritt.vorlage }}">{{ schritt.text }}</li>
 {% endfor %}
     </ol>
 {% if l.uebung.frage %}
-    <p class="label">Diese Frage können Sie in ChatGPT eingeben:</p>
-    <blockquote class="prompt" id="frage-{{ l.id }}">{{ l.uebung.frage }}</blockquote>
+    <p class="label" data-vorlage="Diese Frage können Sie in {assistent} eingeben:">Diese Frage können Sie in {{ kursdaten.assistenten[kursdaten.standard] }} eingeben:</p>
+    <blockquote class="prompt" id="frage-{{ l.id }}" data-vorlage="{{ l.uebung.frage.vorlage }}">{{ l.uebung.frage.text }}</blockquote>
     <button type="button" class="btn secondary" data-kopieren="frage-{{ l.id }}">📋 Frage kopieren</button>
-    <p class="muted small">Danach in ChatGPT lange auf das Eingabefeld tippen und „Einsetzen“ wählen.</p>
+    <p class="muted small">Danach in der App lange auf das Eingabefeld tippen und „Einsetzen“ wählen.</p>
 {% endif %}
   </section>
 {% endif %}
@@ -69,19 +88,12 @@
 
 <section class="finish">
   <a class="btn big" href="{% if l.next %}{{ l.next.id }}.html{% else %}./{% endif %}" data-erledigt="{{ l.id }}">✓ Erledigt{% if l.next %} – weiter{% else %} – zur Übersicht{% endif %}</a>
-{% if l.next %}
-  <p class="muted">Als Nächstes: {{ l.next.titel }}</p>
-{% else %}
-  <p class="muted">Das war die letzte Lektion. Herzlichen Glückwunsch!</p>
-{% endif %}
+  <p class="muted" data-naechste>{% if l.next %}Als Nächstes: {{ l.next.titel }}{% else %}Das war die letzte Lektion. Herzlichen Glückwunsch!{% endif %}</p>
   <p class="pager">
 {% if l.prev %}
-    <a href="{{ l.prev.id }}.html">← Zurück</a>
+    <a href="{{ l.prev.id }}.html" data-zurueck>← Zurück</a>
 {% endif %}
     <a href="./">Zur Übersicht</a>
   </p>
-{% if site.help_link %}
-  <a class="btn secondary" href="{{ site.help_link }}">💬 Frage zu dieser Lektion? {{ site.help_text }}</a>
-{% endif %}
 </section>
 {% endblock %}

@@ -1,4 +1,14 @@
-"""Kursinhalte laden und prüfen: kurs/kurs.yaml (Module, Reihenfolge), kurs/lektionen/*.yaml, kurs/glossar.yaml."""
+"""Kursinhalte laden und prüfen.
+
+kurs/kurs.yaml         Module, Reihenfolge, Interessen
+kurs/lektionen/*.yaml  eine Datei je Lektion
+kurs/assistenten.yaml  App-Anleitungen je KI-Assistent (ChatGPT, Gemini, …)
+kurs/glossar.yaml      Begriffe A–Z
+
+Personalisierung: Lektionstexte sind für alle gleich (daraus entsteht die Hörfassung). Nur Übungen enthalten
+Platzhalter aus dem Profil, die im Browser gefüllt werden: {assistent} immer, alle anderen nur innerhalb von
+[[…]] – ist ein Feld leer, entfällt der ganze Abschnitt.
+"""
 
 from __future__ import annotations
 
@@ -14,8 +24,36 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_valida
 from .config import ConfigError, load_yaml
 
 LESSON_ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+KEY = re.compile(r"^[a-z][a-z0-9_]*$")
+PROFILE_FIELDS = ("assistent", "alter", "beruf", "hobbys", "familie")
+ALWAYS_FILLED = {"assistent"}
+_PLACEHOLDER = re.compile(r"\{([a-z_]+)\}")
+_OPTIONAL = re.compile(r"\[\[(.+?)\]\]", re.S)
 _BOLD = re.compile(r"\*\*(.+?)\*\*")
 _SPACE = re.compile(r"\s+")
+
+
+def fill(template: str, values: dict[str, str]) -> str:
+    """Platzhalter füllen (gleiche Logik wie fill() in templates/app.js)."""
+    def optional(match: re.Match) -> str:
+        inner = match.group(1)
+        return inner if all(values.get(n, "").strip() for n in _PLACEHOLDER.findall(inner)) else ""
+
+    text = _OPTIONAL.sub(optional, template)
+    text = _PLACEHOLDER.sub(lambda m: values.get(m.group(1), "").strip(), text)
+    return _SPACE.sub(" ", text).strip()
+
+
+def check_placeholders(template: str) -> None:
+    unknown = sorted(set(_PLACEHOLDER.findall(template)) - set(PROFILE_FIELDS))
+    if unknown:
+        raise ValueError(f"unbekannte Platzhalter {unknown} (erlaubt: {', '.join(PROFILE_FIELDS)})")
+    rest = _OPTIONAL.sub("", template)
+    outside = set(_PLACEHOLDER.findall(rest)) - ALWAYS_FILLED
+    if outside:
+        raise ValueError(f"Platzhalter {sorted(outside)} können leer sein und gehören in [[…]]: {template!r}")
+    if "[[" in rest or "]]" in rest:
+        raise ValueError(f"unvollständige [[…]]-Klammer: {template!r}")
 
 
 class _Strict(BaseModel):
@@ -40,15 +78,30 @@ class Exercise(_Strict):
     schritte: list[str] = Field(min_length=1)
     frage: str = ""
 
+    @model_validator(mode="after")
+    def _placeholders(self) -> Exercise:
+        for text in (self.titel, *self.schritte, self.frage):
+            check_placeholders(text)
+        return self
+
 
 class Lesson(_Strict):
     titel: str = Field(min_length=1, max_length=80)
     kurz: str = Field(min_length=1, max_length=160)
     dauer: int = Field(ge=1, le=30, description="Minuten")
+    interesse: str | None = Field(None, description="Nur bei passendem Profil-Interesse eingeblendet")
+    anleitung: str | None = Field(None, description="Schlüssel aus assistenten.yaml → anleitungen")
     text: str = Field(min_length=1)
     merksatz: str = Field(min_length=1)
     uebung: Exercise | None = None
     quiz: list[Question] = Field(default_factory=list, max_length=5)
+
+    @model_validator(mode="after")
+    def _no_placeholders_in_text(self) -> Lesson:
+        for name, value in (("titel", self.titel), ("kurz", self.kurz), ("text", self.text), ("merksatz", self.merksatz)):
+            if _PLACEHOLDER.search(value) or "[[" in value:
+                raise ValueError(f"{name}: Platzhalter nur in der Übung erlaubt (Text ist für alle gleich)")
+        return self
 
 
 class Module(_Strict):
@@ -65,7 +118,16 @@ class Term(_Strict):
 class Course(_Strict):
     titel: str = Field(min_length=1)
     untertitel: str = ""
+    interessen: dict[str, str] = Field(default_factory=dict, description="Schlüssel → Bezeichnung im Profil")
     module: list[Module] = Field(min_length=1)
+
+    @field_validator("interessen")
+    @classmethod
+    def _keys(cls, value: dict[str, str]) -> dict[str, str]:
+        bad = [k for k in value if not KEY.match(k)]
+        if bad:
+            raise ValueError(f"ungültige Interessen-Schlüssel (a-z, 0-9, _): {bad}")
+        return value
 
     @field_validator("module")
     @classmethod
@@ -78,6 +140,37 @@ class Course(_Strict):
         if dupes:
             raise ValueError(f"Lektionen mehrfach eingeplant: {dupes}")
         return value
+
+
+class Assistant(_Strict):
+    name: str = Field(min_length=1, max_length=30, description="Wird für {assistent} eingesetzt")
+    anbieter: str = ""
+    hinweis: str = ""
+    anleitungen: dict[str, list[str]]
+
+
+class Assistants(_Strict):
+    standard: str
+    neutral: str = Field("Ihre KI-App", description="{assistent} in der Hörfassung")
+    anleitungen: dict[str, str] = Field(min_length=1, description="Schlüssel → Überschrift")
+    assistenten: dict[str, Assistant] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _complete(self) -> Assistants:
+        bad = [k for k in self.assistenten if not KEY.match(k)]
+        if bad:
+            raise ValueError(f"ungültige Assistenten-Schlüssel (a-z, 0-9, _): {bad}")
+        if self.standard not in self.assistenten:
+            raise ValueError(f"standard '{self.standard}' fehlt in assistenten")
+        for key, assistant in self.assistenten.items():
+            missing = sorted(set(self.anleitungen) - set(assistant.anleitungen))
+            extra = sorted(set(assistant.anleitungen) - set(self.anleitungen))
+            if missing or extra:
+                raise ValueError(f"{key}: Anleitungen fehlen {missing} bzw. unbekannt {extra}")
+            empty = [a for a, steps in assistant.anleitungen.items() if not steps]
+            if empty:
+                raise ValueError(f"{key}: leere Anleitungen {empty}")
+        return self
 
 
 @dataclass(frozen=True)
@@ -97,6 +190,7 @@ class Curriculum:
     course: Course
     entries: list[Entry]
     glossary: list[Term]
+    assistants: Assistants
 
     def by_id(self, lesson_id: str) -> Entry:
         for entry in self.entries:
@@ -122,7 +216,8 @@ def _validated(model: type[BaseModel], path: Path) -> BaseModel:
 
 def load_curriculum(root: Path) -> Curriculum:
     course = _validated(Course, root / "kurs.yaml")
-    assert isinstance(course, Course)
+    assistants = _validated(Assistants, root / "assistenten.yaml")
+    assert isinstance(course, Course) and isinstance(assistants, Assistants)
     entries: list[Entry] = []
     for module_index, module in enumerate(course.module, start=1):
         for lesson_id in module.lektionen:
@@ -131,6 +226,10 @@ def load_curriculum(root: Path) -> Curriculum:
                 raise ConfigError(f"{root / 'kurs.yaml'}: Lektion '{lesson_id}' fehlt ({path})")
             lesson = _validated(Lesson, path)
             assert isinstance(lesson, Lesson)
+            if lesson.interesse and lesson.interesse not in course.interessen:
+                raise ConfigError(f"{path}: interesse '{lesson.interesse}' fehlt in kurs.yaml → interessen")
+            if lesson.anleitung and lesson.anleitung not in assistants.anleitungen:
+                raise ConfigError(f"{path}: anleitung '{lesson.anleitung}' fehlt in assistenten.yaml → anleitungen")
             entries.append(Entry(lesson_id, lesson, module_index, module, len(entries) + 1, content_hash(lesson)))
     glossary: list[Term] = []
     if (root / "glossar.yaml").is_file():
@@ -140,7 +239,7 @@ def load_curriculum(root: Path) -> Curriculum:
         except (ValidationError, TypeError) as exc:
             raise ConfigError(f"{root / 'glossar.yaml'}: {exc}") from exc
         glossary.sort(key=lambda t: t.begriff.casefold())
-    return Curriculum(course, entries, glossary)
+    return Curriculum(course, entries, glossary, assistants)
 
 
 def unplanned(root: Path, curriculum: Curriculum) -> list[str]:

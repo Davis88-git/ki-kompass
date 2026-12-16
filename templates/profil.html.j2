@@ -1,0 +1,91 @@
+{% extends "base.html.j2" %}
+{% block title %}Mein Profil · {{ site.title }}{% endblock %}
+{% block main %}
+<h1>👤 Mein Profil</h1>
+<p class="lead">Damit passt sich der Kurs an Sie an. Alle Angaben sind freiwillig und bleiben <strong>nur auf diesem Gerät</strong> – nichts wird ins Internet geschickt.</p>
+
+<div class="hint" data-import-hinweis hidden>
+  <p><strong>Jemand hat dieses Profil für Sie vorbereitet.</strong> Schauen Sie kurz drüber, ändern Sie, was nicht passt, und tippen Sie dann unten auf <strong>„Speichern“</strong>.</p>
+</div>
+
+<div class="profil" data-profil>
+  <section class="card">
+    <h2>Wie dürfen wir Sie nennen?</h2>
+    <label class="feld">Vorname (für die Begrüßung)
+      <input type="text" name="vorname" maxlength="40" autocomplete="given-name">
+    </label>
+  </section>
+
+  <section class="card">
+    <h2>Welche KI-App nutzen Sie?</h2>
+    <p class="muted small">Der Kurs zeigt dann die passenden Anleitungen. Sie wissen es noch nicht? Nehmen Sie die App, die Familie oder Freunde nutzen.</p>
+{% for a in assistenten %}
+    <label class="wahl"><input type="radio" name="assistent" value="{{ a.key }}"{% if a.key == kursdaten.standard %} checked{% endif %}> {{ a.name }}{% if a.anbieter %} <span class="muted">({{ a.anbieter }})</span>{% endif %}</label>
+{% endfor %}
+  </section>
+
+  <section class="card">
+    <h2>Was interessiert Sie?</h2>
+    <p class="muted small">Dazu erscheinen zusätzliche Lektionen. Die Grundlagen bekommen alle.</p>
+{% for key, label in course.interessen.items() %}
+    <label class="wahl"><input type="checkbox" name="interessen" value="{{ key }}"> {{ label }}</label>
+{% endfor %}
+  </section>
+
+  <section class="card">
+    <h2>Für passende Übungsfragen</h2>
+    <p class="muted small">Diese Angaben werden in die Übungsfragen eingesetzt, die Sie selbst in Ihre KI-App kopieren. Lassen Sie weg, was Sie nicht teilen möchten.</p>
+    <label class="feld">Alter
+      <input type="text" name="alter" maxlength="3" inputmode="numeric" placeholder="z. B. 70">
+    </label>
+    <label class="feld">Beruf (heute oder früher)
+      <input type="text" name="beruf" maxlength="60" placeholder="z. B. Bürokauffrau, Schreiner, Lehrer">
+    </label>
+    <label class="feld">Hobbys
+      <input type="text" name="hobbys" maxlength="80" placeholder="z. B. Garten, Radfahren, Kochen">
+    </label>
+    <label class="feld">Familie
+      <input type="text" name="familie" maxlength="80" placeholder="z. B. zwei Kinder und drei Enkel">
+    </label>
+  </section>
+
+  <section class="card">
+    <h2>Wen können Sie fragen?</h2>
+    <p class="muted small">Dann erscheint unten auf jeder Seite ein Knopf, mit dem Sie diese Person direkt erreichen.</p>
+    <label class="feld">Name der Ansprechperson
+      <input type="text" name="helfer_name" maxlength="40" placeholder="z. B. Anna">
+    </label>
+    <label class="feld">Erreichbar über
+      <select name="helfer_weg">
+        <option value="whatsapp">WhatsApp</option>
+        <option value="sms">SMS</option>
+        <option value="tel">Anruf</option>
+        <option value="mail">E-Mail</option>
+      </select>
+    </label>
+    <label class="feld">Handynummer bzw. E-Mail-Adresse
+      <input type="text" name="helfer_kontakt" maxlength="80" placeholder="z. B. 0170 1234567">
+    </label>
+    <p class="fehler" data-fehler hidden></p>
+  </section>
+
+  <button type="button" class="btn big" data-speichern>✓ Speichern</button>
+  <p class="ok" data-gespeichert hidden>✓ Gespeichert. <a href="./">Zur Übersicht</a></p>
+
+  <section class="card">
+    <h2>Profil für jemand anderen vorbereiten</h2>
+    <p class="muted small">Füllen Sie das Formular für die Person aus und erstellen Sie einen Link. Die Angaben stecken nur im Link selbst und werden nirgends gespeichert. Achtung: Wer den Link hat, sieht die Angaben.</p>
+    <button type="button" class="btn secondary" data-link-teilen>🔗 Link erstellen und teilen</button>
+    <p class="small" data-link-status hidden></p>
+  </section>
+
+  <section class="card" data-einfuegen-karte>
+    <h2>Profil aus einem Link übernehmen</h2>
+    <p class="muted small">Sie haben einen Profil-Link bekommen und nutzen den Kurs als App auf dem Home-Bildschirm? Kopieren Sie den Link (lange antippen → „Kopieren“) und tippen Sie dann hier:</p>
+    <button type="button" class="btn secondary" data-einfuegen>📋 Kopierten Link einsetzen</button>
+    <p class="small" data-einfuegen-status hidden></p>
+  </section>
+
+  <button type="button" class="btn secondary" data-profil-loeschen>Profil löschen</button>
+</div>
+{% endblock %}

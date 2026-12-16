@@ -12,7 +12,7 @@ from types import SimpleNamespace
 from kompass import audio
 from kompass.config import ConfigError, load_config
 from kompass.feeds import Article
-from kompass.kurs import load_curriculum, plain_text, render_text, unplanned
+from kompass.kurs import fill, load_curriculum, plain_text, render_text, unplanned
 from kompass.llm import InvalidResponse
 from kompass.news import NewsItem, add_week, merge, parse_picks, Pick
 from kompass.render import render_site
@@ -29,14 +29,32 @@ def config():
 def mini_course(root: Path, text: str = "Ein **wichtiger** Text.") -> None:
     (root / "lektionen").mkdir(parents=True)
     (root / "kurs.yaml").write_text(
-        'titel: "Test"\nmodule:\n  - titel: "Teil"\n    lektionen: [eins, zwei]\n', encoding="utf-8"
+        'titel: "Test"\ninteressen:\n  garten: "Garten"\nmodule:\n  - titel: "Teil"\n    lektionen: [eins, zwei]\n',
+        encoding="utf-8",
     )
+    (root / "assistenten.yaml").write_text(
+        'standard: alpha\nanleitungen:\n  foto: "Foto schicken"\nassistenten:\n'
+        '  alpha:\n    name: "Alpha"\n    anleitungen:\n      foto: ["Alpha-Schritt"]\n'
+        '  beta:\n    name: "Beta"\n    anleitungen:\n      foto: ["Beta-Schritt"]\n',
+        encoding="utf-8",
+    )
+    extra = {
+        "eins": 'anleitung: foto\nuebung:\n  schritte: ["Öffnen Sie {assistent}."]\n'
+                '  frage: "[[Ich bin {alter} Jahre alt. ]]Was ist das?"\n',
+        "zwei": "interesse: garten\n",
+    }
     for lesson_id in ("eins", "zwei"):
         (root / "lektionen" / f"{lesson_id}.yaml").write_text(
             f'titel: "Lektion {lesson_id}"\nkurz: "kurz"\ndauer: 3\ntext: "{text}"\nmerksatz: "Merken."\n'
-            'quiz:\n  - frage: "F?"\n    antworten: ["a", "b"]\n    richtig: 2\n    erklaerung: "Weil."\n',
+            + extra[lesson_id]
+            + 'quiz:\n  - frage: "F?"\n    antworten: ["a", "b"]\n    richtig: 2\n    erklaerung: "Weil."\n',
             encoding="utf-8",
         )
+
+
+def write_lesson_field(root: Path, lesson_id: str, old: str, new: str) -> None:
+    path = root / "lektionen" / f"{lesson_id}.yaml"
+    path.write_text(path.read_text(encoding="utf-8").replace(old, new), encoding="utf-8")
 
 
 class FakeClient:
@@ -67,8 +85,47 @@ class CourseTests(unittest.TestCase):
         self.assertGreaterEqual(len(curriculum.entries), 10)
         self.assertEqual(unplanned(ROOT / "kurs", curriculum), [])
         self.assertTrue(curriculum.glossary)
+        used = {e.lesson.interesse for e in curriculum.entries} - {None}
+        self.assertEqual(used, set(curriculum.course.interessen), "jedes Interesse braucht mindestens eine Lektion")
         for entry in curriculum.entries:
             self.assertTrue(entry.lesson.quiz, f"{entry.id}: Quiz fehlt")
+
+    def test_fill_drops_optional_sections_with_empty_fields(self):
+        template = "[[Ich bin {alter} Jahre alt. ]]Öffne {assistent}.[[ Beruf: {beruf}.]]"
+        self.assertEqual(fill(template, {"assistent": "Gemini", "alter": "70"}), "Ich bin 70 Jahre alt. Öffne Gemini.")
+        self.assertEqual(fill(template, {"assistent": "Claude", "alter": " ", "beruf": "Lehrer"}),
+                         "Öffne Claude. Beruf: Lehrer.")
+
+    def test_placeholder_rules_are_enforced(self):
+        cases = [
+            ('  frage: "[[Ich bin {alter} Jahre alt. ]]Was ist das?"', '  frage: "Ich bin {alter} Jahre alt."'),
+            ('  frage: "[[Ich bin {alter} Jahre alt. ]]Was ist das?"', '  frage: "[[Name: {name}]]"'),
+            ('  frage: "[[Ich bin {alter} Jahre alt. ]]Was ist das?"', '  frage: "[[Ich bin {alter} Jahre alt."'),
+            ('text: "Ein', 'text: "Mit {assistent} ein'),
+            ("anleitung: foto", "anleitung: video"),
+        ]
+        for old, new in cases:
+            with self.subTest(new=new), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                mini_course(root)
+                write_lesson_field(root, "eins", old, new)
+                with self.assertRaises(ConfigError):
+                    load_curriculum(root)
+
+    def test_unknown_interest_and_incomplete_assistant_are_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mini_course(root)
+            write_lesson_field(root, "zwei", "interesse: garten", "interesse: kochen")
+            with self.assertRaisesRegex(ConfigError, "kochen"):
+                load_curriculum(root)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mini_course(root)
+            path = root / "assistenten.yaml"
+            path.write_text(path.read_text(encoding="utf-8").replace('foto: ["Beta-Schritt"]', "{}"), encoding="utf-8")
+            with self.assertRaisesRegex(ConfigError, "beta"):
+                load_curriculum(root)
 
     def test_quiz_answer_out_of_range_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -100,6 +157,15 @@ class CourseTests(unittest.TestCase):
 
 
 class AudioTests(unittest.TestCase):
+    def test_script_prompt_is_neutral(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mini_course(root)
+            prompt = audio.build_script_prompt(load_curriculum(root).by_id("eins"), "Ihre KI-App")
+        self.assertIn("Öffnen Sie Ihre KI-App.", prompt)
+        self.assertIn('"frage": "Was ist das?"', prompt)
+        self.assertNotIn("Jahre alt", prompt)
+
     def test_parse_script_maps_speakers_and_rejects_bad_dialogs(self):
         hosts = ["Anna", "Thomas"]
         payload = json.dumps({"turns": [*DIALOG, {"speaker": "Fremd", "text": "x"}]})
@@ -187,11 +253,17 @@ class RenderTests(unittest.TestCase):
 
             names = {p.name for p in out.iterdir()}
             self.assertTrue({"index.html", "eins.html", "zwei.html", "nachrichten.html", "glossar.html",
-                             "hilfe.html", "version.json", "manifest.webmanifest", "audio"} <= names)
+                             "hilfe.html", "profil.html", "version.json", "manifest.webmanifest", "audio"} <= names)
             self.assertEqual(len(list((out / "audio").iterdir())), 1)
             lesson = (out / "eins.html").read_text(encoding="utf-8")
             self.assertIn('src="audio/eins-', lesson)
             self.assertIn('href="zwei.html"', lesson)
+            # Ohne Profil: Standard-Assistent sichtbar, andere versteckt; Vorlage für app.js bleibt erhalten.
+            self.assertIn('<div data-assistent="alpha">', lesson)
+            self.assertIn('<div data-assistent="beta" hidden>', lesson)
+            self.assertIn('data-vorlage="Öffnen Sie {assistent}.">Öffnen Sie Alpha.</li>', lesson)
+            self.assertIn(">Was ist das?</blockquote>", lesson)
+            self.assertIn('"interesse": "garten"', (out / "index.html").read_text(encoding="utf-8"))
             self.assertNotIn("<audio", (out / "zwei.html").read_text(encoding="utf-8"))
             news = (out / "nachrichten.html").read_text(encoding="utf-8")
             self.assertIn("Gute Meldung", news)

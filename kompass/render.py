@@ -17,7 +17,7 @@ from markupsafe import Markup
 
 from .audio import published_audio
 from .config import Config
-from .kurs import Curriculum, Entry, render_text
+from .kurs import Curriculum, Entry, fill, render_text
 
 MONTHS = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
           "September", "Oktober", "November", "Dezember")
@@ -66,18 +66,46 @@ def _lesson_view(entry: Entry, curriculum: Curriculum, cfg: Config, kurs_dir: Pa
     def neighbour(other: Entry | None) -> dict | None:
         return {"id": other.id, "titel": other.lesson.titel} if other else None
 
+    assistants = curriculum.assistants
+    defaults = {"assistent": assistants.assistenten[assistants.standard].name}
+
+    def personal(template: str) -> dict:
+        # "text" ist die Fassung ohne Profil; app.js füllt "vorlage" mit dem Profil neu.
+        return {"vorlage": template, "text": fill(template, defaults)}
+
+    uebung = None
+    if lesson.uebung:
+        uebung = {
+            "titel": personal(lesson.uebung.titel),
+            "schritte": [personal(s) for s in lesson.uebung.schritte],
+            "frage": personal(lesson.uebung.frage) if lesson.uebung.frage else None,
+        }
+    anleitung = None
+    if lesson.anleitung:
+        anleitung = {
+            "titel": assistants.anleitungen[lesson.anleitung],
+            "varianten": [
+                {"key": key, "name": a.name, "hinweis": a.hinweis, "schritte": a.anleitungen[lesson.anleitung],
+                 "standard": key == assistants.standard}
+                for key, a in assistants.assistenten.items()
+            ],
+        }
+
     return {
         "id": entry.id,
         "number": entry.number,
         "module_index": entry.module_index,
         "module": entry.module.titel,
         "symbol": entry.module.symbol,
+        "interesse": lesson.interesse or "",
+        "interesse_label": curriculum.course.interessen.get(lesson.interesse or "", ""),
         "titel": lesson.titel,
         "kurz": lesson.kurz,
         "dauer": lesson.dauer,
         "text": render_text(lesson.text),
         "merksatz": lesson.merksatz,
-        "uebung": lesson.uebung,
+        "anleitung": anleitung,
+        "uebung": uebung,
         "quiz": [
             {"frage": q.frage, "antworten": q.antworten, "richtig": q.richtig - 1, "erklaerung": q.erklaerung}
             for q in lesson.quiz
@@ -177,12 +205,21 @@ def render_site(
         for i, m in enumerate(curriculum.course.module, start=1)
     ]
     news = _news_view(news_weeks, curriculum, tz)
+    assistants = curriculum.assistants
+    # Für app.js (Profil, Interessen, Reihenfolge); als JSON-Datenblock eingebettet, wird nicht ausgeführt.
+    kursdaten = {
+        "lektionen": [{"id": v["id"], "titel": v["titel"], "interesse": v["interesse"]} for v in lessons],
+        "interessen": curriculum.course.interessen,
+        "assistenten": {k: a.name for k, a in assistants.assistenten.items()},
+        "standard": assistants.standard,
+    }
     common = {
         "site": cfg.site,
         "course": curriculum.course,
         "version": version,
         "total": len(lessons),
         "order": [v["id"] for v in lessons],
+        "kursdaten": kursdaten,
         "stamp": f"Stand {long_date(generated_at.astimezone(tz).date())}",
     }
 
@@ -198,6 +235,10 @@ def render_site(
             **common, page="glossar", terms=[{"begriff": t.begriff, "erklaerung": t.erklaerung} for t in curriculum.glossary]
         ),
         "hilfe.html": env.get_template("hilfe.html.j2").render(**common, page="hilfe"),
+        "profil.html": env.get_template("profil.html.j2").render(
+            **common, page="profil",
+            assistenten=[{"key": k, "name": a.name, "anbieter": a.anbieter} for k, a in assistants.assistenten.items()],
+        ),
     }
     lesson_template = env.get_template("lektion.html.j2")
     for view in lessons:

@@ -6,7 +6,7 @@ text: |
 
   ## Was sich schon verändert
   - **Büro:** Texte, E-Mails, Protokolle und Präsentationen entstehen mit KI-Hilfe deutlich schneller.
-  - **Beratung:** Recherche und Analyse großer Datenmengen gehen schneller. Was bleibt, ist Erfahrung, Urteilskraft und Vertrauen der Kunden.
+  - **Beratung und Verwaltung:** Recherche und Analyse großer Datenmengen gehen schneller. Was bleibt, ist Erfahrung, Urteilskraft und Vertrauen.
   - **Programmierung:** Computerprogramme werden zunehmend mit KI-Unterstützung geschrieben.
   - **Medizin:** KI hilft zum Beispiel, Röntgenbilder auszuwerten. Die Entscheidung trifft der Arzt.
   - **Industrie:** Maschinen werden mit KI überwacht, damit sie gewartet werden, bevor sie ausfallen.
@@ -17,14 +17,14 @@ text: |
   ## Werden Berufe verschwinden?
   Das weiß niemand genau, und die Fachleute sind sich uneinig. Wahrscheinlich ist: Viele Berufe verändern sich, manche Aufgaben fallen weg, und neue entstehen. So war es auch bei früheren Umbrüchen wie dem Computer oder dem Internet.
 
-  ## Was das für Ihre Enkel heißt
-  Wer lernt, KI klug als Werkzeug zu nutzen, hat einen Vorteil. Wichtiger denn je werden Dinge, die KI schlecht kann: Verantwortung übernehmen, mit Menschen umgehen, handwerkliches Können, gesunder Menschenverstand. Genau darin haben Sie Ihren Enkeln eine Menge mitzugeben.
+  ## Was das für uns alle heißt
+  Wer lernt, KI klug als Werkzeug zu nutzen, hat einen Vorteil – in jedem Alter. Wichtiger denn je werden Dinge, die KI schlecht kann: Verantwortung übernehmen, mit Menschen umgehen, handwerkliches Können, gesunder Menschenverstand.
 merksatz: "KI verändert viele Berufe, vor allem am Schreibtisch. Erfahrung, Urteilskraft und handwerkliches Können bleiben gefragt."
 uebung:
   schritte:
-    - "Kopieren Sie die Frage unten in ChatGPT."
-    - "Erzählen Sie beim nächsten Familientreffen, was Sie herausgefunden haben – und fragen Sie Ihre Kinder, wie sie KI bei der Arbeit nutzen."
-  frage: "Ich war früher Unternehmensberater. Wie verändert KI heute die Arbeit von Unternehmensberatern? Was ist anders als vor 20 Jahren, und was ist gleich geblieben? Bitte ehrlich und ohne Übertreibung."
+    - "Kopieren Sie die Frage unten und setzen Sie sie in {assistent} ein. Ohne Beruf im Profil: Setzen Sie einen Beruf ein, der Sie interessiert."
+    - "Sprechen Sie mit Familie oder Freunden darüber, wie sie KI bei der Arbeit erleben."
+  frage: "Wie verändert KI heute die Arbeit[[ von Menschen im Beruf {beruf}]]? Was ist anders als vor 20 Jahren, und was ist gleich geblieben? Bitte ehrlich und ohne Übertreibung."
 quiz:
   - frage: "In welchem Bereich hilft KI heute schon stark?"
     antworten:

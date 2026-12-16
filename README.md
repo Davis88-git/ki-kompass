@@ -1,23 +1,44 @@
 # KI-Kompass
 
-Ein KI-Lernkurs für Einsteiger als statische, iPhone-taugliche Seite: Deutsch, große Schrift, kurze Lektionen
-mit Hörfassung, Übung in der ChatGPT-App und kleinem Quiz. Dazu jede Woche „KI-Nachrichten – einfach
-erklärt“. Kein Login, kein Server, kein Tracking. Technisch ein Ableger von
+Ein KI-Lernkurs für Einsteiger jeden Alters als statische, handytaugliche Seite: Deutsch, große Schrift, kurze
+Lektionen mit Hörfassung, Übung im KI-Assistenten der Wahl (ChatGPT, Gemini, Claude, Copilot …) und kleinem
+Quiz. Jede Person passt den Kurs über **„Mein Profil“** an sich an – das Profil bleibt auf dem Gerät. Dazu jede
+Woche „KI-Nachrichten – einfach erklärt“. Kein Login, kein Server, kein Tracking. Technisch ein Ableger von
 [daily-ai-briefing](https://github.com/Davis88-git/daily-ai-briefing) (GitHub Actions + Gemini Free Tier +
 GitHub Pages).
 
-## Was der Lernende bekommt
+## Was die Lernenden bekommen
 
-- **20 Lektionen in 5 Teilen** ([kurs/kurs.yaml](kurs/kurs.yaml)): Was ist KI? · Erste Schritte mit ChatGPT ·
-  KI im Alltag (Briefe, Fotos, Reisen, Werkstatt, Enkel, Beraterwissen) · Mit Verstand und Vorsicht (Fehler,
-  Datenschutz, **Betrug/Enkeltrick mit KI-Stimme**, Deepfakes) · KI in der Welt (Arbeit, EU-Regeln, Ausblick)
-- Je Lektion (5–8 Min.): Text, **🎧 Gespräch zweier KI-Stimmen** (+ Mitlesen), **🔊 Vorlesen** per iPhone-Stimme,
-  💡 Merksatz, ✋ Übung mit „📋 Frage kopieren“ für ChatGPT, ❓ 2–3 Quizfragen mit Erklärung
-- **Fortschritt** nur lokal auf dem Gerät (localStorage): „Weiter mit Lektion X“, Häkchen, Fortschrittsbalken
+- **16 Grundlagen-Lektionen für alle** ([kurs/kurs.yaml](kurs/kurs.yaml)): Was ist KI? · Erste Schritte mit dem
+  KI-Assistenten · Briefe & Fotos · Mit Verstand und Vorsicht (Fehler, Datenschutz, **Schockanruf mit KI-Stimme**,
+  Deepfakes) · KI in der Welt (Arbeit, EU-Regeln, Ausblick)
+- **8 Wahl-Lektionen nach Interessen:** Familie · Handwerk/Haus/Garten · Beruf/Büro · Reisen · Gesundheit ·
+  Kochen/Haushalt · Verein/Ehrenamt · Fotos/Erinnerungen
+- Je Lektion (5–8 Min.): Text, **🎧 Gespräch zweier KI-Stimmen** (+ Mitlesen), **🔊 Vorlesen** per Gerätestimme,
+  💡 Merksatz, 📱 Anleitung für die eigene KI-App, ✋ Übung mit „📋 Frage kopieren“, ❓ 2–3 Quizfragen
+- **Fortschritt** nur lokal auf dem Gerät: „Weiter mit Lektion X“, Häkchen, Fortschrittsbalken
 - **A− / A+** für die Schriftgröße, helles/dunkles Design automatisch, große Tippflächen
 - **📰 Nachrichten der Woche**: 3 Meldungen aus deutschsprachigen Quellen, einfach erklärt, mit „Was heißt das
   für mich?“ und Verweis auf die passende Lektion
-- **📖 Begriffe A–Z** und **❔ Hilfe** (inkl. Anleitung „Zum Home-Bildschirm“, optional Knopf „Marco fragen“)
+- **📖 Begriffe A–Z**, **❔ Hilfe** und **👤 Mein Profil**
+
+## Personalisierung
+
+Ein Repo, eine Seite für alle – angepasst wird im Browser:
+
+| Im Profil | Wirkung |
+|---|---|
+| KI-App (ChatGPT, Gemini, Claude, Copilot, andere) | App-Anleitungen (installieren, sprechen, Foto, Datenschutz) und „{assistent}“ in Übungen |
+| Interessen | Passende Wahl-Lektionen erscheinen; die übrigen stehen unter „Weitere Themen“ |
+| Alter, Beruf, Hobbys, Familie (optional) | Werden in die Übungsfragen eingesetzt, die man selbst in die KI-App kopiert |
+| Vorname | Begrüßung auf der Übersicht |
+| Ansprechperson (WhatsApp, SMS, Anruf oder E-Mail) | Knopf „💬 Frage? … fragen“ unten auf jeder Seite |
+
+- **Datenschutz:** Das Profil liegt nur im `localStorage` des Geräts. Im Repo steht nichts Persönliches.
+- **Für andere einrichten:** Profil ausfüllen → „🔗 Link erstellen und teilen“. Die Angaben stecken im `#`-Teil des
+  Links (wird nie an einen Server geschickt). Die Person öffnet den Link, prüft und tippt „Speichern“.
+- **Ohne Profil** sieht man alle Lektionen und die ChatGPT-Anleitungen (`standard` in `kurs/assistenten.yaml`).
+- **Lektionstexte und Hörfassungen sind für alle gleich**; nur Übungen und App-Anleitungen sind personalisiert.
 
 ## So funktioniert's
 
@@ -37,13 +58,14 @@ Die Seite wird mit dem vorhandenen Stand gebaut, der nächste Lauf holt Fehlende
 
 | Pfad | Zweck |
 |---|---|
-| `kurs/kurs.yaml` | Lehrplan: Module und Reihenfolge der Lektionen |
+| `kurs/kurs.yaml` | Lehrplan: Interessen, Module und Reihenfolge der Lektionen |
 | `kurs/lektionen/*.yaml` | Eine Datei je Lektion (Format siehe unten) |
+| `kurs/assistenten.yaml` | App-Anleitungen je KI-Assistent |
 | `kurs/glossar.yaml` | Begriffe A–Z |
 | `kurs/skripte/*.json` | Von Gemini erzeugte Dialoge der Hörfassungen – prüfbar und korrigierbar |
 | `audio/*.mp3` | Hörfassungen (Dateiname enthält Hash des Dialogs) |
 | `data/news.json`, `data/seen.json` | Nachrichten-Archiv (12 Wochen) und bereits gesehene Artikel |
-| `config.yaml` | Zielgruppe, Modelle, Stimmen, Nachrichten-Feeds und -Themen, Hilfe-Link |
+| `config.yaml` | Zielgruppe, Modelle, Stimmen, Nachrichten-Feeds und -Themen |
 | `kompass/` | Python-Paket (`python -m kompass build|news|audio`) |
 | `templates/` | Jinja2-Seiten, CSS, JS (inline eingebettet, CSP per Hash) |
 
@@ -63,22 +85,27 @@ Wie bei daily-ai-briefing; derselbe Gemini-Key kann verwendet werden (Free Tier,
    ```
 
 6. Der erste Lauf startet durch den Push, erzeugt die ersten 4 Hörfassungen und veröffentlicht die Seite.
-   Die restlichen Hörfassungen kommen mit den täglichen Läufen (oder schneller: Actions → **KI-Kompass** →
-   **Run workflow**). Erste Nachrichten: am Sonntag oder per **Run workflow** mit Haken „news“.
+   Die restlichen Hörfassungen kommen mit den täglichen Läufen (24 Lektionen ≈ 6 Tage; schneller: Actions →
+   **KI-Kompass** → **Run workflow**, mehrmals am Tag). Erste Nachrichten: am Sonntag oder per **Run workflow**
+   mit Haken „news“.
 7. **Hörfassungen gegenhören** und bei Bedarf `kurs/skripte/<id>.json` korrigieren (siehe unten).
 
 **Zuverlässiger Zeitplan:** GitHubs Cron ist „best effort“. Wie bei daily-ai-briefing kann cron-job.org den
 Workflow per API starten (`…/actions/workflows/ki-kompass.yml/dispatches`, Body `{"ref":"main"}`), z. B. sonntags
 morgens. Manuelle/API-Läufe erzeugen die Nachrichten nur mit `"inputs":{"news":"true"}`.
 
-## Auf das iPhone bringen
+## Jemanden einrichten
 
-1. Link in **Safari** öffnen (nicht in WhatsApp-Vorschau oder Chrome).
-2. Teilen-Symbol (bei neueren iOS-Versionen zuerst „…“) → **Zum Home-Bildschirm** → **Hinzufügen**.
-3. Ab dann über das 🧭-Symbol öffnen. Wichtig: Safari löscht Daten von Webseiten, die man länger nicht
-   besucht – als Home-Bildschirm-App bleibt der Fortschritt erhalten. Die Seite zeigt selbst einen Hinweis,
-   solange sie nicht installiert ist.
-4. Gemeinsam die Lektion „ChatGPT auf das iPhone holen“ machen; danach geht es allein weiter.
+1. Selbst die Seite öffnen → **👤 Mein Profil** → für die Person ausfüllen (KI-App, Interessen, optional Alter,
+   Beruf, Hobbys, Familie – und sich selbst als Ansprechperson) → **🔗 Link erstellen und teilen**.
+   Nicht auf „Speichern“ tippen, sonst wird es Ihr eigenes Profil.
+2. Bei der Person (am besten gemeinsam): Seite in **Safari** öffnen → Teilen-Symbol (bei neueren iOS-Versionen
+   zuerst „…“) → **Zum Home-Bildschirm** → **Hinzufügen**. Android/Chrome: ⋮ → **Zum Startbildschirm hinzufügen**.
+3. Die App über das 🧭-Symbol öffnen → **Mein Profil** → den Profil-Link kopieren und **„📋 Kopierten Link
+   einsetzen“** → **Speichern**. Grund: Auf dem iPhone haben Home-Bildschirm-Apps einen eigenen Speicher; ein in
+   Safari gespeichertes Profil (und Fortschritt) wandert nicht mit. Ohne Home-Bildschirm-App genügt es, den Link
+   einfach zu öffnen und zu speichern – Safari löscht Daten selten besuchter Seiten aber irgendwann.
+4. Gemeinsam die Lektion „Den KI-Assistenten aufs Handy holen“ machen; danach geht es allein weiter.
 
 ## Inhalte pflegen
 
@@ -96,10 +123,12 @@ text: |
   - Aufzählung
   - noch ein Punkt
 merksatz: "Das Wichtigste in einem Satz."
+interesse: garten              # optional: nur bei diesem Profil-Interesse (Schlüssel aus kurs.yaml → interessen)
+anleitung: foto                # optional: App-Anleitung aus assistenten.yaml → anleitungen
 uebung:                        # optional
   titel: "Probieren Sie es aus"  # optional
-  schritte: ["Schritt 1", "Schritt 2"]
-  frage: "Text, der mit „Frage kopieren“ in ChatGPT eingesetzt wird"   # optional
+  schritte: ["Öffnen Sie {assistent}.", "Schritt 2"]
+  frage: "[[Ich bin {alter} Jahre alt. ]]Text, der mit „Frage kopieren“ in die KI-App kommt"   # optional
 quiz:                          # optional, bis 5 Fragen
   - frage: "…?"
     antworten: ["A", "B", "C"]
@@ -107,12 +136,18 @@ quiz:                          # optional, bis 5 Fragen
     erklaerung: "Warum B richtig ist."
 ```
 
+**Platzhalter** (nur in `uebung`, der Text ist für alle gleich): `{assistent}` wird immer gefüllt (ChatGPT, Gemini …;
+in der Hörfassung „Ihre KI-App“). `{alter}`, `{beruf}`, `{hobbys}`, `{familie}` können leer sein und müssen deshalb
+in `[[…]]` stehen – fehlt die Angabe, entfällt der ganze Abschnitt. Sätze so formulieren, dass jeder App-Name
+passt: „Öffnen Sie {assistent}“, „setzen Sie sie in {assistent} ein“. Der Build prüft diese Regeln.
+
+**Neue KI-App oder neues Interesse:** Assistent in `kurs/assistenten.yaml` ergänzen (alle Anleitungen sind Pflicht)
+bzw. Interesse in `kurs/kurs.yaml` → `interessen` eintragen und mindestens eine Lektion mit `interesse:` anlegen.
+Lektions-IDs nie umbenennen – der Fortschritt der Lernenden hängt daran.
+
 **Hörfassung korrigieren:** In `kurs/skripte/<id>.json` den Text im `dialog` ändern und pushen – nur die MP3 wird
 neu vertont, das Skript bleibt. Komplett neu schreiben lassen: Skriptdatei löschen. Sprecher, Stimmen und
 Sprechtempo stehen unter `audio` in `config.yaml`.
-
-**„Marco fragen“-Knopf:** `site.help_link` in `config.yaml`, z. B. `https://wa.me/49170…` oder `mailto:…`.
-Achtung: Repo und Seite sind öffentlich – eine Telefonnummer stünde damit im Netz.
 
 **Nachrichten:** Quellen, Themen und Ausschlüsse unter `news` in `config.yaml`. Nur deutschsprachige Feeds,
 damit die verlinkten Originalartikel lesbar sind. Titel, Link, Quelle und Datum kommen immer 1:1 aus dem Feed.
@@ -140,8 +175,9 @@ bzw. `python -m kompass news`. Icons neu erzeugen: `uv run --no-project --with p
 - Zur EWR-Klausel der Gemini-API-Bedingungen und zur Datennutzung im Free Tier gilt dasselbe wie im
   [README von daily-ai-briefing](https://github.com/Davis88-git/daily-ai-briefing#kosten-sicherheit--datenschutz).
   An Gemini gehen nur die öffentlichen Lektionstexte und Feed-Titel/-Anreißer.
-- Der Lernende braucht kein Konto; der Fortschritt verlässt das Gerät nie. Seite mit `noindex`, keine
-  externen Ressourcen, strikte Content-Security-Policy, nur `http(s)`-Links aus Feeds.
+- Lernende brauchen kein Konto; Fortschritt und Profil verlassen das Gerät nie (Profil-Links tragen die Angaben
+  nur im `#`-Teil). Seite mit `noindex`, keine externen Ressourcen, strikte Content-Security-Policy, nur
+  `http(s)`-Links aus Feeds; Profilwerte werden geprüft und nur als Text eingesetzt.
 - LLM-Ausgaben gelten als nicht vertrauenswürdig: Autoescaping, Feed-Texte und Lektionen im Prompt als Daten markiert.
-- Die Lektionen beschreiben die ChatGPT-App (Stand Dezember 2026) bewusst allgemein; ändert OpenAI die Oberfläche,
-  die betroffenen Schritte in den YAML-Dateien anpassen.
+- Die App-Anleitungen (Stand Dezember 2026) sind bewusst allgemein gehalten und enden mit einem Ausweg; ändern die
+  Anbieter ihre Oberfläche, die Schritte in `kurs/assistenten.yaml` anpassen.

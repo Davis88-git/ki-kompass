@@ -28,6 +28,7 @@
 <style>{{ css }}</style>
 </head>
 <body data-order="{{ order|join(' ') }}">
+<script type="application/json" id="kursdaten">{{ kursdaten|tojson }}</script>
 <header class="bar">
   <div class="wrap bar-row">
     <a class="brand" href="./">🧭 {{ site.title }}</a>
@@ -39,7 +40,7 @@
 </header>
 <div class="wrap" data-installhinweis hidden>
   <div class="hint">
-    <p><strong>Tipp:</strong> Legen Sie den {{ site.title }} auf Ihren Home-Bildschirm. Dann finden Sie ihn wie eine App und Ihr Fortschritt bleibt gespeichert.</p>
+    <p><strong>Tipp:</strong> Legen Sie den {{ site.title }} gleich zu Beginn auf Ihren Home-Bildschirm. Dann finden Sie ihn wie eine App. Wichtig: Fortschritt und Profil aus Safari wandern nicht mit in die App – darum am besten zuerst hinzufügen und dann loslegen.</p>
     <p>So geht's: auf das <strong>Teilen-Symbol</strong> tippen (Quadrat mit Pfeil nach oben – bei neueren iPhones zuerst auf <strong>„…“</strong>), dann <strong>„Zum Home-Bildschirm“</strong> und <strong>„Hinzufügen“</strong>.</p>
     <button type="button" class="btn small">Verstanden</button>
   </div>
@@ -53,7 +54,9 @@
     <a href="nachrichten.html"{% if page == "nachrichten" %} aria-current="page"{% endif %}>📰 Nachrichten</a>
     <a href="glossar.html"{% if page == "glossar" %} aria-current="page"{% endif %}>📖 Begriffe</a>
     <a href="hilfe.html"{% if page == "hilfe" %} aria-current="page"{% endif %}>❔ Hilfe</a>
+    <a href="profil.html"{% if page == "profil" %} aria-current="page"{% endif %}>👤 Mein Profil</a>
   </nav>
+  <a class="btn secondary" href="#" data-helfer hidden><span>💬 Frage? <span data-helfer-name></span> fragen</span></a>
   <p>{{ stamp }}</p>
 </footer>
 <script>{{ js }}</script>

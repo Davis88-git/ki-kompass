@@ -1,0 +1,133 @@
+# App-Anleitungen je KI-Assistent. Die Lernenden wählen ihren Assistenten im Profil; ohne Profil gilt "standard".
+# Lektionen verweisen mit "anleitung: <schlüssel>" auf einen Abschnitt. Jeder Assistent braucht alle Abschnitte.
+# Stand: Dezember 2026, iPhone. Apps ändern sich – darum endet jede Anleitung mit einem Ausweg.
+standard: chatgpt
+neutral: "Ihre KI-App"           # so heißt die App in der Hörfassung (die ist für alle gleich)
+
+anleitungen:
+  installieren: "So holen Sie sich die App"
+  sprechen: "So sprechen Sie mit der App"
+  foto: "So schicken Sie ein Foto"
+  datenschutz: "So schalten Sie das Training mit Ihren Gesprächen ab"
+
+assistenten:
+  chatgpt:
+    name: "ChatGPT"
+    anbieter: "OpenAI"
+    anleitungen:
+      installieren:
+        - "Öffnen Sie den App Store (das blaue Symbol mit dem „A“) und suchen Sie nach „ChatGPT“."
+        - "Prüfen Sie: Unter dem Namen steht „OpenAI“. Erst dann auf „Laden“ tippen."
+        - "Öffnen Sie die App und tippen Sie auf „Mit Apple fortfahren“. So brauchen Sie kein neues Passwort."
+        - "Ein Abo-Angebot dürfen Sie ablehnen bzw. schließen – die kostenlose Version reicht."
+        - "Fertig, wenn Sie unten ein Eingabefeld sehen, in dem etwa „Frag irgendwas“ steht."
+      sprechen:
+        - "Diktieren: Tippen Sie auf das kleine Mikrofon neben dem Eingabefeld, sprechen Sie, und schicken Sie den Text ab."
+        - "Gespräch mit Stimme: Tippen Sie auf das Symbol mit den senkrechten Strichen (Schallwelle) rechts neben dem Eingabefeld."
+        - "Beim ersten Mal den Zugriff aufs Mikrofon „Erlauben“."
+        - "Beenden mit dem „X“ bzw. „Beenden“. Danach können Sie das Gespräch nachlesen."
+      foto:
+        - "Tippen Sie auf das Plus-Zeichen (+) links neben dem Eingabefeld."
+        - "Wählen Sie „Kamera“ für ein neues Foto oder „Fotos“ für ein vorhandenes Bild."
+        - "Schreiben Sie Ihre Frage dazu und schicken Sie beides ab."
+      datenschutz:
+        - "Tippen Sie oben links auf das Menü (zwei Striche) und dann auf Ihren Namen bzw. „Einstellungen“."
+        - "Öffnen Sie „Datenkontrollen“."
+        - "Schalten Sie „Das Modell für alle verbessern“ aus."
+        - "Finden Sie es nicht? Fragen Sie ChatGPT: „Wo schalte ich ab, dass meine Chats zum Training verwendet werden?“"
+
+  gemini:
+    name: "Gemini"
+    anbieter: "Google"
+    hinweis: "Sie brauchen ein Google-Konto (zum Beispiel Ihre Gmail-Adresse)."
+    anleitungen:
+      installieren:
+        - "Öffnen Sie den App Store und suchen Sie nach „Google Gemini“."
+        - "Prüfen Sie: Als Anbieter steht „Google“ darunter. Dann auf „Laden“ tippen."
+        - "Öffnen Sie die App und melden Sie sich mit Ihrem Google-Konto an. Kein Konto? Die App hilft beim Anlegen."
+        - "Ein Angebot für ein Bezahl-Abo dürfen Sie ablehnen – die kostenlose Version reicht."
+        - "Fertig, wenn Sie unten ein Eingabefeld sehen, etwa „Gemini fragen“."
+      sprechen:
+        - "Diktieren: Tippen Sie auf das Mikrofon, sprechen Sie Ihre Frage und schicken Sie sie ab."
+        - "Gespräch mit Stimme: Tippen Sie unten auf „Live“. Gemini antwortet dann mit Stimme, fast wie am Telefon."
+        - "Beim ersten Mal den Zugriff aufs Mikrofon „Erlauben“."
+        - "Beenden mit „Beenden“ bzw. dem „X“. Danach können Sie das Gespräch nachlesen."
+      foto:
+        - "Tippen Sie auf das Plus-Zeichen (+) neben dem Eingabefeld."
+        - "Wählen Sie „Kamera“ für ein neues Foto oder „Galerie“ bzw. „Fotos“ für ein vorhandenes Bild."
+        - "Schreiben Sie Ihre Frage dazu und schicken Sie beides ab."
+      datenschutz:
+        - "Tippen Sie oben auf das Menü bzw. Ihr Profilbild und dann auf „Einstellungen“."
+        - "Öffnen Sie den Bereich „Aktivität“ (früher „Gemini-Apps-Aktivitäten“)."
+        - "Schalten Sie die Aktivität aus. Dann werden neue Gespräche nicht mehr zum Training genutzt und nicht dauerhaft gespeichert."
+        - "Finden Sie es nicht? Fragen Sie Gemini: „Wo schalte ich ab, dass meine Chats gespeichert und zum Training verwendet werden?“"
+
+  claude:
+    name: "Claude"
+    anbieter: "Anthropic"
+    hinweis: "In der kostenlosen Version ist die Zahl der Nachrichten pro Tag begrenzt."
+    anleitungen:
+      installieren:
+        - "Öffnen Sie den App Store und suchen Sie nach „Claude“."
+        - "Prüfen Sie: Als Anbieter steht „Anthropic“ darunter. Dann auf „Laden“ tippen."
+        - "Öffnen Sie die App und tippen Sie auf „Mit Apple fortfahren“ (oder melden Sie sich mit Google bzw. E-Mail an)."
+        - "Ein Angebot für ein Bezahl-Abo dürfen Sie ablehnen – die kostenlose Version reicht für diesen Kurs."
+        - "Fertig, wenn Sie unten ein Eingabefeld sehen."
+      sprechen:
+        - "Diktieren: Tippen Sie auf das Mikrofon neben dem Eingabefeld, sprechen Sie und schicken Sie den Text ab."
+        - "Gespräch mit Stimme: Tippen Sie auf das Symbol mit den senkrechten Strichen (Schallwelle) neben dem Eingabefeld."
+        - "Beim ersten Mal den Zugriff aufs Mikrofon „Erlauben“."
+        - "Beenden mit dem „X“. Danach können Sie das Gespräch nachlesen."
+      foto:
+        - "Tippen Sie auf das Plus-Zeichen (+) bzw. das Kamera-Symbol neben dem Eingabefeld."
+        - "Wählen Sie „Kamera“ für ein neues Foto oder „Fotos“ für ein vorhandenes Bild."
+        - "Schreiben Sie Ihre Frage dazu und schicken Sie beides ab."
+      datenschutz:
+        - "Tippen Sie auf das Menü bzw. Ihre Initialen und dann auf „Einstellungen“."
+        - "Öffnen Sie „Datenschutz“."
+        - "Schalten Sie den Schalter aus, mit dem Sie bei der Verbesserung von Claude helfen (etwa „Claude verbessern“)."
+        - "Finden Sie es nicht? Fragen Sie Claude: „Wo schalte ich ab, dass meine Chats zum Training verwendet werden?“"
+
+  copilot:
+    name: "Copilot"
+    anbieter: "Microsoft"
+    hinweis: "Mit einem Microsoft-Konto (z. B. Outlook- oder Hotmail-Adresse) werden Ihre Gespräche gespeichert."
+    anleitungen:
+      installieren:
+        - "Öffnen Sie den App Store und suchen Sie nach „Microsoft Copilot“."
+        - "Prüfen Sie: Als Anbieter steht „Microsoft“ darunter. Dann auf „Laden“ tippen."
+        - "Öffnen Sie die App und melden Sie sich mit Ihrem Microsoft-Konto an (oder mit Apple bzw. Google, falls angeboten)."
+        - "Ein Angebot für ein Bezahl-Abo dürfen Sie ablehnen – die kostenlose Version reicht."
+        - "Fertig, wenn Sie unten ein Eingabefeld sehen."
+      sprechen:
+        - "Diktieren: Tippen Sie auf das Mikrofon, sprechen Sie und schicken Sie den Text ab."
+        - "Gespräch mit Stimme: Tippen Sie auf das Symbol für das Sprachgespräch (Mikrofon bzw. Schallwelle neben dem Eingabefeld)."
+        - "Beim ersten Mal den Zugriff aufs Mikrofon „Erlauben“."
+        - "Beenden mit dem „X“. Danach können Sie das Gespräch nachlesen."
+      foto:
+        - "Tippen Sie auf das Plus-Zeichen (+) bzw. das Kamera-Symbol neben dem Eingabefeld."
+        - "Wählen Sie „Kamera“ für ein neues Foto oder ein vorhandenes Bild aus Ihren Fotos."
+        - "Schreiben Sie Ihre Frage dazu und schicken Sie beides ab."
+      datenschutz:
+        - "Tippen Sie auf Ihr Profil bzw. das Menü und dann auf „Einstellungen“ und „Datenschutz“."
+        - "Schalten Sie das „Modelltraining“ für Text und für Sprache aus."
+        - "Finden Sie es nicht? Fragen Sie Copilot: „Wo schalte ich ab, dass meine Chats zum Training verwendet werden?“"
+
+  andere:
+    name: "Ihre KI-App"
+    hinweis: "Die Schritte sind allgemein beschrieben – bei Ihrer App kann es etwas anders aussehen."
+    anleitungen:
+      installieren:
+        - "Laden Sie die App aus dem App Store. Prüfen Sie den Anbieter unter dem Namen – es gibt viele Nachahmer."
+        - "Melden Sie sich an, am einfachsten mit „Mit Apple fortfahren“, falls angeboten."
+        - "Ein Bezahl-Abo brauchen Sie für diesen Kurs nicht."
+      sprechen:
+        - "Suchen Sie neben dem Eingabefeld ein Mikrofon (zum Diktieren) oder ein Symbol mit Schallwellen (für ein Gespräch mit Stimme)."
+        - "Beim ersten Mal den Zugriff aufs Mikrofon „Erlauben“."
+      foto:
+        - "Suchen Sie neben dem Eingabefeld ein Plus-Zeichen (+), eine Büroklammer oder ein Kamera-Symbol."
+        - "Wählen Sie ein Foto, schreiben Sie Ihre Frage dazu und schicken Sie beides ab."
+      datenschutz:
+        - "Suchen Sie in den Einstellungen nach „Datenschutz“, „Daten“ oder „Aktivität“."
+        - "Schalten Sie ab, dass Ihre Gespräche zum Training oder zur Verbesserung verwendet werden."
+        - "Oder fragen Sie die App selbst: „Wo schalte ich ab, dass meine Chats zum Training verwendet werden?“"

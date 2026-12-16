@@ -1,11 +1,12 @@
 titel: "Was ich der KI erzähle – und was nicht"
 kurz: "Datenschutz einfach erklärt, mit einer kurzen Liste zum Merken."
 dauer: 7
+anleitung: datenschutz
 text: |
-  Alles, was Sie ChatGPT schreiben oder zeigen, wird an die Firma OpenAI geschickt und dort verarbeitet. Das ist kein Grund zur Angst – aber ein Grund, sich vorher kurz zu überlegen, was man teilt.
+  Alles, was Sie einem KI-Assistenten schreiben oder zeigen, wird an die Firma hinter der App geschickt und dort verarbeitet – bei ChatGPT an OpenAI, bei Gemini an Google, bei Claude an Anthropic, bei Copilot an Microsoft. Das ist kein Grund zur Angst – aber ein Grund, sich vorher kurz zu überlegen, was man teilt.
 
   ## Die Postkarten-Regel
-  Schreiben Sie ChatGPT nur, was Sie auch auf eine **Postkarte** schreiben würden. Der Briefträger könnte sie lesen – und das wäre nicht schlimm.
+  Schreiben Sie der KI nur, was Sie auch auf eine **Postkarte** schreiben würden. Der Briefträger könnte sie lesen – und das wäre nicht schlimm.
 
   ## Das gehört NICHT in den Chat
   - Passwörter, PIN-Nummern und TANs
@@ -18,24 +19,23 @@ text: |
   ## Das ist in Ordnung
   - Allgemeine Fragen zu Gesundheit, Geld oder Recht – ohne Namen und Nummern
   - Ihr Alter, Ihre Hobbys, Vornamen der Familie
-  - Fotos von Pflanzen, Werkzeug oder Speisekarten
+  - Fotos von Pflanzen, Geräten oder Speisekarten
 
   ## Eine sinnvolle Einstellung
-  In den Einstellungen der ChatGPT-App (über das Menü oben links, dann Ihr Name bzw. „Einstellungen“) finden Sie den Bereich **„Datenkontrollen“**. Dort können Sie abschalten, dass Ihre Gespräche zur Verbesserung der KI verwendet werden. Der Schalter heißt etwa **„Das Modell für alle verbessern“**. Die genauen Bezeichnungen ändern sich manchmal – im Zweifel fragen Sie einfach ChatGPT selbst: „Wo schalte ich ab, dass meine Chats zum Training verwendet werden?“
+  Bei allen großen Assistenten können Sie in den Einstellungen abschalten, dass Ihre Gespräche zum **Training** der KI verwendet werden. Wo genau der Schalter sitzt, steht unten in der Anleitung für Ihre App. Die Bezeichnungen ändern sich manchmal – im Zweifel fragen Sie einfach die KI selbst.
 
   ## Gespräche löschen
-  Ihre alten Gespräche finden Sie im Menü oben links. Wenn Sie ein Gespräch länger gedrückt halten, können Sie es löschen.
+  Ihre alten Gespräche finden Sie im Menü der App. Meist können Sie ein Gespräch löschen, indem Sie es länger gedrückt halten.
 merksatz: "Postkarten-Regel: Nur schreiben, was auch auf einer Postkarte stehen dürfte. Passwörter, Nummern und Ausweise nie."
 uebung:
   titel: "Einstellungen prüfen"
   schritte:
-    - "Öffnen Sie ChatGPT und tippen Sie oben links auf das Menü (zwei oder drei Striche)."
-    - "Tippen Sie auf Ihren Namen bzw. auf „Einstellungen“."
-    - "Suchen Sie „Datenkontrollen“ und schauen Sie sich den Schalter „Das Modell für alle verbessern“ an. Schalten Sie ihn aus, wenn Sie möchten."
-    - "Finden Sie die Einstellung nicht? Kopieren Sie die Frage unten in ChatGPT."
-  frage: "Wo schalte ich in der ChatGPT-App auf dem iPhone ab, dass meine Gespräche zum Training verwendet werden? Bitte Schritt für Schritt und einfach erklärt."
+    - "Öffnen Sie {assistent} und folgen Sie der Anleitung oben."
+    - "Schalten Sie das Training mit Ihren Gesprächen aus, wenn Sie möchten."
+    - "Finden Sie die Einstellung nicht? Kopieren Sie die Frage unten und setzen Sie sie in {assistent} ein."
+  frage: "Wo schalte ich in deiner App auf dem Handy ab, dass meine Gespräche zum Training verwendet werden? Bitte Schritt für Schritt und einfach erklärt."
 quiz:
-  - frage: "Was dürfen Sie ChatGPT bedenkenlos erzählen?"
+  - frage: "Was dürfen Sie der KI bedenkenlos erzählen?"
     antworten:
       - "Ihre Bank-PIN"
       - "Dass Sie gerne Gartenarbeit machen"
@@ -45,6 +45,6 @@ quiz:
   - frage: "Was ist die Postkarten-Regel?"
     antworten:
       - "Nur das schreiben, was auch auf einer offenen Postkarte stehen dürfte"
-      - "ChatGPT nur im Urlaub benutzen"
+      - "Die KI nur im Urlaub benutzen"
     richtig: 1
     erklaerung: "Eine einfache Faustregel: Was jeder lesen dürfte, darf auch in den Chat."

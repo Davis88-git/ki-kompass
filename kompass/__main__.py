@@ -174,7 +174,7 @@ def cmd_audio(args: argparse.Namespace) -> int:
     done: list[str] = []
     for entry in todo[:limit]:
         try:
-            produce(entry, cfg, args.kurs, args.audio_dir, client=client)
+            produce(entry, cfg, args.kurs, args.audio_dir, client=client, neutral_assistant=curriculum.assistants.neutral)
             done.append(entry.id)
         except Exception as exc:
             # Meist Tageslimit des Free Tiers: abbrechen, der nächste Lauf macht weiter.

@@ -2,6 +2,7 @@
 {% block title %}{{ site.title }} – {{ course.titel }}{% endblock %}
 {% block main %}
 <section class="hero">
+  <p class="kicker" data-gruss hidden></p>
   <h1>{{ course.titel }}</h1>
 {% if course.untertitel %}
   <p class="lead">{{ course.untertitel }}</p>
@@ -10,6 +11,10 @@
   <progress class="progress" max="{{ total }}" value="0" data-fortschritt aria-label="Fortschritt"></progress>
   <p class="muted" data-fortschritt-text>{{ total }} Lektionen · jede dauert nur ein paar Minuten</p>
 </section>
+<a class="card teaser" href="profil.html" data-profil-hinweis>
+  <span class="teaser-title">✨ Den Kurs an Sie anpassen</span>
+  <span class="muted">Welche KI-App nutzen Sie? Was interessiert Sie? Dann zeigt der Kurs die passenden Anleitungen und Themen. →</span>
+</a>
 {% if latest %}
 <a class="card teaser" href="nachrichten.html">
   <span class="kicker">📰 KI-Nachrichten der Woche · {{ latest.label }}</span>
@@ -18,17 +23,17 @@
 </a>
 {% endif %}
 {% for module in modules %}
-<section class="modul">
+<section class="modul" data-modul>
   <h2>{{ module.symbol }} Teil {{ module.index }}: {{ module.titel }}</h2>
   <ol class="lessons">
 {% for l in module.lessons %}
-    <li data-lektion="{{ l.id }}" data-label="Lektion {{ l.number }}: {{ l.titel }}">
+    <li data-lektion="{{ l.id }}" data-titel="{{ l.titel }}">
       <a class="card lesson-link" href="{{ l.id }}.html">
         <span class="num" aria-hidden="true">{{ l.number }}</span>
         <span class="lesson-body">
           <span class="lesson-title">{{ l.titel }}</span>
           <span class="muted">{{ l.kurz }}</span>
-          <span class="meta">ca. {{ l.dauer }} Min.{% if l.audio %} · 🎧 zum Anhören{% endif %}<span class="done-mark"> · ✓ erledigt</span></span>
+          <span class="meta">ca. {{ l.dauer }} Min.{% if l.interesse_label %} · {{ l.interesse_label }}{% endif %}{% if l.audio %} · 🎧 zum Anhören{% endif %}<span class="done-mark"> · ✓ erledigt</span></span>
         </span>
       </a>
     </li>
@@ -36,4 +41,9 @@
   </ol>
 </section>
 {% endfor %}
+<details class="modul weitere" data-weitere hidden>
+  <summary><h2>➕ Weitere Themen</h2></summary>
+  <p class="muted">Diese Lektionen passen nicht zu den Interessen in Ihrem Profil. Sie können sie trotzdem jederzeit öffnen – oder in <a href="profil.html">„Mein Profil“</a> weitere Interessen ankreuzen.</p>
+  <ol class="lessons" data-weitere-liste></ol>
+</details>
 {% endblock %}

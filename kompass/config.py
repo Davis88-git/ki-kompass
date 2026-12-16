@@ -23,8 +23,6 @@ class Site(_Strict):
     short_name: str = "KI-Kompass"
     description: str = "Künstliche Intelligenz verstehen und nutzen – in Ihrem Tempo"
     timezone: str = "Europe/Berlin"
-    help_text: str = "Marco fragen"
-    help_link: str = ""
 
     @field_validator("timezone")
     @classmethod
@@ -33,14 +31,6 @@ class Site(_Strict):
             ZoneInfo(value)
         except (ZoneInfoNotFoundError, ValueError) as exc:
             raise ValueError(f"unbekannte Zeitzone: {value}") from exc
-        return value
-
-    @field_validator("help_link")
-    @classmethod
-    def _safe_link(cls, value: str) -> str:
-        value = value.strip()
-        if value and urlsplit(value).scheme not in ("https", "mailto", "sms", "tel"):
-            raise ValueError("help_link muss mit https:, mailto:, sms: oder tel: beginnen")
         return value
 
 

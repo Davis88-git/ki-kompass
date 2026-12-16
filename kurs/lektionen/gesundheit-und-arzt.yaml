@@ -1,0 +1,42 @@
+titel: "Gesundheit und Arzttermine"
+kurz: "Befunde verstehen, Fragen vorbereiten – und wo die Grenze ist."
+dauer: 7
+interesse: gesundheit
+text: |
+  Arztbriefe und Befunde sind oft voller Fachwörter. Ein KI-Assistent kann helfen, sie zu verstehen und sich gut auf einen Arzttermin vorzubereiten. Eines vorweg: **Die KI ersetzt keinen Arzt und keine Apotheke.** Sie hilft beim Verstehen, nicht beim Entscheiden.
+
+  ## Fachwörter übersetzen
+  „Was bedeutet ‚Gonarthrose beidseits‘ in einfachen Worten?“ – solche Fragen beantwortet die KI meist sehr gut. Schreiben Sie nur das Fachwort oder den Satz ab, nicht den ganzen Brief mit Ihrem Namen.
+
+  ## Fragen für den Arzt vorbereiten
+  Im Sprechzimmer vergisst man schnell, was man fragen wollte. Bitten Sie vorher: „Ich habe nächste Woche einen Termin wegen Rückenschmerzen. Welche Fragen sollte ich meinem Arzt stellen?“ Die Liste können Sie ausdrucken oder auf dem Handy mitnehmen.
+
+  ## Den Medikamentenplan verstehen
+  „Wofür ist dieser Wirkstoff gedacht, und worauf sollte ich achten?“ – die KI erklärt das allgemein. Ob Sie ein Medikament nehmen, absetzen oder anders dosieren, entscheiden **immer** Arzt oder Apotheke.
+
+  ## Gesund leben
+  Rezepte für weniger Salz, ein sanftes Bewegungsprogramm für zu Hause, Tipps für besseren Schlaf: Hier ist die KI ein guter Ideengeber. Bei Beschwerden oder Vorerkrankungen vorher mit dem Arzt sprechen.
+
+  ## Die rote Linie
+  - Bei **Notfällen** (Brustschmerz, Atemnot, Lähmung, plötzliche Verwirrtheit) sofort die **112** – nicht erst die KI fragen.
+  - Keine Diagnose von der KI übernehmen. Sie kann sich irren und klingt dabei überzeugt.
+  - Gesundheitsdaten nur ohne Namen und Nummern eingeben (Postkarten-Regel).
+merksatz: "Die KI hilft beim Verstehen und Vorbereiten. Entscheiden tun Arzt und Apotheke – im Notfall sofort die 112."
+uebung:
+  schritte:
+    - "Denken Sie an einen Fachbegriff aus einem Arztbrief oder an einen anstehenden Termin."
+    - "Kopieren Sie die Frage unten, passen Sie sie an und setzen Sie sie in {assistent} ein."
+  frage: "[[Ich bin {alter} Jahre alt. ]]Ich habe bald einen Termin beim Hausarzt zur Vorsorgeuntersuchung. Welche Fragen könnte ich stellen, und was sollte ich mitbringen? Bitte als kurze Liste in einfachen Worten. Mir ist klar, dass du keinen Arzt ersetzt."
+quiz:
+  - frage: "Die KI schlägt vor, ein Medikament anders einzunehmen als verschrieben. Was tun Sie?"
+    antworten:
+      - "Sofort umstellen"
+      - "Mit Arzt oder Apotheke sprechen"
+    richtig: 2
+    erklaerung: "Bei Medikamenten entscheiden immer Fachleute. Die KI kennt Ihre Krankengeschichte nicht."
+  - frage: "Jemand hat plötzlich Brustschmerzen und Atemnot. Was ist richtig?"
+    antworten:
+      - "Erst die KI fragen, was das sein könnte"
+      - "Sofort die 112 anrufen"
+    richtig: 2
+    erklaerung: "Im Notfall zählt jede Minute. Die KI ist kein Notruf."

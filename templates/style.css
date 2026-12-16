@@ -203,3 +203,29 @@ a.card:active { background: var(--soft); }
   text-decoration: none;
 }
 .footnav a[aria-current="page"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.anleitung { border-color: var(--accent); }
+.anleitung h2 { margin-top: 0; }
+.anleitung ol { margin: .25rem 0 .5rem; }
+.weitere summary { min-height: 2.75rem; cursor: pointer; color: var(--muted); }
+.weitere summary h2 { display: inline; margin: 0; }
+.feld { display: block; margin: .75rem 0; font-weight: 600; }
+.feld input, .feld select {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  margin-top: .3rem;
+  padding: .5rem .75rem;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-weight: 400;
+}
+.feld input:focus, .feld select:focus { outline: none; border-color: var(--accent); }
+.wahl { display: flex; align-items: center; gap: .7rem; min-height: 3rem; padding: .3rem 0; border-bottom: 1px solid var(--line); }
+.wahl:last-child { border-bottom: 0; }
+.wahl input { width: 1.5rem; height: 1.5rem; flex: 0 0 auto; accent-color: var(--accent); }
+.fehler { color: var(--bad); font-weight: 600; }
+.ok { padding: .6rem .8rem; border-radius: 10px; background: var(--ok-bg); color: var(--ok); font-weight: 700; }
+.footer .btn { margin-top: 1rem; }

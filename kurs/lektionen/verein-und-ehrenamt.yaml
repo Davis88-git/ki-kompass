@@ -1,0 +1,42 @@
+titel: "Verein und Ehrenamt"
+kurz: "Einladungen, Protokolle, Aushänge – weniger Schreibtisch, mehr Gemeinschaft."
+dauer: 6
+interesse: ehrenamt
+text: |
+  Ob Sportverein, Kirchengemeinde, Nachbarschaftshilfe oder Elternbeirat: Im Ehrenamt bleibt viel Schreibarbeit an wenigen hängen. Ein KI-Assistent kann einiges davon abnehmen.
+
+  ## Texte für den Verein
+  - **Einladungen:** „Schreibe eine freundliche Einladung zur Jahreshauptversammlung am 14. März um 19 Uhr im Vereinsheim. Tagesordnung: …“
+  - **Aushänge und Flyer:** „Formuliere einen kurzen, fröhlichen Aushang für unser Sommerfest. Wir suchen noch Kuchenspenden.“
+  - **Grußworte und Reden:** „Ich soll beim Jubiläum unseres Chors eine kurze Rede halten, etwa 3 Minuten. Der Chor wird 50 Jahre alt.“
+
+  ## Protokolle und Zusammenfassungen
+  Schreiben Sie Ihre Stichpunkte von der Sitzung auf und bitten Sie: „Mach daraus ein ordentliches Protokoll mit Datum, Teilnehmern, Beschlüssen und Aufgaben.“ Danach selbst gegenlesen – vor allem Namen, Zahlen und Beschlüsse.
+
+  ## Planen und organisieren
+  - „Erstelle eine Checkliste für ein Vereinsfest mit 100 Gästen.“
+  - „Wie verteile ich 12 Helfer gerecht auf 4 Schichten?“
+  - „Welche Ideen gibt es, um mehr junge Mitglieder zu gewinnen?“
+
+  ## Vorsicht mit Daten
+  Mitgliederlisten, Adressen, Geburtsdaten oder Spenderlisten gehören **nicht** in den Chat – das sind Daten anderer Menschen, die Ihnen anvertraut wurden. Schreiben Sie lieber „[Name]“ und setzen Sie die Angaben danach selbst ein.
+merksatz: "Die KI schreibt Einladungen, Protokolle und Aushänge vor. Mitgliederdaten bleiben draußen, Beschlüsse prüfen Sie selbst."
+uebung:
+  schritte:
+    - "Denken Sie an einen Verein, eine Gruppe oder eine Veranstaltung, die Sie kennen."
+    - "Kopieren Sie die Frage unten, passen Sie Anlass und Datum an und setzen Sie sie in {assistent} ein."
+    - "Bitten Sie danach um eine kürzere Fassung für eine WhatsApp-Gruppe."
+  frage: "Schreibe eine kurze, herzliche Einladung zu einem gemeinsamen Frühjahrsputz in unserem Gemeindegarten am Samstag um 10 Uhr. Wir freuen uns über Helfer jeden Alters, für Kaffee und Kuchen ist gesorgt. Höchstens sechs Sätze."
+quiz:
+  - frage: "Die Mitgliederliste mit Adressen soll in einen Serienbrief. Geben Sie sie der KI?"
+    antworten:
+      - "Ja, das spart Zeit."
+      - "Nein, das sind Daten anderer Menschen – Platzhalter verwenden"
+    richtig: 2
+    erklaerung: "Persönliche Daten anderer gehören nicht in einen Chat. Die KI schreibt den Text, die Namen setzen Sie selbst ein."
+  - frage: "Die KI hat aus Ihren Stichpunkten ein Protokoll gemacht. Was tun Sie?"
+    antworten:
+      - "Gegenlesen, vor allem Namen, Zahlen und Beschlüsse"
+      - "Ungelesen verschicken"
+    richtig: 1
+    erklaerung: "Ein Protokoll ist ein wichtiges Dokument. Sie tragen die Verantwortung, dass es stimmt."

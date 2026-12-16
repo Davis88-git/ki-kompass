@@ -28,8 +28,8 @@ merksatz: "Wer hat's verbreitet? Berichten andere darüber? Will es mich wütend
 uebung:
   schritte:
     - "Denken Sie an eine Nachricht, ein Bild oder ein Video, das Ihnen zuletzt komisch vorkam."
-    - "Kopieren Sie die Frage unten in ChatGPT und beschreiben Sie den Inhalt in eigenen Worten."
-    - "Wenn ChatGPT etwas über aktuelle Ereignisse sagt: Prüfen Sie es zusätzlich auf tagesschau.de nach."
+    - "Kopieren Sie die Frage unten, setzen Sie sie in {assistent} ein und beschreiben Sie den Inhalt in eigenen Worten."
+    - "Wenn die KI etwas über aktuelle Ereignisse sagt: Prüfen Sie es zusätzlich auf tagesschau.de nach."
   frage: "In einer WhatsApp-Gruppe wurde folgende Nachricht geteilt: [hier beschreiben]. Welche Warnzeichen für eine Falschmeldung erkennst du, und wie kann ich selbst prüfen, ob es stimmt?"
 quiz:
   - frage: "Ein Video zeigt einen bekannten Moderator, der eine Geldanlage mit 500 % Gewinn empfiehlt. Was ist das wahrscheinlich?"

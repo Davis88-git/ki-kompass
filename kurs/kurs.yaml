@@ -1,7 +1,20 @@
 # Lehrplan: Reihenfolge der Module und Lektionen. Jede ID verweist auf kurs/lektionen/<id>.yaml.
 # Neue Lektion: Datei anlegen, hier eintragen, pushen. Dateien, die hier nicht stehen, gelten als Entwurf.
+# Lektions-IDs nicht umbenennen – der Fortschritt der Lernenden hängt daran.
 titel: "Künstliche Intelligenz – verstehen und nutzen"
 untertitel: "Ein Kurs in kleinen Schritten. Ohne Fachchinesisch, ohne Englisch, in Ihrem Tempo."
+
+# Interessen, die man im Profil ankreuzen kann. Lektionen mit "interesse: <schlüssel>" erscheinen nur,
+# wenn das Interesse angekreuzt ist (ohne Profil: alle Lektionen).
+interessen:
+  familie: "Kinder, Enkel & Familie"
+  handwerk: "Handwerk, Haus & Garten"
+  beruf: "Beruf & Büro"
+  reisen: "Reisen & Sprachen"
+  gesundheit: "Gesundheit & Arzttermine"
+  kochen: "Kochen & Haushalt"
+  ehrenamt: "Verein & Ehrenamt"
+  fotos: "Fotos & Erinnerungen"
 
 module:
   - titel: "Was ist KI eigentlich?"
@@ -11,7 +24,7 @@ module:
       - ki-im-alltag
       - wie-chatgpt-funktioniert
 
-  - titel: "Erste Schritte mit ChatGPT"
+  - titel: "Erste Schritte mit Ihrem KI-Assistenten"
     symbol: "👣"
     lektionen:
       - chatgpt-einrichten
@@ -28,6 +41,10 @@ module:
       - werkstatt-und-garten
       - mit-den-enkeln
       - beraterwissen
+      - gesundheit-und-arzt
+      - kochen-und-haushalt
+      - verein-und-ehrenamt
+      - fotos-und-erinnerungen
 
   - titel: "Mit Verstand und Vorsicht"
     symbol: "🛡️"

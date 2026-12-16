@@ -1,0 +1,43 @@
+titel: "Fotos und Erinnerungen"
+kurz: "Lebensgeschichten aufschreiben, alte Briefe entziffern, Fotobücher gestalten."
+dauer: 7
+interesse: fotos
+text: |
+  Viele Erinnerungen stecken in Fotoalben, Schuhkartons und im Kopf. Ein KI-Assistent kann helfen, sie festzuhalten und weiterzugeben.
+
+  ## Die eigene Geschichte erzählen
+  Lassen Sie sich von der KI **interviewen**: „Stell mir nacheinander Fragen zu meiner Kindheit, immer nur eine. Am Ende schreibst du aus meinen Antworten eine kleine Geschichte.“ Im Sprachgespräch geht das sogar ganz ohne Tippen. So entsteht Stück für Stück eine Lebensgeschichte für Kinder und Enkel.
+
+  ## Alte Schrift entziffern
+  Ein Brief der Urgroßmutter in alter deutscher Schrift (Kurrent oder Sütterlin)? Fotografieren Sie ihn und fragen Sie: „Kannst du mir diesen Brief in heutige Schrift übertragen?“ Das klappt oft erstaunlich gut, aber nicht immer fehlerfrei – schwer lesbare Stellen markiert die KI im besten Fall selbst. Fragen Sie nach, wenn etwas seltsam klingt.
+
+  ## Fotobücher und Alben
+  - „Schreibe mir kurze, liebevolle Bildunterschriften für ein Fotobuch über unseren Urlaub an der Nordsee.“
+  - „Ich habe 300 Fotos von der Hochzeit. Wie sortiere ich sie am besten für ein Album?“
+  - Ein altes Foto zeigen und fragen: „Aus welcher Zeit könnte dieses Foto ungefähr stammen? Woran erkennt man das?“
+
+  ## Mit Gefühl und Vorsicht
+  - Fotos anderer Menschen, besonders von Kindern, nur mit Bedacht in den Chat geben.
+  - Wenn die KI ein altes Foto „verbessert“ oder einfärbt, entsteht ein **neues Bild** – es zeigt nicht unbedingt, wie es wirklich war.
+  - Bei Familienforschung gilt: Angaben zu Orten, Daten und Namen in echten Quellen prüfen (Kirchenbücher, Standesamt, Archive).
+merksatz: "Die KI hilft beim Erzählen, Entziffern und Gestalten. Was sie aus alten Fotos macht, ist eine Deutung – keine Tatsache."
+uebung:
+  titel: "Lassen Sie sich interviewen"
+  schritte:
+    - "Kopieren Sie die Frage unten und setzen Sie sie in {assistent} ein – oder sagen Sie sie im Sprachgespräch."
+    - "Beantworten Sie ein paar Fragen. Hören Sie auf, wann Sie möchten."
+    - "Bitten Sie zum Schluss: „Schreib aus meinen Antworten eine kurze Geschichte.“"
+  frage: "Interviewe mich bitte zu einer schönen Erinnerung aus meinem Leben. Stell mir immer nur eine Frage und warte auf meine Antwort. Nach fünf Fragen schreibst du aus meinen Antworten eine kurze Geschichte, die ich an meine Familie weitergeben kann."
+quiz:
+  - frage: "Die KI hat ein altes Schwarz-Weiß-Foto eingefärbt. Was zeigt das Ergebnis?"
+    antworten:
+      - "Genau die echten Farben von damals"
+      - "Eine Vermutung der KI – ein neues Bild"
+    richtig: 2
+    erklaerung: "Die KI rät, wie es ausgesehen haben könnte. Schön zum Anschauen, aber kein historischer Beweis."
+  - frage: "Wie bekommen Sie die KI dazu, Ihre Lebensgeschichte mit Ihnen aufzuschreiben?"
+    antworten:
+      - "Sie bitten die KI, Sie Frage für Frage zu interviewen"
+      - "Das geht nicht"
+    richtig: 1
+    erklaerung: "Im Interview-Stil entsteht ganz natürlich eine Geschichte – auch per Sprache, ohne zu tippen."

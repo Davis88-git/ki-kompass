@@ -1,0 +1,45 @@
+titel: "Kochen und Haushalt"
+kurz: "Was koche ich heute? Und wie bekomme ich den Fleck aus der Bluse?"
+dauer: 6
+interesse: kochen
+text: |
+  In der Küche und im Haushalt kann ein KI-Assistent jeden Tag kleine Hilfen geben – ganz ohne Kochbuch und ohne lange Suche im Internet.
+
+  ## Was koche ich heute?
+  - „Ich habe Kartoffeln, Lauch, Eier und etwas Käse. Was kann ich daraus kochen? Bitte ein einfaches Rezept für zwei Personen.“
+  - Ein Foto vom Kühlschrank-Inhalt geht auch: „Was kann ich daraus machen?“
+  - „Bitte ohne Fleisch“, „bitte schnell, höchstens 30 Minuten“ oder „für Diabetiker geeignet“ – sagen Sie einfach, was Ihnen wichtig ist.
+
+  ## Rezepte anpassen
+  „Das Rezept ist für 8 Personen. Rechne es bitte auf 3 Personen um.“ Oder: „Ich habe keine Sahne. Womit kann ich sie ersetzen?“ Auch Omas altes Rezept auf einem Zettel kann die KI vom Foto abschreiben.
+
+  ## Planen und einkaufen
+  „Erstelle mir einen Essensplan für die Woche, abwechslungsreich und günstig, und daraus eine Einkaufsliste, sortiert nach Abteilungen im Supermarkt.“
+
+  ## Haushalts-Tipps
+  - „Wie bekomme ich einen Rotweinfleck aus einer Baumwolltischdecke?“
+  - „Was bedeuten die Symbole auf diesem Wäscheetikett?“ (mit Foto)
+  - „Wie entkalke ich meinen Wasserkocher mit Hausmitteln?“
+
+  ## Mit Verstand
+  Bei Lebensmittelsicherheit, Allergien und Reinigungsmitteln lieber zweimal hinschauen: Mischen Sie niemals Reiniger, nur weil die KI es vorschlägt, und prüfen Sie bei Allergien die Zutatenliste selbst.
+merksatz: "Zutaten nennen, Wünsche sagen, Rezept bekommen. Bei Allergien und Reinigungsmitteln selbst prüfen."
+uebung:
+  schritte:
+    - "Schauen Sie, was Sie gerade im Kühlschrank haben."
+    - "Kopieren Sie die Frage unten, tragen Sie Ihre Zutaten ein und setzen Sie sie in {assistent} ein."
+    - "Fragen Sie danach: „Und was könnte ich als Nachtisch machen?“"
+  frage: "Ich habe folgende Zutaten zu Hause: [hier eintragen]. Schlage mir zwei einfache Gerichte für heute Abend vor, mit Schritt-für-Schritt-Anleitung und Kochzeit."
+quiz:
+  - frage: "Ein Rezept ist für 8 Personen, Sie kochen für 2. Was können Sie tun?"
+    antworten:
+      - "Die KI bitten, das Rezept umzurechnen"
+      - "Alles achtmal kochen"
+    richtig: 1
+    erklaerung: "Umrechnen ist eine leichte Übung für die KI – kurz nachprüfen schadet trotzdem nicht."
+  - frage: "Die KI schlägt vor, zwei Putzmittel zu mischen. Was tun Sie?"
+    antworten:
+      - "Einfach machen"
+      - "Nicht mischen – manche Mischungen sind giftig"
+    richtig: 2
+    erklaerung: "Manche Reiniger bilden zusammen giftige Gase. Hier gilt: Etikett lesen statt der KI blind vertrauen."

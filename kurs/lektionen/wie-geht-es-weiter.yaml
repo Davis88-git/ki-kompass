@@ -16,16 +16,17 @@ text: |
 
   ## So bleiben Sie am Ball
   - **Jede Woche die KI-Nachrichten** hier im KI-Kompass lesen – einfach erklärt.
-  - **Ein bisschen jeden Tag:** Fragen Sie ChatGPT, wenn Ihnen im Alltag eine Frage einfällt. Übung macht den Meister.
-  - **Darüber reden:** Erzählen Sie in der Familie, was Sie ausprobiert haben. Sie werden staunen, wie viel Sie inzwischen mitreden können.
+  - **Ein bisschen jeden Tag:** Fragen Sie Ihren KI-Assistenten, wenn Ihnen im Alltag eine Frage einfällt. Übung macht den Meister.
+  - **Weitere Themen:** In „Mein Profil“ können Sie weitere Interessen ankreuzen – dann erscheinen passende Lektionen.
+  - **Darüber reden:** Erzählen Sie in Familie und Freundeskreis, was Sie ausprobiert haben.
   - **Lektionen wiederholen:** Sie können jede Lektion jederzeit wieder öffnen.
 merksatz: "Neugierig bleiben, ruhig ausprobieren, kritisch nachfragen – dann sind Sie für alles Neue gut gerüstet."
 uebung:
   titel: "Ihre persönliche Abschlussübung"
   schritte:
-    - "Kopieren Sie die Frage unten in ChatGPT."
+    - "Kopieren Sie die Frage unten und setzen Sie sie in {assistent} ein."
     - "Probieren Sie in der nächsten Woche mindestens einen der Vorschläge aus."
-  frage: "Ich habe gerade einen Einsteigerkurs über KI abgeschlossen. Ich bin 70, war Unternehmensberater, bin handwerklich begabt und habe sechs Enkelkinder. Schlage mir sieben kleine Ideen vor, wie ich dich in der nächsten Woche im Alltag nutzen kann – für jeden Tag eine."
+  frage: "Ich habe gerade einen Einsteigerkurs über KI abgeschlossen.[[ Ich bin {alter} Jahre alt.]][[ Beruf: {beruf}.]][[ Hobbys: {hobbys}.]][[ Familie: {familie}.]] Schlage mir sieben kleine Ideen vor, wie ich dich in der nächsten Woche im Alltag nutzen kann – für jeden Tag eine."
 quiz:
   - frage: "Was sind „KI-Agenten“?"
     antworten:

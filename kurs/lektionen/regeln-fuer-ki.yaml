@@ -23,9 +23,9 @@ text: |
 merksatz: "Europas KI-Gesetz regelt nach Risiko: Gefährliches ist verboten, Sensibles streng geprüft. Sie sollen erfahren, wenn Sie mit einer KI sprechen."
 uebung:
   schritte:
-    - "Kopieren Sie die Frage unten in ChatGPT."
+    - "Kopieren Sie die Frage unten und setzen Sie sie in {assistent} ein."
     - "Vergleichen Sie die Antwort mit dieser Lektion: Passt das zusammen?"
-  frage: "Erkläre mir in einfachen Worten, was die KI-Verordnung der EU für mich als Rentner in Deutschland bedeutet. Was ist schon in Kraft und was kommt noch? Bitte nur Dinge, bei denen du dir sicher bist, und sag mir, wo ich das offiziell nachlesen kann."
+  frage: "Erkläre mir in einfachen Worten, was die KI-Verordnung der EU für mich als Privatperson in Deutschland bedeutet. Was ist schon in Kraft und was kommt noch? Bitte nur Dinge, bei denen du dir sicher bist, und sag mir, wo ich das offiziell nachlesen kann."
 quiz:
   - frage: "Nach welchem Prinzip regelt das KI-Gesetz der EU?"
     antworten:
