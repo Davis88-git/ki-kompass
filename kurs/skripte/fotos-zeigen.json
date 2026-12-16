@@ -1,0 +1,76 @@
+{
+ "lektion": "fotos-zeigen",
+ "quelle": "57f95abb64",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute schauen wir uns an, wie Sie Ihrer künstlichen Intelligenz Fotos zeigen und Fragen dazu stellen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Moment mal, Anna, die KI kann nicht nur geschriebenen Text lesen, sondern auch Bilder sehen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz genau. Sie machen einfach ein Foto mit dem Smartphone, schicken es zusammen mit einer Frage ab und bekommen eine Antwort."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt praktisch. Wofür kann man das denn im Alltag nutzen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zum Beispiel im Garten, wenn Sie fragen möchten, was da gerade wächst. Oder bei der Technik: Sie fotografieren eine Fehlermeldung an der Waschmaschine und fragen, was sie bedeutet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Geht das auch mit Texten, die schwer zu lesen sind?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Auf jeden Fall. Sie können das Kleingedruckte auf einem Beipackzettel fotografieren und um eine Zusammenfassung in einfachen Worten bitten. Im Urlaub hilft ein Foto der Speisekarte, um zu erfahren, was das für ein Gericht ist. Und Sie können sogar Ihren Kühlschrank fotografieren und fragen, was Sie aus diesen Zutaten kochen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Klasse! Und wie funktioniert das technisch in meiner App?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Direkt neben dem Eingabefeld finden Sie ein Zeichen zum Anhängen, meistens ein Pluszeichen oder ein kleines Kamera-Symbol. Damit nehmen Sie ein neues Foto auf oder wählen ein Bild aus Ihrer Galerie aus. Danach tippen Sie Ihre Frage ein und schicken beides gemeinsam ab."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich dabei auf dem Handy noch etwas einstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nur beim ersten Mal: Da fragt das Smartphone nach, ob die App auf die Kamera oder Ihre Fotos zugreifen darf. Das müssen Sie erlauben. Bei den Fotos können Sie auf Wunsch auch nur einzelne Bilder freigeben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es Dinge, bei denen man vorsichtig sein sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz wichtig: Fotografieren Sie niemals Ausweise, Bankkarten oder Briefe mit Kontonummern. Bei Gesundheitsfragen ist die Antwort nur ein erster Hinweis, kein Ersatz für den Arzt. Da sich die KI irren kann, fragen Sie bei gefährlichen Dingen wie Pilzen, Beeren, Elektrik oder Medikamenten immer zusätzlich einen Fachmann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das merke ich mir gut. Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Foto anhängen, Frage dazuschreiben, abschicken. Bei Pilzen, Medikamenten und Elektrik entscheidet immer ein Fachmann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie es am besten gleich selbst aus! Suchen Sie sich eine Pflanze, ein Gerät oder ein Schild in Ihrer Nähe und machen Sie ein Foto in Ihrer App."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Fragen Sie die KI einfach: Was ist auf diesem Foto zu sehen? Erkläre es mir in einfachen Worten und sag mir eine interessante Kleinigkeit dazu. Viel Freude beim Ausprobieren!"
+  }
+ ]
+}
