@@ -1,0 +1,68 @@
+{
+ "lektion": "chatgpt-einrichten",
+ "quelle": "a2a6986e8f",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen! Heute holen wir Ihren KI-Assistenten auf Ihr Handy. Das dauert nur ein paar Minuten und ist kostenlos."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt gut! Aber welchen Assistenten soll ich denn überhaupt auswählen? Gibt es da Unterschiede?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die bekanntesten sind ChatGPT von OpenAI, Gemini von Google, Claude von Anthropic und Copilot von Microsoft. Sie können alle ungefähr dasselbe. Am besten nehmen Sie den, den Ihre Familie oder Freunde schon nutzen, dann kann man sich gegenseitig helfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Praktisch! Und woher weiß der Kurs, für welche App ich mich entschieden habe?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unter „Mein Profil“ stellen Sie einfach ein, welchen Sie nutzen. Der Kurs zeigt Ihnen dann die genau passenden Schritte."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Alles klar. Worauf muss ich denn beim Herunterladen im App Store achten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Achtung vor Nachahmern! Es gibt viele Apps mit ähnlichen Namen, die Geld verlangen oder Werbung zeigen. Achten Sie deshalb genau auf den Anbieter, der unter dem App-Namen steht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und kostet mich die richtige App dann wirklich nichts?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die kostenlose Version reicht für diesen Kurs völlig aus. Alle Anbieter haben zwar auch ein Bezahl-Abo, aber das brauchen Sie nicht. Lassen Sie sich nicht drängen: Ein Tippen auf „Später“ oder das kleine Kreuzchen genügt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich mich danach noch in der App anmelden?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, damit die App Ihre Gespräche speichern kann. Oft geht das ganz einfach mit einem Konto, das Sie schon haben, zum Beispiel mit Ihrer Apple-ID oder Ihrem Google-Konto. Dann brauchen Sie sich kein neues Passwort zu merken."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was ist, wenn bei mir ein Knopf anders heißt oder woanders sitzt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Keine Sorge, Apps werden regelmäßig verändert. Schauen Sie in Ruhe, was am ehesten passt. Kaputt machen können Sie nichts, und im Zweifel fragen Sie einfach nach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das nimmt einem doch die Scheu. Was ist unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Auf den Anbieter unter dem App-Namen achten. Die kostenlose Version genügt. Probieren Sie es am besten gleich aus und laden Sie Ihren Assistenten auf Ihr Handy!"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "lektion": "ki-im-alltag",
+ "quelle": "073fd786db",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zu unserer heutigen Lektion. Das Thema lautet: KI steckt schon in Ihrem Handy."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Das klingt ja spannend, Anna. Heißt das etwa, wir nutzen künstliche Intelligenz schon, ohne es überhaupt zu bemerken?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Die gute Nachricht zuerst: Sie fangen nicht bei null an. Viele Dinge, die Sie schon lange auf Ihrem Smartphone kennen, funktionieren bereits mit künstlicher Intelligenz."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "An welche Dinge denkst du da zum Beispiel?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Denken Sie an Sprachassistenten wie Siri oder den Google Assistant. Wenn Sie eine Frage stellen und das Handy Ihre Stimme versteht, arbeitet im Hintergrund KI. Genauso ist es beim Diktieren, wenn Sie eine Nachricht sprechen statt tippen und das Handy daraus Text macht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Stimmt, das mache ich oft! Und wie sieht es bei Fotos oder unterwegs aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "In Ihrer Fotos-App findet die Suche Bilder, wenn Sie zum Beispiel Hund oder Strand eingeben, und sie erkennt sogar Gesichter Ihrer Familie. Beim Navigieren mit Google Maps oder Apple Karten schätzt die KI die Dauer eines Staus, indem sie die Bewegungen vieler Autos auswertet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Selbst Übersetzungs-Apps wie DeepL oder Spam-Filter bei E-Mails, die unerwünschte Werbung aussortieren, nutzen das also schon."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig. Doch diese älteren KI-Helfer können jeweils nur eine einzige Sache gut. Das Neue an Programmen wie ChatGPT ist, dass sie sehr viele verschiedene Aufgaben übernehmen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was denn alles?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können Briefe schreiben, Fragen beantworten, Fotos beschreiben, Rezepte vorschlagen oder Dinge erklären. Man nennt sie oft KI-Assistenten oder Chatbots. Das spricht man Tschätt-Bots aus, vom englischen Wort chatten, was plaudern bedeutet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es da nur ChatGPT oder auch andere?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "ChatGPT kommt von der amerikanischen Firma OpenAI. Es gibt aber ähnliche Assistenten von anderen Anbietern, wie Gemini von Google, Copilot von Microsoft oder Claude von Anthropic. Sie funktionieren alle sehr ähnlich."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das fasst unser Merksatz für heute perfekt zusammen: KI ist nicht neu in Ihrem Leben. Siri, Diktieren, Fotosuche und Navi nutzen sie längst. Neu sind Assistenten wie ChatGPT oder Gemini, die fast alles ein bisschen können."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie es heute doch gleich ganz ohne neue App aus. Öffnen Sie die Fotos-App auf Ihrem Handy, tippen Sie auf die Lupe für die Suche und geben Sie ein Wort wie Garten, Kuchen oder Auto ein. Sie werden staunen, wie treffsicher Ihr Handy passende Bilder findet. Viel Freude beim Ausprobieren!"
+  }
+ ]
+}

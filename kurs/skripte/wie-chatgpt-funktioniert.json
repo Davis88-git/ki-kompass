@@ -1,0 +1,60 @@
+{
+ "lektion": "wie-chatgpt-funktioniert",
+ "quelle": "a6fde737c5",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion! Wir sprechen darüber, wie ein KI-Assistent eigentlich denkt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Wenn man mit Programmen wie ChatGPT, Gemini, Claude oder Copilot schreibt, wirkt es ja wirklich so, als säße da ein extrem belesener Mensch am anderen Ende. Was passiert denn da wirklich im Hintergrund?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Im Grunde funktioniert das wie ein riesiger Lückentext. Diese Programme haben Unmengen an Texten gelesen, wie etwa Bücher, Webseiten und Zeitungsartikel. Daraus haben sie gelernt, welche Wörter typischerweise aufeinander folgen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie ein Lückentext? Wie kann ich mir das genau vorstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Wenn Sie hören: Morgenstund hat... dann ergänzen Sie sofort: Gold im Mund. Genau so arbeitet ein KI-Assistent, nur eben bei ganzen Sätzen und Absätzen. Er baut die Antwort Wort für Wort zusammen und wählt jeweils ein Wort, das gut passt. Fachleute nennen so ein Programm ein Sprachmodell."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das erklärt, warum die Antworten immer so flüssig klingen. Aber weiß der Assistent denn wirklich, was er da schreibt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das Programm ist ein Meister der Sprache, und die Antworten klingen fast immer gut. Aber gut klingen heißt nicht richtig sein! Der Assistent prüft nämlich nicht wie ein Lexikon nach, ob etwas wirklich stimmt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das bedeutet, er kann sich auch mal irren?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz genau. Manchmal erfindet er Dinge, die einfach nur plausibel klingen. Das nennt man Halluzinieren. Er hat auch kein Gedächtnis wie ein Mensch. Er kann zwar berücksichtigen, was im aktuellen Gespräch gesagt wurde, aber er kennt Sie nicht wie ein Freund. Und er weiß nicht immer, was heute passiert ist, außer er schaut im Internet nach und zeigt seine Quellen an."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dafür einen passenden Vergleich aus dem Alltag?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Stellen Sie sich einen sehr belesenen, hilfsbereiten Praktikanten vor. Er hat fast alles schon einmal gelesen, formuliert ausgezeichnet und ist nie beleidigt. Aber er gibt nie zu, wenn er etwas nicht genau weiß."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Seine Arbeit ist also eine große Hilfe, aber bei wichtigen Dingen schauen wir lieber selbst noch einmal drüber."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Zum Abschluss kommt hier unser Merksatz für heute: Ein KI-Assistent setzt Antworten Wort für Wort aus gelernten Mustern zusammen. Darum klingt er immer gut, hat aber nicht immer recht."
+  }
+ ]
+}
