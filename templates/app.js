@@ -4,6 +4,7 @@
   var SIZE = "kompass-schrift";
   var HINT = "kompass-hinweis-weg";
   var PROFIL = "kompass-profil";
+  var WELCOME = "kompass-willkommen-weg";
   var SIZES = [100, 112, 125, 140, 160];
   var TEXT_FIELDS = ["vorname", "alter", "beruf", "hobbys", "familie", "helfer_name", "helfer_weg", "helfer_kontakt"];
   var WEGE = ["whatsapp", "sms", "tel", "mail"];
@@ -49,6 +50,28 @@
     return out;
   }
   var profil = clean(load(PROFIL, null));
+
+  // Willkommens-Fragen beim ersten Öffnen (ersetzt für die meisten den Weg über "Mein Profil")
+  var willkommen = document.querySelector("[data-willkommen]");
+  if (willkommen && !profil && !load(WELCOME, false)) {
+    willkommen.hidden = false;
+    all("[data-profil-hinweis]").forEach(function (el) { el.hidden = true; });
+    on(willkommen.querySelector("[data-willkommen-los]"), function () {
+      var a = willkommen.querySelector('[name="w-assistent"]:checked');
+      var p = clean({
+        assistent: a ? a.value : standard,
+        interessen: all('[name="w-interessen"]:checked', willkommen).map(function (el) { return el.value; })
+      });
+      save(PROFIL, p);
+      save(WELCOME, true);
+      location.reload();
+    });
+    on(willkommen.querySelector("[data-willkommen-weg]"), function () {
+      save(WELCOME, true);
+      willkommen.hidden = true;
+      all("[data-profil-hinweis]").forEach(function (el) { el.hidden = false; });
+    });
+  }
 
   function werte(p) {
     var v = { assistent: assistenten[(p && p.assistent) || standard] || "Ihre KI-App" };

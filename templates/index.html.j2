@@ -1,6 +1,23 @@
 {% extends "base.html.j2" %}
 {% block title %}{{ site.title }} – {{ course.titel }}{% endblock %}
 {% block main %}
+<section class="card willkommen" data-willkommen hidden>
+  <h1>👋 Willkommen!</h1>
+  <p>Zwei kurze Fragen, dann passt der Kurs zu Ihnen.</p>
+  <h2>1. Welche KI-App nutzen Sie?</h2>
+  <p class="muted small">Noch keine? Nehmen Sie die, die Familie oder Freunde nutzen – oder einfach ChatGPT.</p>
+{% for a in assistenten %}
+  <label class="wahl"><input type="radio" name="w-assistent" value="{{ a.key }}"{% if a.key == kursdaten.standard %} checked{% endif %}> {{ a.name }}{% if a.anbieter %} <span class="muted">({{ a.anbieter }})</span>{% endif %}</label>
+{% endfor %}
+  <h2>2. Was interessiert Sie?</h2>
+  <p class="muted small">Dazu gibt es zusätzliche Lektionen. Nichts passt? Dann gibt es erst einmal die Grundlagen.</p>
+{% for key, label in course.interessen.items() %}
+  <label class="wahl"><input type="checkbox" name="w-interessen" value="{{ key }}"> {{ label }}</label>
+{% endfor %}
+  <button type="button" class="btn big" data-willkommen-los>▶ Los geht's</button>
+  <button type="button" class="btn secondary" data-willkommen-weg>Überspringen</button>
+  <p class="muted small">Alles bleibt nur auf diesem Gerät und lässt sich jederzeit unter „👤 Mein Profil“ ändern.</p>
+</section>
 <section class="hero">
   <p class="kicker" data-gruss hidden></p>
   <h1>{{ course.titel }}</h1>

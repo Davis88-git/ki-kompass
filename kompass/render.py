@@ -220,6 +220,7 @@ def render_site(
         "total": len(lessons),
         "order": [v["id"] for v in lessons],
         "kursdaten": kursdaten,
+        "assistenten": [{"key": k, "name": a.auswahl or a.name, "anbieter": a.anbieter} for k, a in assistants.assistenten.items()],
         "stamp": f"Stand {long_date(generated_at.astimezone(tz).date())}",
     }
 
@@ -235,10 +236,7 @@ def render_site(
             **common, page="glossar", terms=[{"begriff": t.begriff, "erklaerung": t.erklaerung} for t in curriculum.glossary]
         ),
         "hilfe.html": env.get_template("hilfe.html.j2").render(**common, page="hilfe"),
-        "profil.html": env.get_template("profil.html.j2").render(
-            **common, page="profil",
-            assistenten=[{"key": k, "name": a.name, "anbieter": a.anbieter} for k, a in assistants.assistenten.items()],
-        ),
+        "profil.html": env.get_template("profil.html.j2").render(**common, page="profil"),
     }
     lesson_template = env.get_template("lektion.html.j2")
     for view in lessons:

@@ -24,7 +24,9 @@ GitHub Pages).
 
 ## Personalisierung
 
-Ein Repo, eine Seite für alle – angepasst wird im Browser:
+Ein Repo, eine Seite für alle – angepasst wird im Browser. **Normalfall: Link zur Seite schicken, fertig.** Beim
+ersten Öffnen fragt die Startseite nur „Welche KI-App?“ und „Was interessiert Sie?“ (oder „Überspringen“). Alles
+Weitere steht freiwillig unter „👤 Mein Profil“:
 
 | Im Profil | Wirkung |
 |---|---|
@@ -35,7 +37,7 @@ Ein Repo, eine Seite für alle – angepasst wird im Browser:
 | Ansprechperson (WhatsApp, SMS, Anruf oder E-Mail) | Knopf „💬 Frage? … fragen“ unten auf jeder Seite |
 
 - **Datenschutz:** Das Profil liegt nur im `localStorage` des Geräts. Im Repo steht nichts Persönliches.
-- **Für andere einrichten:** Profil ausfüllen → „🔗 Link erstellen und teilen“. Die Angaben stecken im `#`-Teil des
+- **Für andere vorab einrichten (optional, z. B. inkl. Ansprechperson):** Profil ausfüllen → „🔗 Link erstellen und teilen“. Die Angaben stecken im `#`-Teil des
   Links (wird nie an einen Server geschickt). Die Person öffnet den Link, prüft und tippt „Speichern“.
 - **Ohne Profil** sieht man alle Lektionen und die ChatGPT-Anleitungen (`standard` in `kurs/assistenten.yaml`).
 - **Lektionstexte und Hörfassungen sind für alle gleich**; nur Übungen und App-Anleitungen sind personalisiert.

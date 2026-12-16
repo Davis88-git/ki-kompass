@@ -115,6 +115,7 @@ assistenten:
 
   andere:
     name: "Ihre KI-App"
+    auswahl: "Eine andere App"
     hinweis: "Die Schritte sind allgemein beschrieben – bei Ihrer App kann es etwas anders aussehen."
     anleitungen:
       installieren:

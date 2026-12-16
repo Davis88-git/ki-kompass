@@ -144,6 +144,7 @@ class Course(_Strict):
 
 class Assistant(_Strict):
     name: str = Field(min_length=1, max_length=30, description="Wird für {assistent} eingesetzt")
+    auswahl: str = Field("", max_length=40, description="Bezeichnung in der Auswahl, falls anders als name")
     anbieter: str = ""
     hinweis: str = ""
     anleitungen: dict[str, list[str]]
