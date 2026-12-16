@@ -1,0 +1,60 @@
+{
+ "lektion": "gut-fragen",
+ "quelle": "6df50ea3de",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer neuen Lektion. Heute geht es darum, wie Sie durch gutes Fragen viel bessere Antworten von Ihrer KI erhalten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt spannend. Manchmal merke ich nämlich, dass die KI mich nicht richtig versteht oder Antworten liefert, die mir gar nicht weiterhelfen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das geht vielen so. Ein KI-Assistent ist wie ein neuer Mitarbeiter. Je besser Sie Ihren Auftrag beschreiben, desto besser wird das Ergebnis. Ein klarer Auftrag ist hier die halbe Miete."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie kann ich denn dafür sorgen, dass mich die KI besser versteht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der erste Kniff ist ganz einfach: Sagen Sie der KI, wer Sie sind. Wenn Sie zum Beispiel schreiben, dass Sie kein Computerexperte sind, passt die KI ihre Sprache an und lässt das Fachchinesisch weg."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ah, ich gebe also quasi meinen Hintergrund an. Und was ist der zweite Kniff?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sagen Sie genau, was Sie wollen. Schreiben Sie nicht nur Rasen, sondern lieber: Mein Rasen hat braune Flecken. Woran kann das liegen und was kann ich dagegen tun?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein. Und beim dritten Kniff geht es wahrscheinlich darum, wie die Antwort aussehen soll, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Sie können der KI sagen, ob sie in fünf kurzen Punkten antworten soll, ob es ein Kind verstehen muss oder ob Sie eine Tabelle wünschen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn die erste Antwort dann immer noch nicht ganz perfekt ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann feilen Sie einfach weiter daran. Sagen Sie der KI ganz höflich, was Ihnen noch fehlt, zum Beispiel: Gut, aber machen Sie Punkt drei bitte etwas ausführlicher."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist wirklich unkompliziert. Ich fasse zusammen: Wer bin ich, was will ich und wie soll die Antwort aussehen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das ist unser heutiger Merksatz. Merken Sie sich: Je genauer der Auftrag, desto besser das Ergebnis. Probieren Sie es am besten direkt einmal in Ihrer KI-App aus, indem Sie zum Beispiel nach Tipps für eine kaputte Steckdose fragen und die Antwort nach Ihren Wünschen anpassen."
+  }
+ ]
+}

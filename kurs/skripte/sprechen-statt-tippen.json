@@ -1,0 +1,60 @@
+{
+ "lektion": "sprechen-statt-tippen",
+ "quelle": "9897c9a26b",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen! Heute geht es um ein sehr bequemes Thema: Sprechen statt tippen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Das Tippen auf dem kleinen Handy-Bildschirm ist ja oft mühsam. Kann man mit der künstlichen Intelligenz tatsächlich einfach reden?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz genau. Sie haben dabei zwei Möglichkeiten. Die erste Möglichkeit ist das Diktieren."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie funktioniert das Diktieren genau?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Neben dem Eingabefeld sehen Sie ein kleines Mikrofon. Tippen Sie darauf und sprechen Sie Ihre Frage. Ihre Worte erscheinen als Text auf dem Bildschirm. Sie können ihn prüfen und dann abschicken."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart Zeit. Und was ist die zweite Möglichkeit?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Eine richtige Unterhaltung mit Stimme. Sie sprechen ganz normal, und die KI antwortet Ihnen mit einer Stimme – fast wie am Telefon. Sie können sie sogar unterbrechen, wenn Ihnen eine Antwort zu lang wird."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss man beim ersten Mal etwas Bestimmtes einstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das Handy fragt beim ersten Mal, ob die App das Mikrofon benutzen darf. Tippen Sie dabei einfach auf Erlauben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss ich denn besonders langsam oder laut sprechen, damit mich die Technik versteht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, sprechen Sie einfach im normalen Tempo, genau wie mit einem Menschen. In einer ruhigen Umgebung klappt es am besten. Und hinterher können Sie das ganze Gespräch noch einmal nachlesen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt unkompliziert. Hier ist unser Merksatz: Mikrofon bedeutet Diktieren. Sprachgespräch bedeutet, die KI antwortet mit Stimme, fast wie am Telefon."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie es am besten gleich in Ihrer App aus. Starten Sie ein Gespräch mit Stimme und fragen Sie nach Ausflugsideen bei Regen. Stellen Sie eine Rückfrage und schauen Sie sich den Text danach an. Viel Spaß dabei!"
+  }
+ ]
+}

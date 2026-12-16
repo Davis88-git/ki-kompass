@@ -1,0 +1,44 @@
+{
+ "lektion": "erstes-gespraech",
+ "quelle": "3eede6d2aa",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen zu unserer heutigen Lektion. Heute wird es spannend, denn wir sprechen über Ihr erstes Gespräch mit dem KI-Assistenten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt aufregend. Aber wie fange ich denn überhaupt an? Muss ich da ganz bestimmte Befehle tippen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, Sie müssen keine komplizierten Befehle lernen. Schreiben Sie einfach so, wie Sie auch einen Menschen fragen würden, ganz normal im Eingabefeld unten in Ihrer App."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ah, verstanden. Und was ist, wenn mir dabei ein Tippfehler unterläuft oder ich höflich bitte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Tippfehler sind gar kein Problem, die KI versteht Sie trotzdem. Sie dürfen gerne bitte schreiben, aber das ist kein Muss. Nach dem Tippen auf den Pfeil daneben haben Sie nach wenigen Sekunden die Antwort."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn mir die Antwort dann nicht gefällt oder zu lang ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das ist das Schöne, Sie können einfach nachhaken. Der Assistent merkt sich, worüber Sie sprechen. Schreiben Sie bei einer zu langen Antwort einfach, bitte kürzer. Die meisten Assistenten duzen Sie übrigens, und Sie dürfen sie auch duzen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt wirklich sehr unkompliziert. Was mache ich denn, wenn ich ein ganz neues Thema besprechen möchte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dazu starten Sie am besten ein neues Gespräch. Meistens gibt es dafür oben ein Symbol mit einem Stift oder einem Plus. Ihre alten Gespräche finden Sie ganz einfach über das Menü wieder. Unser Merksatz für Sie lautet: Fragen Sie den KI-Assistenten so, wie Sie einen Menschen fragen würden, und haken Sie ruhig nach. Probieren Sie es am besten gleich einmal aus, indem Sie Ihre App öffnen und Ihre erste Frage stellen."
+  }
+ ]
+}

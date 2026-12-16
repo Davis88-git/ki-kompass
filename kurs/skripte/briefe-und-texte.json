@@ -1,0 +1,48 @@
+{
+ "lektion": "briefe-und-texte",
+ "quelle": "26a9b598db",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen zu unserer heutigen Lektion. Heute geht es um eine der größten Stärken von KI-Assistenten: Das Schreiben von Briefen, E-Mails und Glückwünschen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt sehr nützlich. Oft sitze ich vor einem leeren Blatt und weiß nicht, wie ich höflich und bestimmt an die Hausverwaltung schreiben soll. Kann die KI mir dabei helfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau dafür ist sie wunderbar geeignet. Sie erzählen der KI einfach in Stichworten, an wen Sie schreiben, worum es geht und welcher Ton gewünscht ist, also ob höflich oder bestimmt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und dann schreibt sie den ganzen Brief?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie bekommen erst einmal einen guten Entwurf. Den passen Sie dann so lange an, bis er sich ganz nach Ihnen anhört, indem Sie zum Beispiel sagen: Bitte etwas persönlicher oder bitte förmlicher."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist einfach. Muss ich denn etwas Wichtiges beachten, bevor ich den Text abschrecke?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, das ist sehr wichtig. Lesen Sie jeden Text vor dem Abschicken immer selbst durch und prüfen Sie, ob Namen und Daten stimmen. Und lassen Sie persönliche Daten wie Kontonummern oder Adressen weg und schreiben stattdessen nur einen Platzhalter."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstanden, die KI ersetzt also nicht meinen eigenen Blick und keinen Anwalt, sondern liefert nur eine Hilfe. Was ist unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der Merksatz lautet: Die KI schreibt den Entwurf – Sie prüfen, passen an und unterschreiben. Persönliche Nummern tragen Sie selbst ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wunderbar. Probieren Sie es am besten gleich einmal aus: Öffnen Sie Ihre KI-App und lassen Sie sich einen kurzen, herzlichen Geburtstagsgruß für eine liebe Freundin schreiben."
+  }
+ ]
+}
