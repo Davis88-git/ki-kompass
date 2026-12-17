@@ -1,0 +1,76 @@
+{
+ "lektion": "reisen-und-uebersetzen",
+ "quelle": "5a70773b8b",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute schauen wir uns an, wie Ihnen eine künstliche Intelligenz beim Reisen und Übersetzen helfen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein spannendes Thema, Anna. Viele Menschen sprechen ja kein Englisch oder fühlen sich im Ausland unsicher."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das macht gar nichts. Ein KI-Assistent versteht und spricht Dutzende Sprachen. Er kann ganz unkompliziert für Sie übersetzen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie genau funktioniert das im Alltag? Kann ich ihm einfach Texte zeigen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz genau. Sie können zum Beispiel schreiben: Übersetze mir diese E-Mail aus dem Englischen ins Deutsche. Oder Sie fotografieren einfach ein Schild, eine Speisekarte oder eine Gebrauchsanweisung und fragen: Was steht hier auf Deutsch?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist im Urlaub unglaublich praktisch. Kann ich mich damit auch auf ein Gespräch vorbereiten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr gut sogar. Sie können fragen: Wie sage ich auf Italienisch: Ich hätte gern einen Tisch für zwei Personen? Die KI schreibt Ihnen dann gern dazu auf, wie man es ausspricht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was mache ich, wenn ich direkt vor jemandem stehe, der mich nicht versteht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann nutzen Sie die KI als Dolmetscher im Sprachgespräch. Sagen Sie einfach: Bitte dolmetsche ab jetzt. Was ich auf Deutsch sage, sagst du auf Spanisch, und was die andere Person auf Spanisch sagt, sagst du mir auf Deutsch. Dann halten Sie das Smartphone einfach zwischen sich und Ihr Gegenüber."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Funktioniert das denn reibungslos?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Es klappt erstaunlich gut, ist aber natürlich nicht perfekt. Außerdem hilft die KI Ihnen auch bei der Reiseplanung. Sie können nach Ideen für den Gardasee fragen oder sich eine Packliste für den Wanderurlaub in Südtirol erstellen lassen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dabei etwas, worauf wir achten sollten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz wichtig: Öffnungszeiten, Preise und Fahrpläne können veraltet oder falsch sein. Schauen Sie für solche Angaben lieber auf die offizielle Seite oder fragen Sie direkt vor Ort im Hotel nach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das behalten wir im Hinterkopf. Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Die KI übersetzt Texte, Fotos und sogar Gespräche. Öffnungszeiten und Preise prüfen Sie aber immer nach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und nun sind Sie an der Reihe, das Gelernte auszuprobieren."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Bitten Sie Ihre KI-App doch einmal um die fünf wichtigsten italienischen Sätze für Restaurant und Hotel, inklusive Aussprache. Lassen Sie sich einen Satz laut vorlesen und sprechen Sie ihn nach. Viel Freude beim Üben!"
+  }
+ ]
+}

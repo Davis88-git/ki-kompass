@@ -1,0 +1,88 @@
+{
+ "lektion": "beraterwissen",
+ "quelle": "b639de724b",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion. Heute geht es darum, wie Ihre eigene Berufserfahrung und die künstliche Intelligenz perfekt zusammenpassen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt spannend. Im Berufsleben muss man ja ständig Informationen sortieren, Probleme lösen oder Entscheidungen vorbereiten. Kann eine KI da wirklich helfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau dabei sind KI-Assistenten richtig gut. Egal ob im Büro, im eigenen Betrieb oder als Führungskraft. Und Ihre persönliche Erfahrung hilft Ihnen dabei, die Antworten der KI kritisch zu bewerten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie sieht so eine Unterstützung im Alltag konkret aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können die KI zum Beispiel zum Zusammenfassen nutzen. Fügen Sie einen langen Zeitungsartikel, ein Protokoll oder eine Nebenkostenabrechnung ein und schreiben Sie: Fasse das in fünf Punkten zusammen, was ist für mich wichtig?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart bestimmt eine Menge Zeit. Und wie hilft sie beim Planen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie hilft beim Strukturieren. Wenn Sie zum Beispiel Ihre Wohnung umbauen möchten, fragen Sie die KI, welche Fragen Sie in welcher Reihenfolge klären sollten. Sie bekommen dann eine Gliederung, eine Tabelle oder eine Liste mit Vor- und Nachteilen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Stimmt die KI mir dann einfach immer zu?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Von sich aus ist die KI tatsächlich oft etwas zu freundlich und gibt Ihnen recht. Nutzen Sie sie daher ganz gezielt als Sparringspartner. Bitten Sie ausdrücklich um Widerspruch: Spiele den kritischen Gegenpart und nenne die drei größten Schwachstellen meines Plans."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein toller Trick. Kann man ihr dafür auch eine bestimmte Rolle geben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja. Schreiben Sie zum Beispiel: Antworte wie ein erfahrener Steuerberater. Oder: Erkläre es wie ein Lehrer für Zehnjährige. Dadurch verändern sich Blickwinkel und Tonfall."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dabei auch Grenzen, die wir beachten sollten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unbedingt. Die KI kennt Ihre Lage nur so gut, wie Sie sie beschreiben. Außerdem können Zahlen, Gesetze und Steuerregeln veraltet oder falsch sein. Fragen Sie bei wichtigen Entscheidungen zusätzlich eine Fachperson."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und vertrauliche Daten behalten wir natürlich für uns."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Vertrauliche Unterlagen vom Arbeitgeber, aus einem Ehrenamt oder von Bekannten gehören niemals in den Chat. Viele Firmen haben dafür auch eigene Regeln."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das behalten wir im Kopf. Was ist unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nutzen Sie die KI als Sparringspartner: zum Zusammenfassen, Strukturieren und für Gegenargumente. Das Urteil bleibt bei Ihnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und jetzt sind Sie dran. Probieren Sie es direkt in Ihrer KI-App aus."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Stellen Sie der KI zum Beispiel die Frage: Ich überlege, mir ein Elektroauto zu kaufen. Ich fahre etwa 8.000 Kilometer im Jahr, habe eine Garage und fahre zweimal im Jahr in den Urlaub nach Österreich. Hilf mir, die Entscheidung zu strukturieren, welche Fragen sollte ich klären? Bitte als übersichtliche Liste."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und schreiben Sie danach: Und jetzt bitte als kritischer Gegenspieler, was spricht dagegen? Viel Freude beim Ausprobieren!"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "lektion": "werkstatt-und-garten",
+ "quelle": "66eec1c972",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute schauen wir uns an, wie Ihnen eine künstliche Intelligenz in der Werkstatt, im Haus und im Garten helfen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt praktisch. Wie kann ich mir die KI dabei vorstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Für Heimwerker und Gärtner ist der KI-Assistent wie ein erfahrener Nachbar, den man jederzeit fragen kann. Er hat zwar nicht immer recht, aber er hat oft eine richtig gute Idee."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und bei welchen Aufgaben hilft mir dieser Nachbar?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zum Beispiel beim Planen und Berechnen. Sie können fragen, wie viel Erde Sie für ein bestimmtes Hochbeet brauchen oder wie viele Dielen für eine Holzterrasse nötig sind. Auch nach der richtigen Wandfarbe für einen feuchten Keller können Sie fragen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann sich die KI denn beim Rechnen nicht auch mal irren?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Doch, das kann passieren. Deshalb gibt es einen einfachen Trick: Bitten Sie die KI immer darum, Ihnen den Rechenweg zu zeigen. So sehen Sie sofort, ob alles stimmt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist schlau. Hilft die KI auch, wenn etwas kaputt ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, bei der Fehlersuche ist sie sehr nützlich. Sie können ein Foto von einem tropfenden Wasserhahn machen und fragen, woran es liegt. Oder Sie fragen, was Sie prüfen können, wenn der Rasenmäher nach dem Winter nicht anspringt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wenn ich dann repariere, brauche ich aber nicht gleich zehn Seiten Text auf einmal."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau dafür gibt es Schritt-für-Schritt-Anleitungen. Sagen Sie der KI einfach: Erkläre mir nur den ersten Schritt. Wenn ich fertig bin, sage ich weiter. So haben Sie bei der Arbeit immer nur das vor Augen, was gerade dran ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es auch Dinge, die man lieber nicht mit der KI macht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz wichtig: Sicherheit geht vor. Bei Strom, Gas, Statik und Arbeiten auf dem Dach ersetzt die KI keinen Fachbetrieb. Was eine Erlaubnis oder eine Abnahme braucht, bleibt Sache des Fachmanns."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hier ist der Merksatz der Lektion: Lassen Sie sich Rechenwege zeigen und Anleitungen Schritt für Schritt geben. Bei Strom, Gas und Statik entscheidet der Fachbetrieb."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und jetzt sind Sie dran!"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie es direkt aus. Denken Sie an ein kleines Projekt, wie ein Hochbeet. Bitten Sie Ihre KI-App um eine Materialliste und nur den ersten Bauschritt. Schreiben Sie dann einfach weiter, sobald Sie bereit sind."
+  }
+ ]
+}
