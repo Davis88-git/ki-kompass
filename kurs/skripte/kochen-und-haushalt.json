@@ -1,0 +1,68 @@
+{
+ "lektion": "kochen-und-haushalt",
+ "quelle": "5710a8eea3",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen! Heute sprechen wir darüber, wie Ihnen ein KI-Assistent ganz praktisch beim Kochen und im Haushalt helfen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Kann mir die KI denn wirklich in der Küche helfen, ganz ohne langes Suchen im Internet oder in Kochbüchern?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, genau dafür ist sie wunderbar geeignet. Sie schreiben ihr einfach, was Sie noch vorrätig haben, zum Beispiel: Ich habe Kartoffeln, Lauch, Eier und Käse, was kann ich daraus für zwei Personen kochen?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ja praktisch! Geht das eigentlich auch, wenn ich nicht alles von Hand aufschreiben möchte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können auch einfach ein Foto von Ihrem Kühlschrank machen und fragen, was Sie daraus kochen können. Nennen Sie einfach Ihre Wünsche, etwa ohne Fleisch, fertig in höchstens dreißig Minuten oder für Diabetiker geeignet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn ein Rezept für acht Personen gedacht ist, ich aber nur Besuch von zwei Freunden habe?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann lassen Sie die Mengen einfach auf drei Personen umrechnen. Die KI kann Ihnen auch Zutaten ersetzen, falls Ihnen die Sahne fehlt, oder Omas altes handschriftliches Rezept von einem Foto abschreiben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt nach einer echten Erleichterung. Hilft die KI mir auch bei der Planung für die ganze Woche?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Bitten Sie sie einfach um einen abwechslungsreichen und günstigen Wochenplan und eine passende Einkaufsliste, sortiert nach Abteilungen im Supermarkt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Klappt so etwas auch bei Haushaltsfragen, zum Beispiel bei Flecken?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, fragen Sie einfach, wie Sie einen Rotweinfleck aus der Tischdecke entfernen oder Ihren Wasserkocher mit Hausmitteln entkalken. Sie können auch Symbole auf Wäscheetiketten per Foto erklären lassen. Aber bitte beachten Sie: Mischen Sie niemals Reiniger und prüfen Sie Zutaten bei Allergien immer selbst."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein wichtiger Hinweis. Wie lautet unser Merksatz für diese Lektion?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zutaten nennen, Wünsche sagen, Rezept bekommen. Bei Allergien und Reinigungsmitteln selbst prüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie probieren unsere Zuhörer das am besten gleich aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Schauen Sie nach, was Sie zu Hause haben, und bitten Sie Ihre KI-App um zwei einfache Gerichte mit Anleitung und Kochzeit. Fragen Sie danach gern noch, was Sie aus Ihren Vorräten als Nachtisch machen könnten!"
+  }
+ ]
+}

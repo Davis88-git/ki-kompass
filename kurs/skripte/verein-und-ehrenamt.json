@@ -1,0 +1,60 @@
+{
+ "lektion": "verein-und-ehrenamt",
+ "quelle": "be2bb80fbf",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen! Heute geht es darum, wie eine KI Sie im Verein und im Ehrenamt unterstützen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo! Das ist ein wichtiges Thema. Ob Sportverein, Kirchengemeinde, Nachbarschaftshilfe oder Elternbeirat: Meist bleibt sehr viel Schreibarbeit an wenigen Personen hängen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau dabei kann Ihnen ein KI-Assistent vieles abnehmen. Sie können zum Beispiel Einladungen zur Jahreshauptversammlung oder fröhliche Aushänge für das Sommerfest verfassen lassen. Sogar der Entwurf für eine kurze Rede zu einem Jubiläum gelingt ganz schnell."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart schon einmal viel Mühe. Kann die KI auch bei Protokollen helfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, wunderbar. Schreiben Sie einfach Ihre Stichpunkte von der Sitzung auf. Die KI macht daraus ein ordentliches Protokoll mit Datum, Teilnehmern, Beschlüssen und Aufgaben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss man das dann noch kontrollieren?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unbedingt. Lesen Sie es danach selbst gegen, vor allem bei Namen, Zahlen und Beschlüssen. Außerdem hilft die KI beim Planen: etwa mit einer Checkliste für ein Fest mit hundert Gästen oder bei der Verteilung von Helfern auf Schichten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es denn Dinge, bei denen man vorsichtig sein muss?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, beim Datenschutz. Mitgliederlisten, Adressen, Geburtsdaten oder Spenderlisten gehören niemals in den Chat. Schreiben Sie lieber einfach das Wort Name in eckigen Klammern und setzen Sie die echten Angaben hinterher selbst ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein, schließlich wurden uns diese Daten anvertraut."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Unser Merksatz für heute lautet: Die KI schreibt Einladungen, Protokolle und Aushänge vor. Mitgliederdaten bleiben draußen, Beschlüsse prüfen Sie selbst."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie es am besten gleich selbst aus!"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Bitten Sie Ihre KI-App um eine kurze, herzliche Einladung zu einem Frühjahrsputz im Gemeindegarten am Samstag um zehn Uhr mit Kaffee und Kuchen für alle Helfer. Fragen Sie danach nach einer noch kürzeren Fassung für eine WhatsApp-Gruppe. Viel Freude beim Ausprobieren!"
+  }
+ ]
+}

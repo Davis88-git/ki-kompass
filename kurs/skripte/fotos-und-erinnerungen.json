@@ -1,0 +1,64 @@
+{
+ "lektion": "fotos-und-erinnerungen",
+ "quelle": "11ea888a84",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute sprechen wir darüber, wie Ihnen ein KI-Assistent bei Fotos und persönlichen Erinnerungen helfen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Erinnerungen schlummern ja oft in alten Alben, Schuhkartons oder einfach im Kopf. Wie kann die KI uns denn dabei unterstützen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können sich zum Beispiel von der KI interviewen lassen. Sagen Sie ihr einfach: Stell mir nacheinander Fragen zu meiner Kindheit, immer nur eine, und schreibe am Ende daraus eine Geschichte."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt spannend. Und mit der Sprachfunktion am Smartphone geht das sogar ganz ohne Tippen, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. So entsteht Schritt für Schritt eine schöne Lebensgeschichte für Kinder und Enkel. Die KI kann aber noch mehr, zum Beispiel alte Schriften entziffern."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Meinst du alte Handschriften wie Kurrent oder Sütterlin? Einen alten Brief der Urgroßmutter könnte ich einfach fotografieren?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja. Sie fotografieren den Brief und bitten die KI, ihn in heutige Schrift zu übertragen. Das klappt oft erstaunlich gut, aber prüfen Sie nach, wenn Ihnen ein Satz seltsam vorkommt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gute Idee. Und wie sieht es bei Urlaubsfotos oder Familienfeiern aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die KI hilft wunderbar beim Sortieren großer Mengen oder dichtet liebevolle Bildunterschriften für Fotobücher. Sie können ihr auch ein altes Foto zeigen und fragen, aus welcher Zeit es stammen könnte."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dabei Dinge, auf die man achten sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, seien Sie vorsichtig mit Bildern anderer Menschen, besonders von Kindern. Und wenn die KI alte Fotos einfärbt, ist das nur eine Deutung, kein echtes historisches Dokument. Wichtige Daten prüfen Sie am besten in echten Archiven nach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstanden. Wie lautet denn unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die KI hilft beim Erzählen, Entziffern und Gestalten. Was sie aus alten Fotos macht, ist eine Deutung, keine Tatsache."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie es doch gleich selbst aus! Lassen Sie sich heute in Ihrer KI-App zu einer schönen Erinnerung interviewen und daraus eine kurze Geschichte schreiben."
+  }
+ ]
+}

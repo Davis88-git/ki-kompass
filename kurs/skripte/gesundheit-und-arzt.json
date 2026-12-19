@@ -1,0 +1,64 @@
+{
+ "lektion": "gesundheit-und-arzt",
+ "quelle": "2426c9c138",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute sprechen wir darüber, wie Ihnen ein KI-Assistent beim Thema Gesundheit und bei Arztterminen helfen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt spannend. Arztbriefe und Befunde sind ja oft voller komplizierter Fachwörter, die man kaum versteht. Kann die KI da wirklich helfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, genau dabei hilft sie. Sie können die KI zum Beispiel fragen: Was bedeutet Gonarthrose beidseits in einfachen Worten? Schreiben Sie aber bitte nur den Begriff oder den einzelnen Satz ab, niemals den ganzen Brief mit Ihrem Namen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Stimmt, die persönlichen Daten gehören nicht hinein. Und wie sieht es mit der Vorbereitung auf das Gespräch in der Praxis aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Im Sprechzimmer vergisst man oft die Hälfte. Sie können die KI bitten: Ich habe nächste Woche einen Termin wegen Rückenschmerzen. Welche Fragen sollte ich meinem Arzt stellen? Die Liste nehmen Sie dann einfach auf dem Handy mit."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist sehr praktisch. Kann mir die KI auch meinen Medikamentenplan erklären?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie kann allgemein erklären, wofür ein Wirkstoff gedacht ist und worauf man achten sollte. Aber ganz wichtig: Ob Sie eine Arznei nehmen, absetzen oder anders dosieren, entscheiden immer nur Arzt oder Apotheke."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Die KI berät also nicht medizinisch, sondern erklärt nur. Gibt es noch weitere Einsatzbereiche im Alltag?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, als Ideengeber für ein gesundes Leben. Sie liefert Rezepte für weniger Salz, ein sanftes Bewegungsprogramm für zu Hause oder Tipps für besseren Schlaf. Bei Beschwerden oder Vorerkrankungen sprechen Sie aber vorher mit Ihrem Arzt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wo liegt die rote Linie? Was darf man auf keinen Fall tun?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Bei Notfällen wie Brustschmerz, Atemnot, Lähmung oder plötzlicher Verwirrtheit wählen Sie sofort die 112 und fragen niemals erst die KI. Übernehmen Sie auch keine Diagnose, denn die KI kann sich irren und klingt dabei trotzdem überzeugt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein. Hier ist der Merksatz der heutigen Lektion:"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die KI hilft beim Verstehen und Vorbereiten. Entscheiden tun Arzt und Apotheke – im Notfall sofort die 112."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie es am besten gleich in Ihrer KI-App aus. Lassen Sie sich doch eine kurze Liste mit Fragen für Ihre nächste Vorsorgeuntersuchung beim Hausarzt erstellen!"
+  }
+ ]
+}
