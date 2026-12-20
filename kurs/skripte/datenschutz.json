@@ -1,0 +1,60 @@
+{
+ "lektion": "datenschutz",
+ "quelle": "c17c3f956a",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion. Wir sprechen darüber, was Sie der KI anvertrauen können und was lieber nicht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr wichtiges Thema. Alles, was ich in den Chat schreibe, landet doch bestimmt auf Servern der Hersteller, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Alles, was Sie der KI schreiben oder zeigen, wird an die Firma hinter der App geschickt und dort verarbeitet. Das ist kein Grund zur Angst, aber ein guter Grund, kurz nachzudenken."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es da eine einfache Faustregel, an die ich mich halten kann?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, die Postkarten-Regel. Schreiben Sie der KI nur, was Sie auch auf eine Postkarte schreiben würden. Der Briefträger könnte sie lesen, und das wäre nicht schlimm."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das kann ich mir gut merken. Was gehört denn auf gar keinen Fall in den Chat?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Passwörter, PIN-Nummern und TANs gehören niemals hinein. Auch Kontonummern, Ausweisnummern, genaue Gesundheitsdaten mit Ihrem Namen oder persönliche Geheimnisse anderer Menschen sind tabu."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was ist völlig in Ordnung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Allgemeine Fragen zu Gesundheit, Geld oder Recht sind in Ordnung, solange Sie keine Namen und Nummern nennen. Auch Ihr Alter, Ihre Hobbys oder Fotos von Pflanzen und Speisekarten sind kein Problem."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann ich eigentlich verhindern, dass meine Gespräche zum Training der KI genutzt werden?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, bei allen großen Assistenten können Sie das in den Einstellungen abschalten. Wenn Sie den Schalter nicht finden, fragen Sie einfach Ihre KI App danach. Alte Gespräche können Sie zudem im Menü ganz leicht löschen, meist indem Sie sie länger gedrückt halten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt sehr beruhigend. Was ist unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die Postkarten-Regel lautet: Schreiben Sie nur, was auch auf einer Postkarte stehen dürfte. Passwörter, Nummern und Ausweise gehören niemals in den Chat. Probieren Sie es einfach aus und prüfen Sie heute noch die Einstellungen in Ihrer App."
+  }
+ ]
+}

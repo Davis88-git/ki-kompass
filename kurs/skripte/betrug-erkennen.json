@@ -1,0 +1,80 @@
+{
+ "lektion": "betrug-erkennen",
+ "quelle": "9166d57c59",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen. Heute sprechen wir über ein sehr wichtiges Thema, nämlich wie Betrüger Künstliche Intelligenz nutzen und wie Sie sich davor schützen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Betrüger nutzen auch KI? Das klingt beunruhigend, Anna. Was genau machen die denn?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Mit KI lässt sich eine Stimme täuschend echt nachmachen. Betrügern genügen dafür manchmal schon wenige Sekunden Tonaufnahme, zum Beispiel aus einem Video im Internet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das heißt, wenn die Tochter, der Enkel oder ein Freund anruft und weint, könnte das eine Fälschung sein?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Leider ja. Früher hieß das Enkeltrick. Heute kann so ein Anruf jeden treffen, sogar am Arbeitsplatz mit der Stimme von Kollegen oder dem Chef. Die Betrüger erzählen von einem Unfall oder Problemen und fordern sofort Geld."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Woran kann ich so einen Betrug denn erkennen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Achten Sie auf typische Warnzeichen. Erstens: extremer Zeitdruck, denn es muss angeblich sofort sein. Zweitens: Geheimhaltung, Sie sollen niemandem etwas erzählen. Und drittens: Es geht immer um Geld, etwa Überweisungen, Bargeld an einen Boten, Gutscheinkarten oder Kryptowährung."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es noch weitere Hinweise?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, oft rufen sie von einer ungewöhnlichen Nummer an und behaupten, das eigene Handy sei kaputt. Außerdem erzeugen Betrüger gezielt starke Gefühle wie Angst, Mitleid oder Panik, damit niemand in Ruhe nachdenkt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie reagiere ich dann am besten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unsere goldene Regel lautet: Auflegen und zurückrufen. Legen Sie einfach auf und rufen Sie die Person unter der Nummer an, die Sie schon lange gespeichert haben. Ist alles in Ordnung, klärt sich das sofort, und echte Familie versteht das immer."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist einfach und sicher. Und wie hilft ein Familien-Codewort?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Vereinbaren Sie mit Ihren Liebsten ein geheimes Wort, das nur Sie kennen und das nicht im Internet steht. Wenn jemand in Not anruft, fragen Sie nach diesem Wort. Eine KI kennt es nicht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gilt diese Vorsicht eigentlich auch für Nachrichten und E-Mails?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, denn KI schreibt heute fehlerfreie Nachrichten. Auf Rechtschreibfehler als Warnung kann man sich nicht mehr verlassen. Klicken Sie also nicht auf Links in unerwarteten Nachrichten von Banken, Paketdiensten oder dem Finanzamt. Im Ernstfall wählen Sie bitte die Eins-Eins-Null der Polizei."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Lieber einmal zu viel angerufen als einmal zu wenig. Wie lautet unser heutiger Merksatz?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zeitdruck plus Geheimhaltung plus Geld ist gleich Betrug. Auflegen, unter der bekannten Nummer zurückrufen, nach dem Familien-Codewort fragen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Machen Sie Ihre Familie sicher und vereinbaren Sie so ein Codewort. Wenn Sie möchten, können Sie so einen Betrugsanruf auch direkt einmal als Übung mit Ihrer KI-App durchspielen!"
+  }
+ ]
+}

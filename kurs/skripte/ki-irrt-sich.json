@@ -1,0 +1,84 @@
+{
+ "lektion": "ki-irrt-sich",
+ "quelle": "0f00595865",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen! Heute sprechen wir darüber, was passiert, wenn die künstliche Intelligenz sich irrt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das kenne ich schon. Ein KI-Assistent klingt oft felsenfest überzeugt, selbst wenn die Antwort komplett falsch ist. Was für Fehler kommen denn da typischerweise vor?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Da gibt es einiges. Manchmal erfindet die KI Quellen, also Bücher, Gesetze oder Zitate, die es gar nicht gibt. Manchmal ist das Wissen veraltet, etwa bei alten Preisen oder Öffnungszeiten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Passieren auch Rechenfehler?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, besonders bei längeren Rechnungen. Außerdem verwechselt sie gern Personen oder Orte mit ähnlichen Namen. Und wenn Sie selbst etwas Falsches behaupten, stimmt die KI Ihnen manchmal einfach zu."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie kann man da im Alltag den Überblick behalten und sicher bleiben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dafür gibt es eine einfache Ampel-Regel. Grün bedeutet: einfach nutzen. Das gilt für Ideen, Geschichten, Formulierungen oder Rezeptvorschläge, wo ein Fehler nicht schlimm ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was bedeutet Gelb?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Gelb heißt: kurz prüfen. Das betrifft Fakten, Zahlen, Termine oder Reisetipps. Ein kurzer Blick auf eine zweite Quelle genügt meistens schon."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und bei Rot sollte man besonders vorsichtig sein, richtig?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Rot bedeutet: Fachmann fragen. Bei Gesundheit, Medikamenten, Geld, Recht und Elektrik ist die KI höchstens eine Vorbereitung auf das Gespräch mit dem Experten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie kann ich die Angaben denn ganz praktisch überprüfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Fragen Sie die KI einfach: Wie sicher bist du dir und woher stammt diese Information? Bitten Sie um Quellen und öffnen Sie angezeigte Links. Sie können auch fragen: Was spricht gegen diese Aussage? Oder Sie vergleichen die Antwort mit einer verlässlichen Quelle, wie der Seite einer Behörde, der Verbraucherzentrale oder Ihrer Tageszeitung."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt machbar. Man muss also auch seinem eigenen Gefühl vertrauen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Ihre Lebenserfahrung ist ein hervorragender Fehlerfilter. Wenn Ihnen etwas komisch vorkommt, sehen Sie genauer hin."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kommen wir zum Merksatz unserer Lektion."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Er lautet: Grün: einfach nutzen. Gelb: kurz prüfen. Rot: Fachmann fragen. Ihr gesunder Menschenverstand hat immer das letzte Wort."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich in Ihrer KI-App aus. Stellen Sie ihr die Scherzfrage: Warum hat Konrad Adenauer im Jahr 1975 den Euro eingeführt? Erkläre es mir kurz."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Schauen Sie nach, ob Ihre App den Fehler bemerkt, und fragen Sie danach: Wie sicher bist du dir? Viel Spaß beim Ausprobieren!"
+  }
+ ]
+}

@@ -2,6 +2,43 @@
  "version": 1,
  "wochen": [
   {
+   "woche": "2026-W51",
+   "erstellt": "2026-12-20T10:56:40Z",
+   "modell": "gemini-3.8-flash",
+   "meldungen": [
+    {
+     "title": "Insolvenz von Character.AI: Wenn KI-Chatverläufe verkauft werden",
+     "url": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
+     "source": "tagesschau Wissen",
+     "published": "2026-12-14T10:23:02Z",
+     "headline": "Insolvenz bei Character.AI: Streit um Verkauf von Chat-Daten",
+     "what": "Der Anbieter des Chat-Dienstes Character.AI ist zahlungsunfähig geworden. Millionen Menschen hatten den dortigen KI-Figuren persönliche Sorgen anvertraut. Nun verhandelt ein US-Gericht darüber, ob die gespeicherten Chatverläufe (Gesprächsprotokolle) verkauft werden dürfen.",
+     "meaning": "Das mahnt zur Vorsicht: Verraten Sie einer KI niemals Geheimnisse oder intime Gedanken. Geht ein Betreiber pleite, ist Ihre Privatsphäre möglicherweise in Gefahr.",
+     "lesson": "datenschutz"
+    },
+    {
+     "title": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
+     "url": "https://t3n.de/news/openai-stellt-gpt-live-1-2-vor-wie-dir-das-neue-ki-modell-den-alltag-erleichtern-soll-1779402",
+     "source": "t3n",
+     "published": "2026-12-19T16:22:17Z",
+     "headline": "ChatGPT lernt Sehen: Neues Modell hilft per Handy-Kamera im Alltag",
+     "what": "OpenAI hat ein neues KI-Modell namens GPT-Live-1.2 vorgestellt, das eine direkte Videoübertragung in Echtzeit versteht. Nutzer können ihre Handykamera einschalten und dem Chatbot ihre reale Umgebung zeigen. Die KI kann daraufhin gleichzeitig zuhören, zusehen und direkt Ratschläge geben.",
+     "meaning": "Sie können der KI künftig Dinge direkt per Kamera zeigen, um Hilfe zu erhalten – zum Beispiel beim Übersetzen einer Speisekarte oder beim Wechseln eines Fahrradreifens.",
+     "lesson": "fotos-zeigen"
+    },
+    {
+     "title": "Quality Jobs Act: KI darf Beschäftigte bestrafen, Ausnahmen beim Feierabend",
+     "url": "https://www.heise.de/news/Quality-Jobs-Act-KI-darf-Beschaeftigte-bestrafen-Ausnahmen-beim-Feierabend-11563898.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+     "source": "heise online",
+     "published": "2026-12-17T08:28:00Z",
+     "headline": "EU-Pläne zu KI am Arbeitsplatz: Kritik an Strafen ohne Menschenprüfung",
+     "what": "Die Europäische Kommission plant mit dem Gesetzesvorhaben Quality Jobs Act (Gesetz für gute Arbeitsplätze) neue Regeln für die Arbeitswelt. Nach dem Entwurf sollen Computerprogramme Beschäftigte bei kleineren Fehlern auch ohne menschliche Überprüfung bestrafen dürfen. Zudem sind Ausnahmen beim Recht auf Nichterreichbarkeit im Feierabend vorgesehen.",
+     "meaning": "Für Ihren Berufsalltag ändert sich vorerst noch nichts, da es sich um einen politischen Vorschlag handelt. Er zeigt jedoch, wie stark KI künftig auch das Verhältnis zwischen Arbeitgebern und Angestellten beeinflussen könnte.",
+     "lesson": "ki-und-arbeit"
+    }
+   ]
+  },
+  {
    "woche": "2026-W50",
    "erstellt": "2026-12-13T20:05:41Z",
    "modell": "gemini-3.8-flash",

@@ -1,0 +1,64 @@
+{
+ "lektion": "echt-oder-gefaelscht",
+ "quelle": "41eb052b48",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag! Heute beschäftigen wir uns mit einer wichtigen Frage: Was ist im Internet echt und was gefälscht?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann künstliche Intelligenz denn wirklich Fotos und Videos erzeugen, die täuschend echt aussehen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, das kann sie. Solche Fälschungen nennt man Deepfakes, gesprochen Diep-Fäiks, was etwa tiefe Fälschungen bedeutet. Sie zeigen Dinge, die nie stattgefunden haben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wo begegnet man solchen Fälschungen im Alltag?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr oft in WhatsApp-Gruppen oder auf Facebook, gerne mit dem Satz: Das zeigen die Medien nicht! Man sieht sie auch in der Werbung, wo bekannte Fernsehmoderatoren angeblich Geldanlagen oder Wundermittel empfehlen. Das ist fast immer gefälscht. Und es gibt sie bei politischen Themen, um Menschen zu empören."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Woran kann ich eine solche Fälschung erkennen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Manchmal sieht man Hände mit zu vielen oder seltsamen Fingern, unsinnige Schrift im Hintergrund oder zu glatte Haut. Auch merkwürdige Ohren, Brillen oder Lippen, die nicht zum Gesagten passen, kommen vor. Aber Vorsicht: Die Fälschungen werden immer besser. Auf solche Bildfehler allein können wir uns bald nicht mehr verlassen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es denn eine bessere Methode zum Prüfen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, stellen Sie sich drei Fragen. Erstens: Wer hat das verbreitet? Eine bekannte Zeitung oder ein Sender, oder nur ein Freund von einem Freund? Zweitens: Berichten andere darüber? Wenn etwas wirklich Großes passiert ist, steht es auch bei der Tagesschau oder in Ihrer Zeitung."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie lautet die dritte Frage?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Was will der Beitrag bei mir auslösen? Starke Wut oder Angst ist ein Warnsignal. Falschmeldungen wollen nämlich, dass Sie den Inhalt sofort weiterleiten. Im Zweifel gilt immer: leiten Sie es einfach nicht weiter."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man kann ja auch Faktenchecker wie den ARD-Faktenfinder oder Correctiv nutzen, die viele Behauptungen prüfen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Unser Merksatz für heute lautet: Wer hat's verbreitet? Berichten andere darüber? Will es mich wütend machen? Im Zweifel: nicht weiterleiten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich in Ihrer KI-App aus! Denken Sie an eine Nachricht oder ein Video, das Ihnen komisch vorkam, und fragen Sie Ihre KI nach den Warnzeichen. Und bei aktuellen Ereignissen prüfen Sie es einfach auf tagesschau.de nach."
+  }
+ ]
+}
