@@ -1,0 +1,68 @@
+{
+ "lektion": "ki-und-arbeit",
+ "quelle": "01eb10338c",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zu unserer heutigen Lektion. Wir sprechen über ein Thema, das viele Menschen bewegt: KI und die Arbeitswelt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir. Ob beim Familienessen oder in den Nachrichten, überall hört man die bange Frage: Nimmt uns die künstliche Intelligenz bald die Arbeit weg?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Lassen Sie uns da ganz nüchtern hinschauen. In vielen Bereichen verändert sich die Arbeit schon heute spürbar, vor allem im Büro. Dort entstehen Texte, E-Mails, Protokolle und Präsentationen mit KI-Hilfe deutlich schneller."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie sieht es in anderen Berufen aus? Zum Beispiel in der Beratung oder der Medizin?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "In der Beratung und Verwaltung beschleunigt KI die Recherche und die Analyse großer Datenmengen. In der Medizin hilft sie etwa dabei, Röntgenbilder auszuwerten, aber die Entscheidung trifft weiterhin die Ärztin oder der Arzt. Auch Computerprogramme entstehen zunehmend mit KI-Unterstützung, und in der Industrie überwacht KI Maschinen, damit sie rechtzeitig gewartet werden."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das betrifft also vor allem Aufgaben am Computer. Was ist denn mit dem Handwerk?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hände, die eine Heizung einbauen, ein Dach decken oder einen Schrank schreinern, lassen sich eben nicht so leicht ersetzen. Im Handwerk hilft KI eher beim Drumherum: Angebote schreiben, Material berechnen oder Termine planen. Fachleute sehen das Handwerk deshalb als vergleichsweise wenig bedroht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Werden denn nun bestimmte Berufe ganz verschwinden?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das weiß niemand genau, und die Fachleute sind sich uneinig. Wahrscheinlich ist, dass sich viele Berufe verändern: Manche Aufgaben fallen weg, und neue entstehen. Genau so war es auch bei früheren Umbrüchen wie dem Computer oder dem Internet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was bedeutet das für uns alle ganz praktisch?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Wer lernt, KI klug als Werkzeug zu nutzen, hat einen Vorteil, und zwar in jedem Alter. Dinge, die KI schlecht kann, werden wichtiger denn je: Verantwortung übernehmen, mit Menschen umgehen, handwerkliches Können und gesunder Menschenverstand."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das bringt uns direkt zu unserem Merksatz für heute."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: KI verändert viele Berufe, vor allem am Schreibtisch. Erfahrung, Urteilskraft und handwerkliches Können bleiben gefragt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie es doch gleich selbst aus! Öffnen Sie Ihre bevorzugte KI-App und fragen Sie: Wie verändert KI heute die Arbeit? Was ist anders als vor zwanzig Jahren, und was ist gleich geblieben? Bitte ehrlich und ohne Übertreibung."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können auch einen Beruf einsetzen, der Sie persönlich interessiert. Sprechen Sie danach gern mit Ihrer Familie oder Freunden darüber, wie sie KI bei der Arbeit erleben. Viel Freude beim Ausprobieren!"
+  }
+ ]
+}

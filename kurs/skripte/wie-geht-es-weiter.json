@@ -1,0 +1,52 @@
+{
+ "lektion": "wie-geht-es-weiter",
+ "quelle": "4658f4adee",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlichen Glückwunsch! Sie sind bei unserer letzten Lektion angekommen. Sie wissen jetzt, was Künstliche Intelligenz ist, wie Sie sie nutzen und worauf Sie achten müssen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist wirklich toll. Aber die Technik entwickelt sich doch bestimmt ständig weiter. Was kommt denn in der Zukunft auf uns zu?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das stimmt, die Entwicklung geht schnell. In den Nachrichten werden Sie bald von KI-Agenten hören, die nicht nur antworten, sondern zum Beispiel Tische reservieren oder Formulare ausfüllen können. Auch in Autos, in der Medizin und im eigenen Haus wird KI eine größere Rolle spielen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Da muss man dann bestimmt Angst haben, dass man den Anschluss verliert, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, bleiben Sie ganz gelassen! Nicht jede Neuigkeit ist eine echte Revolution. Vieles wird groß angekündigt und kommt ganz anders. Mit Ihrer Lebenserfahrung und den Fragen zur Echtheitsprüfung können Sie alle neuen Nachrichten gut einordnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie kann ich jetzt am Ball bleiben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Üben Sie einfach ein bisschen jeden Tag. Fragen Sie Ihren KI-Assistenten, wenn Ihnen im Alltag eine Frage einfällt. Sie können auch Lektionen wiederholen oder in Ihrem Profil weitere Interessen ankreuzen. Erzählen Sie außerdem in Familie und Freundeskreis, was Sie ausprobiert haben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es für heute noch eine passende Abschlussübung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, öffnen Sie Ihre KI-App und fragen Sie sie: Ich habe gerade einen Einsteigerkurs über KI abgeschlossen. Schlage mir sieben kleine Ideen vor, wie ich dich in der nächsten Woche im Alltag nutzen kann – für jeden Tag eine."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das probiere ich direkt aus. Haben Sie zum Abschied noch unseren Merksatz für uns?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr gerne: Neugierig bleiben, ruhig ausprobieren, kritisch nachfragen – dann sind Sie für alles Neue gut gerüstet. Viel Erfolg beim Ausprobieren!"
+  }
+ ]
+}

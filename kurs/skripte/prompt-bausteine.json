@@ -1,0 +1,60 @@
+{
+ "lektion": "prompt-bausteine",
+ "quelle": "8386d090d3",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer neuen Lektion. Heute geht es darum, wie Sie noch besseren Nutzen aus Ihrer KI ziehen, indem Sie Aufträge in fünf klare Bausteine unterteilen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt erst einmal nach ganz schön viel Arbeit. Bisher habe ich meiner KI einfach immer nur eine kurze Frage gestellt."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das machen viele so, Thomas. Aber wenn Sie merken, dass die Antwort zu allgemein ist oder nicht passt, hilft der Blick auf diese fünf Bausteine: Rolle, Kontext, Aufgabe, Format sowie Einschränkungen und Qualitätskriterien."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kannst du kurz erklären, was damit gemeint ist? Ich will ja nicht jedes Mal einen halben Roman tippen müssen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr gerne. Die Rolle bestimmt, aus welcher Sicht die KI antwortet, zum Beispiel als erfahrene Lektorin. Der Kontext liefert alle wichtigen Hintergrundinfos, die Aufgabe sagt genau, was getan werden soll, das Format bestimmt, wie das Ergebnis aussehen soll, und die Kriterien setzen Grenzen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist eigentlich wie ein Briefing, das man einem menschlichen Kollegen geben würde. Aber brauche ich denn wirklich immer alle fünf Teile?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, auf keinen Fall. Die Bausteine sind eine Checkliste, kein Zwang. Bei einfachen Fragen genügen oft schon zwei Bausteine. Wenn die Antwort jedoch enttäuscht, fehlt meistens genau einer davon."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hast du vielleicht ein kurzes Beispiel, wie ein solcher verbesserter Auftrag aussehen kann?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Statt einfach nur zu schreiben, schreib etwas zu meiner Vereinsfeier, können Sie der KI genau sagen, dass sie als Pressesprecher eines Gartenvereins für rund achtzig Gäste eine Einladung mit bestimmten Vorgaben und ohne Ausrufezeichen-Ketten schreiben soll."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ah, ich verstehe. Das wirkt im ersten Moment vielleicht etwas aufwendig, spart aber im Endeffekt eine Menge Nachbesserungsrunden."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Nach ein paar Wiederholungen füllen Sie eine solche Vorlage in einer Minute aus. Kommen wir nun zum Merksatz dieser Lektion."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Der lautet: Rolle, Kontext, Aufgabe, Format, Kriterien. Wenn die Antwort nicht passt, fehlt fast immer einer dieser fünf Bausteine."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Wunderbar. Probieren Sie es am besten gleich einmal aus, indem Sie in Ihrer gewohnten KI-App einen kurzen Prompt mit unserem ausführlichen Übungsbeispiel für eine Reise im Herbst vergleichen."
+  }
+ ]
+}

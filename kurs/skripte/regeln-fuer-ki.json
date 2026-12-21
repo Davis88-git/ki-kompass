@@ -1,0 +1,76 @@
+{
+ "lektion": "regeln-fuer-ki",
+ "quelle": "c63e92154b",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion. Heute sprechen wir über ein wichtiges Thema, nämlich über Regeln für die künstliche Intelligenz."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo zusammen. Anna, es heißt doch oft, dass im Internet alles erlaubt ist. Gibt es denn überhaupt echte Regeln für KI?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, die gibt es. Europa hat als erste Region der Welt ein großes und umfassendes Gesetz dafür beschlossen. Offiziell nennt sich das KI-Verordnung, oder auf Englisch auch AI Act."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was genau steht in diesem Gesetz drin? Wie muss man sich das vorstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die Grundidee ist ganz einfach: Je riskanter eine Anwendung ist, desto strenger sind die Regeln. Besonders gefährliche Dinge sind komplett verboten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was ist denn zum Beispiel verboten? Gibt es da konkrete Beispiele?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Verboten ist zum Beispiel ein System, bei dem der Staat das Verhalten seiner Bürger bewertet, wie man das aus manchen Filmen kennt. Auch gezielte Manipulation von Menschen ist untersagt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstehe. Und wo wird die KI dann streng geregelt, wenn sie nicht direkt verboten ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das betrifft sensible Bereiche wie Bewerbungen, Kredite, die Medizin oder auch Fahrzeuge. Dort muss alles sehr sorgfältig geprüft und dokumentiert werden."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt sehr vernünftig. Was bedeutet das denn ganz konkret für mich im Alltag?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie haben zum Beispiel ein klares Recht darauf zu erfahren, wenn Sie gerade mit einer KI und nicht mit einem echten Menschen sprechen. Auch KI-erzeugte Bilder oder Videos sollen als solche erkennbar sein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist gut zu wissen. Gilt denn neben diesem neuen Gesetz auch weiterhin der normale Datenschutz für mich?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Die bekannte Datenschutz-Grundverordnung gilt weiterhin uneingeschränkt und gibt Ihnen das Recht zu erfahren, welche Daten eine Firma über Sie speichert."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das beruhigt mich sehr. Welchen Merksatz nehmen wir heute am besten für uns mit?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Europas KI-Gesetz regelt nach Risiko: Gefährliches ist verboten, Sensibles streng geprüft. Sie sollen erfahren, wenn Sie mit einer KI sprechen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und gibt es dazu heute auch eine kleine Übung, die wir auf dem Smartphone ausprobieren können?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, probieren Sie es doch einfach mal aus. Öffnen Sie Ihre gewohnte KI-App und fragen Sie sie nach der Bedeutung der EU-Verordnung für Sie als Privatperson. Vergleichen Sie die Antwort dann ganz in Ruhe mit unserer Lektion."
+  }
+ ]
+}
