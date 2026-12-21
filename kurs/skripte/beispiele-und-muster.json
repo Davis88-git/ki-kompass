@@ -1,0 +1,88 @@
+{
+ "lektion": "beispiele-und-muster",
+ "quelle": "c1d9e504db",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen! Heute geht es um eine Methode, mit der Sie Ihrer KI viel schneller verständlich machen, was Sie wollen: Beispiele zeigen statt lange beschreiben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Das klingt praktisch. Denn manchmal ist es wirklich schwer, einen Stil in Worte zu fassen. Man sagt etwa: Schreib locker, aber nicht albern, mit einem Augenzwinkern. Und am Ende klingt es trotzdem ganz anders, als man wollte."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das ist das Problem. Was heißt locker eigentlich genau? Viel einfacher ist es, der KI einfach ein oder zwei Beispiele zu zeigen. Fachleute nennen das Few-Shot-Prompting. Few-Shot bedeutet einfach: mit wenigen Beispielen. Die KI erkennt darin das Muster und setzt es fort."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das heißt, wenn ich möchte, dass die KI wie ich klingt, muss ich ihr gar nicht erklären, wie ich ticke?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig. Fügen Sie stattdessen einfach zwei kurze Texte ein, die Sie selbst geschrieben haben, zum Beispiel Grußkarten oder kurze Nachrichten an Ihr Team. Schreiben Sie dazu: Hier sind zwei Beispiele, wie ich schreibe. Schreibe in genau diesem Ton einen Text für meinen Anlass."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und woher weiß ich, ob die KI meinen Tonfall überhaupt richtig verstanden hat?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dazu gibt es einen tollen Kniff: Bitten Sie die KI danach einfach: Beschreibe in drei Stichpunkten, was an meinem Stil typisch ist. So sehen Sie sofort, worauf sie geachtet hat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Klappt das eigentlich nur bei Textstilen oder auch bei anderen Aufgaben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Es funktioniert genauso hervorragend bei Formaten und Tabellen. Wenn Sie Ihre Notizen immer gleich geordnet haben möchten, geben Sie einfach eine Musterzeile vor. Zum Beispiel: Gießkanne, Strich, Garten, Strich, defekt Griff gebrochen, Strich, ersetzen. Danach sagen Sie: Ordne die folgenden Dinge im selben Muster ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart enorm viel Tipparbeit! Ich stelle mir das gerade beim Sortieren von Urlaubsfotos vor."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein perfektes Beispiel! Angenommen, Sie wollen Dateinamen vereinheitlichen. Sie zeigen zwei Zeilen: Geburtstag Oma, Juni 2023 wird zu 2023-06_Geburtstag-Oma. Und Urlaub Ostsee, August 2022 wird zu 2022-08_Urlaub-Ostsee. Dann fügen Sie eine Liste mit zehn weiteren Beschreibungen an. Die KI überträgt das Muster auf alle Zeilen, ohne dass Sie jemals eine komplizierte Regel erklären mussten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Sehr clever. Manchmal weiß man ja aber auch ganz genau, was man auf keinen Fall möchte. Hilft ein Beispiel da auch weiter?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Sie können gute und schlechte Beispiele gegenüberstellen. Als gutes Beispiel zeigen Sie: Danke für Ihre Nachricht. Ich melde mich bis Mittwoch mit einem Vorschlag. Als schlechtes Beispiel: Vielen Dank im Voraus für Ihr geschätztes Interesse an unserem Hause. Sagen Sie dann noch kurz dazu, warum das erste gut ist: kurz, konkret, ohne Floskeln. Dann lernt die KI die Regel und kopiert nicht nur."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dabei auch Grenzen, auf die wir achten sollten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, vier wichtige Punkte. Erstens: Wählen Sie Beispiele, die sich im Thema oder in der Länge unterscheiden. Sind sie zu ähnlich, wiederholt die KI sie fast wörtlich. Zweitens: Meist reichen ein bis drei Beispiele völlig aus. Zehn Beispiele machen den Auftrag nur unübersichtlich."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie sieht es mit dem Datenschutz aus, wenn ich eigene Nachrichten nutze?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das ist der dritte Punkt: Vertrauliches gehört nicht in den Chat. Ersetzen Sie Namen, Adressen oder Firmengeheimnisse vorher durch Platzhalter wie Herr X. Und viertens: Die KI imitiert zwar den Stil, garantiert aber keine Fakten. Kontrollieren Sie die Inhalte und Ergebnisse also immer stichprobenartig selbst."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das merken wir uns gut. Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Ein gutes Beispiel sagt mehr als zehn Eigenschaften – aber wählen Sie wenige, unterschiedliche Beispiele, damit die KI nicht einfach kopiert."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich in Ihrer gewohnten KI-App aus! Nehmen Sie zwei kurze eigene Texte, entfernen Sie private Namen und lassen Sie die KI eine Einladung zum Grillen in genau Ihrem Stil verfassen. Viel Erfolg dabei!"
+  }
+ ]
+}
