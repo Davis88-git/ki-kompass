@@ -49,6 +49,18 @@ def _minutes(seconds: float) -> int:
     return max(1, round(seconds / 60))
 
 
+def _spread_answers(entry: Entry) -> list[dict]:
+    """Richtige Antwort reihum auf alle Positionen verteilen (reproduzierbar, sonst steht sie meist in der Mitte)."""
+    result = []
+    for index, q in enumerate(entry.lesson.quiz):
+        right = q.antworten[q.richtig - 1]
+        others = [a for i, a in enumerate(q.antworten) if i != q.richtig - 1]
+        target = (entry.number + index) % len(q.antworten)
+        answers = others[:target] + [right] + others[target:]
+        result.append({"frage": q.frage, "antworten": answers, "richtig": target, "erklaerung": q.erklaerung})
+    return result
+
+
 def _lesson_view(entry: Entry, curriculum: Curriculum, cfg: Config, kurs_dir: Path, audio_dir: Path) -> dict:
     lesson = entry.lesson
     index = entry.number - 1
@@ -107,10 +119,7 @@ def _lesson_view(entry: Entry, curriculum: Curriculum, cfg: Config, kurs_dir: Pa
         "merksatz": lesson.merksatz,
         "anleitung": anleitung,
         "uebung": uebung,
-        "quiz": [
-            {"frage": q.frage, "antworten": q.antworten, "richtig": q.richtig - 1, "erklaerung": q.erklaerung}
-            for q in lesson.quiz
-        ],
+        "quiz": _spread_answers(entry),
         "audio": audio,
         "prev": neighbour(entries[index - 1] if index > 0 else None),
         "next": neighbour(entries[index + 1] if index + 1 < len(entries) else None),

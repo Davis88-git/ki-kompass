@@ -338,6 +338,19 @@ class RenderTests(unittest.TestCase):
             self.assertIn("Woche ab 30. November 2026", news)
             self.assertIn('href="eins.html"', news)
 
+    def test_quiz_answers_are_spread_over_positions_and_stay_correct(self):
+        from kompass.render import _spread_answers
+
+        curriculum = load_curriculum(ROOT / "kurs")
+        positions = set()
+        for entry in curriculum.entries:
+            for original, spread in zip(entry.lesson.quiz, _spread_answers(entry)):
+                self.assertEqual(spread["antworten"][spread["richtig"]], original.antworten[original.richtig - 1])
+                self.assertEqual(sorted(spread["antworten"]), sorted(original.antworten))
+                if len(original.antworten) == 3:
+                    positions.add(spread["richtig"])
+        self.assertEqual(positions, {0, 1, 2})
+
     def test_render_site_with_game_writes_achievements_and_workshop(self):
         cfg = config()
         with tempfile.TemporaryDirectory() as tmp:
