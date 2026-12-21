@@ -38,6 +38,19 @@
 </section>
 </div>
 
+{% if spiel %}
+<section class="card" data-spiel>
+  <h2>Punkte, Level und Erfolge</h2>
+  <p>Für Lektionen, Quizfragen, Übungen und Praxis-Missionen gibt es Punkte. Mit den Punkten steigen Sie im Level auf, und für besondere Leistungen („20 Prompts gemacht“, „ersten Skill erzeugt“) schalten Sie Erfolge frei.</p>
+  <ul>
+    <li><strong>✋ Übungen:</strong> Nach dem Ausprobieren geben Sie kurz Rückmeldung, wie es geklappt hat. Ehrlich zählt mehr als erfolgreich.</li>
+    <li><strong>🎯 Werkstatt:</strong> Praxis-Missionen aus dem echten Leben, mit Notiz und Rückmeldung.</li>
+    <li><strong>💬 Prompt genutzt:</strong> Auf der Erfolge-Seite zählen Sie Ihre eigenen Prompts mit.</li>
+  </ul>
+  <p>Der Spielstand bleibt auf diesem Gerät. Unter <a href="erfolge.html">„🏆 Erfolge“</a> können Sie ihn sichern und auf ein anderes Gerät übertragen. Lieber ohne Spiel? In <a href="profil.html">„Mein Profil“</a> lässt sich alles ausschalten.</p>
+</section>
+
+{% endif %}
 <section class="card">
   <h2>Ihr Fortschritt</h2>
   <p>Welche Lektionen Sie erledigt haben, merkt sich nur dieses Gerät – genau wie Ihr Profil. Es wird nichts ins Internet geschickt, und Sie brauchen kein Konto.</p>

@@ -1,0 +1,87 @@
+# Spielregeln: Punkte (XP), Level und Erfolge. Der Spielstand liegt nur auf dem Gerät (localStorage).
+# Erfolge hängen an Zählern (siehe kompass/spiel.py): lektionen, lektionen_<stufe>, module, stufen, quiz_richtig,
+# quiz_perfekt, uebungen, prompts, missionen, mission_<tag>, rueckmeldungen, serie, tage, xp, level.
+# Erfolgs-IDs nie umbenennen – freigeschaltete Erfolge hängen daran.
+
+punkte:
+  lektion:               # je erledigter Lektion, nach Stufe
+    einsteiger: 30
+    fortgeschritten: 50
+    experte: 80
+  quiz_richtig: 10       # je Quizfrage, einmal (nicht beim Wiederholen)
+  quiz_perfekt: 20       # Bonus: alle Fragen einer Lektion beim ersten Mal richtig
+  uebung: 15             # Übung ausprobiert + Rückmeldung gegeben
+  prompt_notiz: 2        # Schnell-Eintrag "Ich habe gerade einen Prompt genutzt"
+  prompt_notiz_pro_tag: 5
+  tag: 10                # Bonus für den ersten Fortschritt am Tag
+
+level:
+  - { ab: 0,    symbol: "🌱", titel: "Neugierig" }
+  - { ab: 100,  symbol: "🔭", titel: "Entdecker" }
+  - { ab: 250,  symbol: "🧪", titel: "Ausprobierer" }
+  - { ab: 500,  symbol: "✏️", titel: "Prompt-Lehrling" }
+  - { ab: 900,  symbol: "🛠️", titel: "Alltagshelfer" }
+  - { ab: 1400, symbol: "🔨", titel: "Prompt-Handwerker" }
+  - { ab: 2000, symbol: "🏗️", titel: "Workflow-Baumeister" }
+  - { ab: 2800, symbol: "⚒️", titel: "Skill-Schmied" }
+  - { ab: 3800, symbol: "🏛️", titel: "Agenten-Architekt" }
+  - { ab: 5000, symbol: "♟️", titel: "KI-Stratege" }
+  - { ab: 6500, symbol: "🧭", titel: "Kompass-Meister" }
+  - { ab: 8500, symbol: "👑", titel: "KI-Legende" }
+
+erfolge:
+  # --- Lernen ---
+  - { id: erster_schritt, symbol: "🎬", titel: "Erster Schritt", text: "Die erste Lektion erledigen.", zaehler: lektionen, min: 1, punkte: 10 }
+  - { id: warmgelaufen, symbol: "🔥", titel: "Warmgelaufen", text: "5 Lektionen erledigen.", zaehler: lektionen, min: 5, punkte: 20 }
+  - { id: zehn_lektionen, symbol: "🔟", titel: "Zweistellig", text: "10 Lektionen erledigen.", zaehler: lektionen, min: 10, punkte: 30 }
+  - { id: vielleser, symbol: "📚", titel: "Vielleser", text: "25 Lektionen erledigen.", zaehler: lektionen, min: 25, punkte: 60 }
+  - { id: modul_geschafft, symbol: "🧩", titel: "Modul geschafft", text: "Ein ganzes Modul abschließen.", zaehler: module, min: 1, punkte: 20 }
+  - { id: modulsammler, symbol: "🗂️", titel: "Modulsammler", text: "5 Module abschließen.", zaehler: module, min: 5, punkte: 50 }
+  - { id: grundlagen_meister, symbol: "🌳", titel: "Grundlagen-Meister", text: "Alle Lektionen der Stufe Einsteiger erledigen.", zaehler: stufen, min: 1, punkte: 100 }
+  - { id: profi_stufe, symbol: "🚀", titel: "Fortgeschritten!", text: "Zwei Stufen komplett abschließen.", zaehler: stufen, min: 2, punkte: 150 }
+  - { id: kompass_komplett, symbol: "🏆", titel: "Kompass komplett", text: "Alle drei Stufen abschließen.", zaehler: stufen, min: 3, punkte: 300 }
+  - { id: erste_profi_lektion, symbol: "🎓", titel: "Aufstieg", text: "Die erste Lektion der Stufe Fortgeschritten erledigen.", zaehler: lektionen_fortgeschritten, min: 1, punkte: 20 }
+  - { id: erste_experten_lektion, symbol: "🧠", titel: "Experten-Luft", text: "Die erste Lektion der Stufe Experte erledigen.", zaehler: lektionen_experte, min: 1, punkte: 30 }
+
+  # --- Quiz ---
+  - { id: schlaukopf, symbol: "💡", titel: "Schlaukopf", text: "10 Quizfragen richtig beantworten.", zaehler: quiz_richtig, min: 10, punkte: 20 }
+  - { id: volltreffer, symbol: "🎯", titel: "Volltreffer", text: "Ein Quiz komplett richtig beim ersten Mal.", zaehler: quiz_perfekt, min: 1, punkte: 15 }
+  - { id: quiz_profi, symbol: "🧐", titel: "Quiz-Profi", text: "50 Quizfragen richtig beantworten.", zaehler: quiz_richtig, min: 50, punkte: 60 }
+  - { id: makellos, symbol: "💎", titel: "Makellos", text: "5 Quizze komplett richtig beim ersten Mal.", zaehler: quiz_perfekt, min: 5, punkte: 50 }
+
+  # --- Üben und Prompts ---
+  - { id: haende_schmutzig, symbol: "✋", titel: "Hände schmutzig gemacht", text: "Die erste Übung ausprobieren und eine Rückmeldung geben.", zaehler: uebungen, min: 1, punkte: 15 }
+  - { id: praktiker, symbol: "🧑‍🔧", titel: "Praktiker", text: "10 Übungen ausprobieren.", zaehler: uebungen, min: 10, punkte: 50 }
+  - { id: erster_prompt, symbol: "💬", titel: "Erster Prompt", text: "Den ersten Prompt als genutzt melden.", zaehler: prompts, min: 1, punkte: 5 }
+  - { id: prompt_routine, symbol: "⌨️", titel: "Prompt-Routine", text: "20 Prompts gemacht.", zaehler: prompts, min: 20, punkte: 40 }
+  - { id: prompt_maschine, symbol: "⚙️", titel: "Prompt-Maschine", text: "50 Prompts gemacht.", zaehler: prompts, min: 50, punkte: 80 }
+  - { id: prompt_virtuose, symbol: "🎻", titel: "Prompt-Virtuose", text: "100 Prompts gemacht.", zaehler: prompts, min: 100, punkte: 150 }
+  - { id: tausendsassa, symbol: "🌟", titel: "Tausendsassa", text: "250 Prompts gemacht.", zaehler: prompts, min: 250, punkte: 300, geheim: true }
+  - { id: ehrliches_feedback, symbol: "🗣️", titel: "Ehrliches Feedback", text: "5 Rückmeldungen zu Übungen oder Missionen geben – auch wenn etwas nicht geklappt hat.", zaehler: rueckmeldungen, min: 5, punkte: 30 }
+
+  # --- Dranbleiben ---
+  - { id: dranbleiber, symbol: "📆", titel: "Dranbleiber", text: "3 Tage hintereinander aktiv sein.", zaehler: serie, min: 3, punkte: 30 }
+  - { id: wochenserie, symbol: "🔥", titel: "Wochenserie", text: "7 Tage hintereinander aktiv sein.", zaehler: serie, min: 7, punkte: 80 }
+  - { id: gewohnheitstier, symbol: "🦉", titel: "Gewohnheitstier", text: "30 Tage hintereinander aktiv sein.", zaehler: serie, min: 30, punkte: 300, geheim: true }
+  - { id: stammgast, symbol: "☕", titel: "Stammgast", text: "An 10 verschiedenen Tagen aktiv sein.", zaehler: tage, min: 10, punkte: 40 }
+  - { id: veteran, symbol: "🎖️", titel: "Veteran", text: "An 30 verschiedenen Tagen aktiv sein.", zaehler: tage, min: 30, punkte: 120 }
+
+  # --- Missionen ---
+  - { id: missionar, symbol: "🎯", titel: "Auf Mission", text: "Die erste Praxis-Mission abschließen.", zaehler: missionen, min: 1, punkte: 15 }
+  - { id: missionsprofi, symbol: "🧭", titel: "Missionsprofi", text: "5 Praxis-Missionen abschließen.", zaehler: missionen, min: 5, punkte: 60 }
+  - { id: missionsmeister, symbol: "🏅", titel: "Missionsmeister", text: "15 Praxis-Missionen abschließen.", zaehler: missionen, min: 15, punkte: 200 }
+  - { id: erster_skill, symbol: "🧩", titel: "Erster Skill", text: "Den ersten eigenen Skill erzeugen (Mission „Mein erster Skill“).", zaehler: mission_skill, min: 1, punkte: 50 }
+  - { id: skill_sammler, symbol: "🗃️", titel: "Skill-Sammler", text: "Drei Skill-Missionen abschließen.", zaehler: mission_skill, min: 3, punkte: 100 }
+  - { id: erster_agent, symbol: "🤖", titel: "Agenten-Führerschein", text: "Einen Agenten eine Aufgabe erledigen lassen (Mission mit Agent).", zaehler: mission_agent, min: 1, punkte: 60 }
+  - { id: automatisierer, symbol: "⏱️", titel: "Zeitsparer", text: "Eine Aufgabe automatisieren.", zaehler: mission_automation, min: 1, punkte: 60 }
+  - { id: faktenpruefer, symbol: "🔍", titel: "Faktenprüfer", text: "Eine Prüf-Mission abschließen.", zaehler: mission_pruefen, min: 1, punkte: 30 }
+  - { id: wachsam, symbol: "🛡️", titel: "Wachsam", text: "Eine Sicherheits-Mission abschließen.", zaehler: mission_sicherheit, min: 1, punkte: 40 }
+  - { id: tester, symbol: "🧪", titel: "Tester", text: "Eine Test-Mission abschließen (Prompts und Skills vergleichen).", zaehler: mission_test, min: 1, punkte: 50 }
+  - { id: teamplayer, symbol: "🤝", titel: "Teamplayer", text: "KI im Team einsetzen oder weitergeben (Team-Mission).", zaehler: mission_team, min: 1, punkte: 60 }
+  - { id: bildermacher, symbol: "🖼️", titel: "Bildermacher", text: "Eine Bild-Mission abschließen.", zaehler: mission_bild, min: 1, punkte: 25 }
+  - { id: recherchierer, symbol: "🧭", titel: "Spürnase", text: "Eine Recherche-Mission abschließen.", zaehler: mission_recherche, min: 1, punkte: 30 }
+
+  # --- Level ---
+  - { id: level_5, symbol: "⭐", titel: "Halbzeit", text: "Level 5 erreichen.", zaehler: level, min: 5, punkte: 0 }
+  - { id: level_8, symbol: "🌠", titel: "Profiliga", text: "Level 8 erreichen.", zaehler: level, min: 8, punkte: 0 }
+  - { id: level_12, symbol: "👑", titel: "KI-Legende", text: "Das höchste Level erreichen.", zaehler: level, min: 12, punkte: 0, geheim: true }

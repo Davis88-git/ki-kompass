@@ -1,0 +1,71 @@
+titel: "KI im Team, Verein oder Betrieb einführen"
+kurz: "Spielregeln, Pilotprojekt, gemeinsame Sammlung und messbarer Nutzen."
+dauer: 10
+text: |
+  Allein mit KI zu arbeiten ist eine Sache, sie in einer Gruppe einzuführen eine andere. Ohne Absprache entsteht schnell Wildwuchs: Jeder nutzt etwas anderes, niemand weiß, was erlaubt ist, und Fehler fallen erst spät auf. Mit wenigen klaren Schritten geht es besser.
+
+  ## Mini-Spielregeln
+  Eine Seite genügt. Sie sollte vier Fragen beantworten:
+
+  - **Was ist erlaubt?** Zum Beispiel Entwürfe, Zusammenfassungen, Ideen, Recherche-Einstiege.
+  - **Was nie?** Zum Beispiel vertrauliche Daten, personenbezogene Angaben oder Zugangsdaten in eine KI-App eingeben, solange dafür nichts ausdrücklich vereinbart ist.
+  - **Kennzeichnung:** Wann und wie machen Sie sichtbar, dass KI beteiligt war? Die Lektion „Regeln für die KI“ erinnert daran, dass Transparenz ein Kernpunkt europäischer Regeln ist: Wer mit einer KI spricht, soll das wissen, und KI-erzeugte Inhalte sollen erkennbar sein.
+  - **Verantwortung:** Sie bleibt beim Menschen. Wer ein Ergebnis weitergibt, hat es geprüft.
+
+  ## Pilotprojekt statt Big Bang
+  Führen Sie KI nicht für alle und alles gleichzeitig ein. Wählen Sie eine **Aufgabe** (am besten nach der Bewertung aus der Lektion „Welche Aufgaben lohnen Automatisierung?“) und eine **kleine Gruppe** von zwei bis fünf Personen. Legen Sie einen Zeitraum fest, etwa einen Monat, und sammeln Sie Erfahrungen. Danach entscheiden Sie: weitermachen, anpassen oder stoppen.
+
+  ## Gemeinsame Sammlung
+  Legen Sie einen gemeinsamen Ort an, an dem bewährte Prompts und Skills liegen, mit Name, Zweck, Version und Ansprechperson. So muss nicht jeder von vorn beginnen, und gute Lösungen verbreiten sich. Schlechte Ergebnisse gehören ebenfalls hinein: „Das hat nicht funktioniert, weil …“.
+
+  ## Schulung
+  Planen Sie kurze, praktische Einheiten mit echten Aufgaben aus dem Alltag der Gruppe. Dazu gehören ausdrücklich Grenzen und Fehler: Halluzinationen, Prüfregeln, Datenschutz. Wer KI nutzt, sollte wissen, wann ihm nicht zu trauen ist.
+
+  ## Erfolge messen
+  Legen Sie **vor** dem Start fest, woran Sie Erfolg erkennen:
+
+  - **Zeit:** Wie lange dauerte die Aufgabe vorher, wie lange jetzt, inklusive Prüfen?
+  - **Qualität:** Weniger Rückfragen, weniger Korrekturen, zufriedenere Empfänger?
+  - **Akzeptanz:** Nutzen die Beteiligten es gern?
+
+  Ohne Vergleichswert bleibt der Eindruck „spart Zeit“ eine Behauptung.
+
+  ## Typische Stolpersteine
+  - **Verbot ohne Alternative:** Wenn Sie nur untersagen, nutzen Menschen die Werkzeuge trotzdem, aber heimlich. Bieten Sie lieber einen erlaubten Weg an.
+  - **Zu hohe Erwartungen:** KI ist kein Ersatz für Fachwissen. Sagen Sie offen, wofür sie taugt und wofür nicht.
+  - **Keine Ansprechperson:** Fragen und Pannen brauchen eine Adresse, sonst bleiben sie unbemerkt.
+  - **Keine Pflege:** Spielregeln und Sammlung sollten Sie regelmäßig durchsehen, zum Beispiel einmal pro Quartal.
+
+  ## Wen Sie einbeziehen
+  In einem Betrieb sollten Sie früh die **Datenschutzbeauftragten** und den **Betriebsrat** ansprechen, sofern es sie gibt, statt sie vor vollendete Tatsachen zu stellen. Im Verein bietet sich ein kurzer Beschluss im Vorstand an. Welche rechtlichen Pflichten für Ihre Organisation konkret gelten, klären Sie intern oder mit fachkundiger Beratung. Diese Lektion ersetzt keine Rechtsberatung. Bei Anwendungen in sensiblen Bereichen wie Bewerbungen sind laut KI-Gesetz besonders sorgfältige Prüfung und Dokumentation nötig.
+merksatz: "Starten Sie klein mit einer Mini-Richtlinie und einem Pilotprojekt, teilen Sie Ihre besten Prompts und Skills, messen Sie den Nutzen – die Verantwortung bleibt beim Menschen."
+uebung:
+  titel: "Eine einseitige Mini-Richtlinie entwerfen"
+  schritte:
+    - "Überlegen Sie, für welche Gruppe die Richtlinie gelten soll (Team, Verein, Familie oder Betrieb) und welche KI-Nutzung dort schon stattfindet."
+    - "Kopieren Sie den Auftrag unten, setzen Sie ihn in {assistent} ein und ergänzen Sie die Angaben in Klammern."
+    - "Kürzen und schärfen Sie den Entwurf auf eine Seite und streichen Sie, was bei Ihnen nicht passt."
+    - "Sie haben danach eine einseitige Mini-Richtlinie, die Sie der Gruppe vorlegen können, samt Plan für ein Pilotprojekt."
+  frage: "Entwirf für (Team, Verein oder Betrieb) eine einseitige Mini-Richtlinie zur Nutzung von KI-Assistenten, in einfacher Sprache. Sie soll enthalten: 1. Zweck in zwei Sätzen, 2. was erlaubt ist, 3. was nie eingegeben oder getan werden darf (vertrauliche und personenbezogene Daten), 4. wann und wie KI-Beteiligung gekennzeichnet wird, 5. die Regel, dass die Verantwortung für Ergebnisse beim Menschen bleibt, 6. eine Ansprechperson für Fragen, 7. einen Hinweis, dass Datenschutz und gegebenenfalls Betriebsrat einzubeziehen sind. Schlage zusätzlich ein vierwöchiges Pilotprojekt vor, mit einer Aufgabe, zwei bis fünf Beteiligten und zwei messbaren Erfolgskriterien (Zeit und Qualität). Mache keine rechtlichen Zusagen und markiere, was ich rechtlich prüfen lassen sollte."
+quiz:
+  - frage: "Welcher Einstieg ist für ein Team am sinnvollsten?"
+    antworten:
+      - "KI auf einen Schlag für alle Aufgaben freigeben"
+      - "Ein Pilotprojekt mit einer Aufgabe, kleiner Gruppe und festem Zeitraum"
+      - "Abwarten, bis jeder allein Erfahrungen gesammelt hat"
+    richtig: 2
+    erklaerung: "Ein Pilot erzeugt Erfahrung mit begrenztem Risiko, und man kann danach bewusst weitermachen, anpassen oder stoppen."
+  - frage: "Warum sollten Sie den Nutzen schon vor dem Start festlegen?"
+    antworten:
+      - "Damit man später einen Vergleichswert hat und nicht nur ein Gefühl"
+      - "Weil das Gesetz es immer so vorschreibt"
+      - "Damit niemand mehr Fragen stellt"
+    richtig: 1
+    erklaerung: "Ohne Messwerte vorher, etwa Dauer und Fehlerquote, lässt sich Zeitersparnis oder Qualität nicht belegen."
+  - frage: "Wer trägt die Verantwortung für ein Ergebnis, das mit KI erstellt wurde?"
+    antworten:
+      - "Die KI"
+      - "Der Mensch, der das Ergebnis weitergibt"
+      - "Der Anbieter der KI-App allein"
+    richtig: 2
+    erklaerung: "Das gehört in jede Spielregel: KI bereitet vor, der Mensch prüft und verantwortet."

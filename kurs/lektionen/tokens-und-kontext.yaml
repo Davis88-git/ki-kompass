@@ -1,0 +1,65 @@
+titel: "Tokens und Kontext: Das Arbeitsgedächtnis der KI"
+kurz: "Warum lange Chats nachlassen, was Eingaben kosten und wann ein Neustart besser ist."
+dauer: 10
+text: |
+  Sie arbeiten schon mit Projekten, Dateien und eigenen Anweisungen. Dabei stoßen Sie irgendwann auf Rätsel: Warum vergisst der Assistent in einem langen Chat plötzlich Ihre Vorgaben? Warum ist eine Antwort mal schnell und mal zäh? Die Antwort steckt in zwei Begriffen: Tokens und Kontextfenster.
+
+  ## Tokens: die Bausteine des Textes
+  Ein Sprachmodell liest keine Buchstaben und nicht einmal ganze Wörter, sondern **Tokens**. Das sind Textbausteine: kurze Wörter oft als ein Stück, lange oder seltene Wörter in mehreren Teilen, dazu Satzzeichen und Leerzeichen. Deutsche Wörter wie „Datenschutzgrundverordnung“ zerfallen in viele Tokens, ein kurzes „und“ ist nur einer.
+
+  Wichtig für Sie: Alles wird in Tokens gerechnet – Ihre Eingabe, hochgeladene Dateien, die Anweisungen im Hintergrund und die Antwort.
+
+  ## Das Kontextfenster: Arbeitsgedächtnis
+  Das **Kontextfenster** ist die Menge an Tokens, die das Modell bei einer Antwort gleichzeitig „vor Augen“ hat. Stellen Sie sich einen Schreibtisch vor: Alles, was darauf liegt, kann der Assistent nutzen. Was nicht darauf liegt, kennt er nicht.
+
+  Bei jeder neuen Nachricht wird der gesamte bisherige Verlauf erneut auf den Tisch gelegt. Ein Chat ist also kein fortlaufendes Gespräch mit Erinnerung, sondern ein wachsender Stapel, der jedes Mal komplett gelesen wird.
+
+  ## Was bei langen Chats passiert
+  - **Der Tisch wird voll.** Ist das Fenster erschöpft, fallen ältere Teile heraus oder werden gekürzt – genau Ihre ersten, oft wichtigsten Vorgaben.
+  - **Drift:** Schon vor der Grenze verliert das Modell die Linie. Frühe Anweisungen werden weniger beachtet, Details in der Mitte gehen unter, frühere Irrtümer schleichen sich als „Tatsachen“ ein.
+  - **Mehr Eingabe, mehr Aufwand:** Längere Eingaben brauchen mehr Rechenzeit. Das spüren Sie als langsamere Antworten, und bei Anwendungen, die nach Tokens abrechnen, als höhere Kosten.
+
+  Faustregel: Ein Chat pro Aufgabe. Wenn der Assistent anfängt, sich zu widersprechen, Vorgaben zu ignorieren oder Dinge zu wiederholen, ist ein Neustart meist schneller als weiteres Korrigieren.
+
+  ## Sauber neu starten
+  Bitten Sie am Ende eines langen Chats um eine **Übergabenotiz**: Ziel, getroffene Entscheidungen, offene Punkte, wichtige Fakten, Stil-Vorgaben. Prüfen Sie sie kurz, korrigieren Sie Fehler – und starten Sie damit einen frischen Chat. Sie nehmen das Wesentliche mit und lassen den Ballast zurück.
+
+  ## Zufälligkeit und Modellwahl
+  Die Auswahl des nächsten Tokens ist nicht streng festgelegt. Eine Einstellung, oft **Temperatur** genannt, steuert, wie sehr das Modell auch weniger wahrscheinliche Möglichkeiten zulässt: niedrig für gleichmäßige, sachliche Ergebnisse, hoch für Vielfalt und Überraschung. Darum liefert dieselbe Frage nicht immer dieselbe Antwort. Nicht jede App lässt Sie das einstellen.
+
+  Auch die Modellwahl ist ein Abwägen: **Schnelle, kleine Modelle** genügen für Umformulieren, Sortieren und Zusammenfassen. **Größere, gründlichere Modelle** lohnen sich bei kniffliger Analyse und langen Dokumenten. Sogenannte **Denk-Modelle** erzeugen vor der eigentlichen Antwort einen Zwischenschritt aus Überlegungen. Das hilft bei Logik und Mehrschritt-Aufgaben, kostet aber Zeit und Tokens.
+
+  Für Technikfans: Der Rechenaufwand wächst mit der Länge des Kontexts, deshalb sind „zwischengespeicherte“ gleichbleibende Anweisungen am Anfang oft günstiger als ständig wechselnde.
+merksatz: "Ein Chat ist ein Stapel, der bei jeder Nachricht komplett neu gelesen wird: Je länger er wird, desto eher geht die Linie verloren – lassen Sie zusammenfassen und starten Sie neu."
+uebung:
+  titel: "Langen Chat zusammenfassen und neu starten"
+  schritte:
+    - "Wählen Sie einen Chat in {assistent}, der schon lang ist (oder führen Sie ein Gespräch über eine Aufgabe, bis es etwa zwanzig Nachrichten sind)."
+    - "Kopieren Sie den Auftrag unten und setzen Sie ihn in diesen Chat ein."
+    - "Lesen Sie die Übergabenotiz und streichen oder ergänzen Sie, was nicht stimmt."
+    - "Öffnen Sie einen neuen Chat in {assistent}, fügen Sie die Notiz als erste Nachricht ein und schreiben Sie dazu: Mach hier weiter, nächster Schritt ist der erste offene Punkt."
+    - "Prüfen Sie: Setzt der neue Chat korrekt fort, ohne dass Sie etwas erklären müssen?"
+  frage: "Erstelle eine Übergabenotiz für einen neuen Chat, damit ich ohne Informationsverlust weiterarbeiten kann. Gliedere sie in: 1. Ziel, 2. Getroffene Entscheidungen, 3. Wichtige Fakten und Zahlen, 4. Stil- und Formatvorgaben von mir, 5. Offene Punkte und nächster Schritt. Fasse dich kurz, erfinde nichts und schreibe „unklar“, wo du dir nicht sicher bist."
+quiz:
+  - frage: "Was ist ein Token?"
+    antworten:
+      - "Ein Zugangscode für die KI-App"
+      - "Ein Bewertungspunkt für gute Antworten"
+      - "Ein Textbaustein, in den das Modell Eingabe und Antwort zerlegt"
+      - "Ein einzelner Buchstabe"
+    richtig: 3
+    erklaerung: "Tokens sind Wortteile, Wörter oder Satzzeichen. Alles, was das Modell liest oder schreibt, wird in Tokens gezählt."
+  - frage: "Ihr langer Chat ignoriert zunehmend Ihre ersten Vorgaben. Was ist meist die beste Reaktion?"
+    antworten:
+      - "Die Vorgaben lauter, in Großbuchstaben wiederholen und weiterschreiben"
+      - "Eine Übergabenotiz erstellen lassen, prüfen und in einem neuen Chat fortsetzen"
+      - "Den Chat einfach weiterlaufen lassen, das gleicht sich aus"
+    richtig: 2
+    erklaerung: "Der Verlauf ist überladen und frühe Teile werden schwächer beachtet. Eine geprüfte Zusammenfassung in einem frischen Chat bringt Klarheit zurück."
+  - frage: "Wofür eignet sich ein schnelles, kleines Modell am besten?"
+    antworten:
+      - "Einfache, klar umrissene Aufgaben wie Umformulieren oder Sortieren"
+      - "Knifflige Mehrschritt-Analysen mit vielen Abhängigkeiten"
+      - "Nur für Spielereien, nie für echte Arbeit"
+    richtig: 1
+    erklaerung: "Für einfache Aufgaben sind kleine Modelle schnell und günstig genug. Gründlichere Modelle lohnen sich bei schwierigen Aufgaben."

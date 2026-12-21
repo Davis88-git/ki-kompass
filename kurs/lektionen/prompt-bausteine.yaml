@@ -1,0 +1,73 @@
+titel: "Prompts bauen: Die fünf Bausteine"
+kurz: "Rolle, Kontext, Aufgabe, Format, Kriterien – und eine Vorlage zum Wiederverwenden."
+dauer: 8
+text: |
+  Sie wissen schon, dass ein guter Auftrag zu besseren Antworten führt. Profis gehen einen Schritt weiter: Sie denken in **Bausteinen**. Ein Auftrag an die KI, im Fachjargon **Prompt** genannt, besteht aus bis zu fünf Teilen. Nicht jeder Prompt braucht alle – aber wer sie kennt, weiß sofort, was gerade fehlt.
+
+  ## Die fünf Bausteine
+  - **Rolle:** Aus welcher Sicht soll die KI antworten? „Du bist eine erfahrene Lektorin.“ Die Rolle steuert Fachwissen, Tonfall und Blickwinkel.
+  - **Kontext:** Was muss die KI wissen? Zielgruppe, Vorgeschichte, Zweck, Rahmenbedingungen. Alles, was Sie einem Kollegen auch sagen würden.
+  - **Aufgabe:** Was genau soll getan werden? Ein klares Verb hilft: zusammenfassen, vergleichen, umformulieren, bewerten, planen.
+  - **Format:** Wie soll das Ergebnis aussehen? Tabelle, Liste, E-Mail, maximal 120 Wörter.
+  - **Einschränkungen und Qualitätskriterien:** Was ist verboten, woran messen Sie ein gutes Ergebnis? „Keine Fachwörter“, „nur Dinge, die ich bis Freitag erledigen kann“, „jede Aussage mit einem Beispiel“.
+
+  ## Wann hilft welcher Baustein?
+  - Antwort ist zu allgemein? Meist fehlt **Kontext**.
+  - Antwort klingt falsch im Ton? Ergänzen Sie **Rolle** und Zielgruppe.
+  - Antwort ist zu lang oder unübersichtlich? Schärfen Sie das **Format**.
+  - Antwort enthält Dinge, die Sie nicht wollen? Nennen Sie **Einschränkungen**.
+  - Antwort trifft die Frage nicht? Formulieren Sie die **Aufgabe** mit einem einzigen klaren Verb.
+
+  ## Vorher und nachher
+  Vorher: „Schreib etwas zu meiner Vereinsfeier.“
+
+  Nachher: „Du bist Pressesprecher eines kleinen Gartenvereins (Rolle). Wir feiern am 14. Juni unser 40-jähriges Bestehen, es kommen etwa 80 Mitglieder und Nachbarn (Kontext). Schreibe eine Einladung für den Aushang (Aufgabe), höchstens 100 Wörter, mit Datum und Uhrzeit als eigener Zeile (Format). Herzlich, nicht steif, keine Ausrufezeichen-Ketten (Einschränkungen).“
+
+  ## Eine wiederverwendbare Vorlage
+  Speichern Sie sich ein Gerüst, in das Sie nur noch die Lücken füllen:
+
+  - Rolle: Du bist …
+  - Kontext: Ich … Die Zielgruppe ist … Wichtig ist …
+  - Aufgabe: Bitte …
+  - Format: Antworte als …, höchstens …
+  - Kriterien: Vermeide … Das Ergebnis ist gut, wenn …
+
+  Das wirkt anfangs aufwendig. Nach ein paar Wiederholungen füllen Sie die Vorlage in einer Minute aus – und sparen sich mehrere Nachbesserungsrunden.
+
+  ## Ein zweites Beispiel: Rolle und Kriterien
+  Vorher: „Erkläre mir meine Nebenkostenabrechnung.“
+
+  Nachher: „Du bist ein geduldiger Berater einer Mieterberatung. Ich habe keine Vorkenntnisse und möchte verstehen, welche Posten auf meiner Abrechnung üblich sind. Erkläre mir die Begriffe Grundsteuer, Hausmeister und Umlageschlüssel in je zwei Sätzen. Das Ergebnis ist gut, wenn ich danach gezielt nachfragen kann.“ Beachten Sie das letzte Kriterium: Es sagt der KI, woran sie ihre Antwort messen soll.
+
+  ## Weniger ist manchmal mehr
+  Bei einfachen Fragen genügen zwei Bausteine. Die Bausteine sind eine Checkliste, kein Zwang. Prüfen Sie bei einer enttäuschenden Antwort einfach: Welcher Baustein hätte das verhindert?
+merksatz: "Rolle, Kontext, Aufgabe, Format, Kriterien: Wenn die Antwort nicht passt, fehlt fast immer einer dieser fünf Bausteine."
+uebung:
+  titel: "Aus einem Satz wird ein Auftrag"
+  schritte:
+    - "Öffnen Sie {assistent} und kopieren Sie zuerst den kurzen Prompt „Schreib mir etwas zu meinem Urlaub im Herbst.“ hinein. Lesen Sie die Antwort."
+    - "Kopieren Sie danach den vollständigen Prompt unten in einen neuen Chat."
+    - "Vergleichen Sie beide Ergebnisse: Welcher Baustein hat den größten Unterschied gemacht?"
+  frage: "Du bist eine erfahrene Reiseberaterin für Paare über 50 (Rolle). Wir sind zu zweit, wollen im Oktober eine Woche verreisen, mögen Wandern, gutes Essen und wenig Trubel, und möchten nicht fliegen (Kontext). Schlage uns drei Reiseziele vor und empfiehl eines davon (Aufgabe). Antworte als Tabelle mit den Spalten Ziel, Anreise, Das gefällt uns, Mögliche Nachteile und danach höchstens drei Sätze Empfehlung (Format). Nenne nur Ziele, die ohne Flug erreichbar sind, und gib keine Preise an, die du nicht sicher kennst (Einschränkungen)."
+quiz:
+  - frage: "Die Antwort der KI ist inhaltlich richtig, aber viel zu allgemein. Welcher Baustein fehlt am ehesten?"
+    antworten:
+      - "Kontext über Ihre Situation und Zielgruppe"
+      - "Ein längeres Format"
+      - "Eine andere Rolle"
+    richtig: 1
+    erklaerung: "Allgemeine Antworten entstehen, wenn die KI Ihre Lage nicht kennt. Konkreter Kontext macht sie passend."
+  - frage: "Was gehört zum Baustein „Einschränkungen und Qualitätskriterien“?"
+    antworten:
+      - "Die Frage, wer die KI sein soll"
+      - "Eine Tabelle mit drei Spalten"
+      - "„Keine Fachwörter, und jeder Vorschlag muss bis Freitag machbar sein.“"
+      - "Die Vorgeschichte Ihres Anliegens"
+    richtig: 3
+    erklaerung: "Einschränkungen legen fest, was nicht vorkommen darf und woran ein gutes Ergebnis zu messen ist."
+  - frage: "Muss jeder Prompt alle fünf Bausteine enthalten?"
+    antworten:
+      - "Ja, sonst funktioniert die KI nicht richtig."
+      - "Nein, die Bausteine sind eine Checkliste; bei einfachen Fragen genügen oft zwei."
+    richtig: 2
+    erklaerung: "Die Bausteine helfen vor allem bei der Fehlersuche und bei größeren Aufgaben. Einfache Fragen brauchen keinen Aufwand."

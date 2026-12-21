@@ -1,0 +1,71 @@
+titel: "Prompts gezielt verbessern und sammeln"
+kurz: "Iterieren wie ein Profi: eine Sache ändern, die KI kritisieren lassen, Bewährtes speichern."
+dauer: 8
+text: |
+  Die erste Antwort passt selten perfekt. Anfänger fragen dann alles neu und hoffen auf Glück. Profis **iterieren**: Sie verbessern in kleinen, gezielten Schritten – und merken sich, was funktioniert hat.
+
+  ## Immer nur eine Sache ändern
+  Wenn Sie in einem Rutsch Rolle, Länge, Ton und Format ändern, wissen Sie hinterher nicht, was geholfen hat. Ändern Sie pro Runde **eine** Stellschraube:
+
+  - Runde 1: Ton anpassen („etwas weniger förmlich“).
+  - Runde 2: Länge anpassen („auf die Hälfte kürzen“).
+  - Runde 3: Inhalt ergänzen („mit einem konkreten Beispiel“).
+
+  Gefällt Ihnen eine Fassung nicht, kehren Sie zur vorherigen zurück: „Nimm wieder Fassung 2 und kürze nur den Schluss.“ So lernen Sie, welche Änderung welche Wirkung hat.
+
+  ## Ein Beispiel für gezieltes Nachbessern
+  Sie lassen sich eine Absage-Mail schreiben. Fassung 1 ist zu steif. Sie sagen nur: „Etwas persönlicher, aber weiterhin höflich.“ Fassung 2 ist nun gut im Ton, aber zu lang. Jetzt sagen Sie nur: „Kürze auf fünf Sätze.“ Zwei kleine Schritte, zwei klare Wirkungen. Hätten Sie alles gleichzeitig verlangt, hätte die KI womöglich den persönlichen Ton wieder verloren.
+
+  ## Die KI als Kritiker einsetzen
+  Dieselbe KI, die einen Text schreibt, kann ihn auch kritisch lesen. Starten Sie am besten einen neuen Chat, damit sie nicht an ihrer eigenen Fassung hängt, und geben Sie ihr die Rolle des Gegenlesers:
+
+  „Du bist ein strenger, aber fairer Lektor. Nenne die drei größten Schwächen dieses Textes und schlage je eine konkrete Verbesserung vor. Ändere den Text noch nicht.“
+
+  Das „Ändere noch nicht“ ist wichtig: Sie entscheiden, welche Kritik Sie annehmen.
+
+  ## Die KI verbessert den Prompt
+  Wenn ein Prompt nicht das Gewünschte bringt, fragen Sie die KI selbst:
+
+  „Hier ist mein Prompt und die Antwort, die ich bekommen habe. Ich hatte mir etwas anderes vorgestellt, nämlich … Was fehlt in meinem Prompt? Schreibe eine verbesserte Fassung.“
+
+  Sie können auch fragen: „Welche Informationen hättest du gebraucht, um besser zu antworten?“ Die Antwort verrät oft, welcher Baustein gefehlt hat.
+
+  ## Eine persönliche Prompt-Sammlung anlegen
+  Ein Prompt, der gut funktioniert hat, ist wertvoll. Speichern Sie ihn, statt ihn jedes Mal neu zu erfinden.
+
+  - **Wo:** In einer einfachen Notiz-App, einem Textdokument oder einer Tabelle. Viele KI-Apps bieten zusätzlich gespeicherte Anweisungen an, je nach App heißen sie Projekte, GPTs, Gems, Spaces oder ähnlich.
+  - **Wie benennen:** Nach Zweck, nicht nach Datum, zum Beispiel „E-Mail höflich ablehnen“, „Text kürzen“, „Reiseplan erstellen“.
+  - **Was speichern:** Den Prompt mit Lücken zum Ausfüllen (etwa „Thema: …“) und eine Zeile, wofür er gut ist.
+  - **Pflegen:** Wenn Sie einen Prompt verbessern, überschreiben Sie die alte Fassung.
+
+  Schon fünf bewährte Prompts sparen im Alltag spürbar Zeit.
+merksatz: "Ändern Sie pro Runde nur eine Sache, lassen Sie die KI Ihre Texte und Prompts kritisch prüfen und speichern Sie, was funktioniert."
+uebung:
+  titel: "Vom Prompt zur Sammlung"
+  schritte:
+    - "Wählen Sie einen Prompt, der bei Ihnen schon einmal eine mittelmäßige Antwort gebracht hat, oder nehmen Sie den Beispiel-Prompt unten."
+    - "Kopieren Sie den Prompt unten in {assistent} und lassen Sie ihn von der KI verbessern."
+    - "Probieren Sie die verbesserte Fassung in einem neuen Chat aus und vergleichen Sie die Ergebnisse."
+    - "Speichern Sie die bessere Fassung mit einem aussagekräftigen Namen in Ihrer Notiz-App oder einem Dokument."
+  frage: "Hier ist mein Prompt: „Schreib mir eine Mail an meinen Vermieter wegen der Heizung.“ Das Ergebnis war zu allgemein und zu förmlich. Welche Informationen fehlen in meinem Prompt? Stelle mir dazu bis zu drei Fragen. Schreibe danach eine verbesserte Fassung des Prompts mit Lücken zum Ausfüllen, die ich wiederverwenden kann, und schlage einen kurzen Namen für diesen Prompt vor."
+quiz:
+  - frage: "Warum sollten Sie pro Runde nur eine Sache am Prompt ändern?"
+    antworten:
+      - "Weil die KI sonst Fehlermeldungen anzeigt."
+      - "Weil Sie sonst nicht erkennen, welche Änderung die Antwort verbessert oder verschlechtert hat."
+      - "Weil mehrere Änderungen verboten sind."
+    richtig: 2
+    erklaerung: "Wer gezielt eine Stellschraube dreht, lernt, was wirkt. Das macht Ihre nächsten Prompts besser."
+  - frage: "Sie möchten Ihren Text von der KI kritisch prüfen lassen. Was ist am besten?"
+    antworten:
+      - "„Mach den Text besser.“"
+      - "„Ist der Text gut?“"
+      - "Neuer Chat, Rolle als strenger Lektor, drei Schwächen nennen lassen und noch nichts ändern"
+    richtig: 3
+    erklaerung: "Eine klare Rolle, eine begrenzte Aufgabe und das Verbot, sofort umzuschreiben, liefern verwertbare Kritik, über die Sie selbst entscheiden."
+  - frage: "Wie benennen Sie Prompts in Ihrer Sammlung am sinnvollsten?"
+    antworten:
+      - "Nach dem Zweck, zum Beispiel „Text kürzen“"
+      - "Nach dem Datum, zum Beispiel „12.03.“"
+    richtig: 1
+    erklaerung: "Zweckbezogene Namen finden Sie später sofort wieder. Datumsnamen sagen nichts über den Inhalt."

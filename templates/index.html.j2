@@ -3,13 +3,18 @@
 {% block main %}
 <section class="card willkommen" data-willkommen hidden>
   <h1>👋 Willkommen!</h1>
-  <p>Zwei kurze Fragen, dann passt der Kurs zu Ihnen.</p>
+  <p>Drei kurze Fragen, dann passt der Kurs zu Ihnen.</p>
   <h2>1. Welche KI-App nutzen Sie?</h2>
   <p class="muted small">Noch keine? Nehmen Sie die, die Familie oder Freunde nutzen – oder einfach ChatGPT.</p>
 {% for a in assistenten %}
   <label class="wahl"><input type="radio" name="w-assistent" value="{{ a.key }}"{% if a.key == kursdaten.standard %} checked{% endif %}> {{ a.name }}{% if a.anbieter %} <span class="muted">({{ a.anbieter }})</span>{% endif %}</label>
 {% endfor %}
-  <h2>2. Was interessiert Sie?</h2>
+  <h2>2. Wie viel Erfahrung haben Sie mit KI?</h2>
+  <p class="muted small">Damit der Kurs an der passenden Stelle für Sie beginnt. Alle Stufen bleiben jederzeit offen.</p>
+{% for key, s in course.stufen.items() %}
+  <label class="wahl"><input type="radio" name="w-erfahrung" value="{{ key }}"{% if loop.first %} checked{% endif %}> {{ s.symbol }} {{ s.titel }}{% if s.beschreibung %} <span class="muted">– {{ s.beschreibung }}</span>{% endif %}</label>
+{% endfor %}
+  <h2>3. Was interessiert Sie?</h2>
   <p class="muted small">Dazu gibt es zusätzliche Lektionen. Nichts passt? Dann gibt es erst einmal die Grundlagen.</p>
 {% for key, label in course.interessen.items() %}
   <label class="wahl"><input type="checkbox" name="w-interessen" value="{{ key }}"> {{ label }}</label>
@@ -28,6 +33,14 @@
   <progress class="progress" max="{{ total }}" value="0" data-fortschritt aria-label="Fortschritt"></progress>
   <p class="muted" data-fortschritt-text>{{ total }} Lektionen · jede dauert nur ein paar Minuten</p>
 </section>
+{% if spiel %}
+<a class="card spielkarte" href="erfolge.html" data-spiel>
+  <span class="spiel-kopf"><span class="spiel-symbol" data-level-symbol aria-hidden="true">🌱</span>
+    <span><strong data-level-kurz>Level 1</strong><br><span class="muted small" data-level-text>0 Punkte</span></span></span>
+  <progress class="progress" max="1" value="0" data-level-fortschritt aria-label="Fortschritt zum nächsten Level"></progress>
+  <span class="muted small" data-serie-text>🏆 Erfolge, Missionen und Punkte ansehen →</span>
+</a>
+{% endif %}
 <a class="card teaser" href="profil.html" data-profil-hinweis>
   <span class="teaser-title">✨ Den Kurs an Sie anpassen</span>
   <span class="muted">Welche KI-App nutzen Sie? Was interessiert Sie? Dann zeigt der Kurs die passenden Anleitungen und Themen. →</span>
@@ -39,7 +52,13 @@
   <span class="muted">{{ latest.entries|length }} Meldung{% if latest.entries|length != 1 %}en{% endif %}, einfach erklärt →</span>
 </a>
 {% endif %}
-{% for module in modules %}
+{% for stufe in stufen %}
+<details class="stufe" data-stufe="{{ stufe.key }}" open>
+  <summary class="stufe-kopf"><span class="stufe-titel">{{ stufe.symbol }} {{ stufe.titel }}</span> <span class="muted small" data-stufe-text data-total="{{ stufe.total }}">{{ stufe.total }} Lektionen</span></summary>
+{% if stufe.beschreibung %}
+  <p class="muted">{{ stufe.beschreibung }}</p>
+{% endif %}
+{% for module in stufe.modules %}
 <section class="modul" data-modul>
   <h2>{{ module.symbol }} Teil {{ module.index }}: {{ module.titel }}</h2>
   <ol class="lessons">
@@ -57,6 +76,8 @@
 {% endfor %}
   </ol>
 </section>
+{% endfor %}
+</details>
 {% endfor %}
 <details class="modul weitere" data-weitere hidden>
   <summary><h2>➕ Weitere Themen</h2></summary>

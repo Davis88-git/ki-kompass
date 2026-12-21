@@ -1,0 +1,71 @@
+titel: "Eigenes Wissen anbinden: Wie RAG funktioniert"
+kurz: "Wie ein Assistent in Ihren Dokumenten nachschlägt – und woran gute Ergebnisse hängen."
+dauer: 10
+text: |
+  Ein Assistent kennt Ihre Handbücher, Verträge oder Notizen nicht – es sei denn, Sie geben sie ihm. Dafür gibt es zwei Wege: Dateien direkt in den Chat legen oder eine **Wissensbasis** anbinden. Hinter Letzterem steckt meist **RAG**.
+
+  ## Die Idee von RAG
+  RAG steht für „Retrieval-Augmented Generation“, auf Deutsch etwa: Antworten mit vorherigem Nachschlagen. Der Ablauf hat zwei Schritte:
+
+  - **Suchen:** Zu Ihrer Frage werden die passenden Textstellen aus Ihren Dokumenten herausgesucht.
+  - **Antworten:** Nur diese Stellen werden zusammen mit Ihrer Frage an das Sprachmodell gegeben. Es formuliert die Antwort auf dieser Grundlage.
+
+  Das ist wie ein Bibliothekar, der nicht das ganze Archiv herbeischleppt, sondern drei passende Seiten, und Sie bittet, daraus zu antworten.
+
+  ## Bedeutungssuche mit Embeddings
+  Wie findet das System die passenden Stellen, auch wenn Sie andere Wörter benutzen als das Dokument? Dafür gibt es **Embeddings**: Jeder Textabschnitt wird in eine lange Zahlenreihe übersetzt, die seine Bedeutung abbildet. Texte mit ähnlichem Sinn liegen dann „nah beieinander“.
+
+  Fragen Sie „Wie melde ich mich krank?“, findet die Suche auch einen Abschnitt über „Arbeitsunfähigkeit anzeigen“, obwohl kein Wort übereinstimmt. Eine reine Stichwortsuche würde ihn verfehlen.
+
+  ## Warum Quellenangaben entstehen
+  Weil das Modell nur die gefundenen Stellen erhält, weiß das System, woher die Antwort stammt, und kann Dokument und Abschnitt benennen. Das ist der größte Vorteil: Sie können nachprüfen. Allerdings gilt: Eine Quellenangabe zeigt, **welche Stelle gelesen wurde**, nicht automatisch, dass sie richtig verstanden wurde. Öffnen Sie bei wichtigen Antworten die Stelle.
+
+  ## Qualität hängt von den Dokumenten ab
+  - **Aufräumen:** Doppelte, veraltete und Entwurfs-Versionen raus oder klar kennzeichnen.
+  - **Struktur:** Aussagekräftige Überschriften, ein Thema pro Abschnitt, sprechende Dateinamen.
+  - **Eigenständige Abschnitte:** Wer „siehe oben“ oder „wie besprochen“ schreibt, liefert beim Herausschneiden einer Stelle keinen Zusammenhang.
+  - **Lesbare Formate:** Gescannte Bilder ohne Texterkennung, komplizierte Tabellen oder Folien mit nur Grafiken werden oft schlecht verstanden.
+
+  ## Grenzen
+  - **Widersprüche:** Stehen in zwei Dokumenten unterschiedliche Angaben, wählt das Modell vielleicht eine, vielleicht vermischt es beide.
+  - **Veraltetes:** Die Wissensbasis ist so aktuell wie Ihr letzter Upload.
+  - **Verteiltes Wissen:** Fragen wie „Was steht überall zum Thema X?“ oder „Fasse alle Dokumente zusammen“ gelingen schlecht, weil nur einzelne Stellen gefunden werden.
+  - **Nichts gefunden:** Dann sollte der Assistent das sagen. Verlangen Sie das ausdrücklich in den Anweisungen.
+
+  ## Alternative: Dateien direkt in den Chat
+  Bei wenigen, kurzen Dokumenten ist es oft besser, sie komplett in den Chat zu legen. Dann sieht das Modell alles und nichts wird übersehen. Das kostet Platz im Kontextfenster. Bei vielen oder langen Dokumenten, die Sie wiederholt nutzen, lohnt sich die Wissensbasis.
+
+  Für Technikfans: Die Dokumente werden in Abschnitte („Chunks“) zerlegt, als Vektoren in einer Datenbank abgelegt und per Ähnlichkeitssuche abgefragt. Größe und Überlappung der Abschnitte beeinflussen die Trefferqualität erheblich.
+merksatz: "RAG sucht erst die passenden Stellen in Ihren Dokumenten und lässt dann antworten – die Antwort ist nur so gut wie Ihre Dokumente."
+uebung:
+  titel: "Eine kleine Wissenssammlung testen"
+  schritte:
+    - "Sammeln Sie fünf kurze Dokumente zu einem Thema, das Sie kennen (zum Beispiel Regeln, Anleitungen oder Notizen). Keine vertraulichen oder personenbezogenen Inhalte."
+    - "Legen Sie in {assistent} ein Projekt oder einen eigenen Assistenten an und laden Sie die fünf Dokumente als Wissen hoch."
+    - "Fügen Sie die Anweisung unten in das Anweisungsfeld ein."
+    - "Stellen Sie fünf Testfragen: zwei mit klarer Antwort, eine mit anderen Wörtern als im Dokument, eine über mehrere Dokumente hinweg und eine, deren Antwort gar nicht vorkommt."
+    - "Notieren Sie je Frage: Richtig? Quelle genannt? Quelle stimmt? Bei der Frage ohne Antwort sollte der Assistent „nicht gefunden“ sagen."
+  frage: "Beantworte Fragen ausschließlich anhand der hinterlegten Dokumente. Nenne bei jeder Antwort das Dokument und die Stelle. Wenn die Dokumente die Frage nicht beantworten, sage ausdrücklich: In den Dokumenten steht dazu nichts. Weise mich auf Widersprüche zwischen Dokumenten hin, statt einen davon still auszuwählen."
+quiz:
+  - frage: "Was passiert bei RAG zuerst?"
+    antworten:
+      - "Das Modell lernt Ihre Dokumente dauerhaft auswendig."
+      - "Passende Textstellen werden zur Frage herausgesucht."
+      - "Die Dokumente werden ins Internet hochgeladen und veröffentlicht."
+    richtig: 2
+    erklaerung: "Erst wird gesucht, dann antwortet das Modell auf Basis der gefundenen Stellen. Es wird nichts dauerhaft neu gelernt."
+  - frage: "Warum findet eine Embedding-Suche auch Stellen mit ganz anderen Wörtern?"
+    antworten:
+      - "Sie vergleicht die Bedeutung von Texten, nicht nur identische Wörter."
+      - "Sie ergänzt heimlich Wörter aus dem Internet."
+      - "Sie durchsucht nur Dateinamen."
+      - "Sie ist ein Rechtschreibprüfer."
+    richtig: 1
+    erklaerung: "Embeddings bilden Bedeutung als Zahlen ab. Texte mit ähnlichem Sinn liegen nah beieinander."
+  - frage: "Sie haben zwei kurze Dokumente und möchten alles gründlich berücksichtigt haben. Was ist oft am besten?"
+    antworten:
+      - "Beide Dokumente direkt in den Chat legen"
+      - "Zuerst eine große Wissensbasis aufbauen"
+      - "Nur die Überschriften nennen"
+    richtig: 1
+    erklaerung: "Bei wenigen, kurzen Dokumenten sieht das Modell so den gesamten Inhalt. Eine Wissensbasis lohnt sich bei vielen oder langen Dokumenten."

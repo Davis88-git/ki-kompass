@@ -1,0 +1,67 @@
+titel: "Lokale und offene Modelle: Cloud oder eigener Rechner?"
+kurz: "Wann sich KI auf eigener Hardware lohnt, wo die Grenzen liegen und wie Sie entscheiden."
+dauer: 10
+text: |
+  Bisher haben Sie KI als Dienst genutzt: Ihre Eingabe geht ins Internet, ein großes Modell auf fremden Servern rechnet, die Antwort kommt zurück. Es gibt eine Alternative: das Modell läuft auf **Ihrem eigenen Rechner oder Server**. Das geht, weil es Modelle mit **offenen Gewichten** gibt.
+
+  ## Was „offen“ bedeutet
+  Ein Modell besteht im Kern aus einer riesigen Zahlentabelle, den **Gewichten**. Bei Cloud-Diensten bleiben sie beim Anbieter; Sie nutzen nur den Zugang. Bei Modellen mit offenen Gewichten können Sie die Datei herunterladen und selbst betreiben. „Offene Gewichte“ heißt aber nicht automatisch „Open Source“: Die Lizenzen unterscheiden sich, manche schränken die kommerzielle Nutzung ein. Lesen Sie die Lizenz, bevor Sie ein Modell im Betrieb einsetzen.
+
+  ## Wann lokal sinnvoll ist
+  - **Datenschutz:** Die Daten verlassen Ihr Gerät oder Ihr Netzwerk nicht. Wichtig bei vertraulichen Dokumenten, wenn Regeln im Unternehmen Cloud-Dienste ausschließen.
+  - **Offline:** Es funktioniert ohne Internet, etwa unterwegs oder in abgeschotteten Netzen.
+  - **Kosten bei Menge:** Wenn sehr viele gleichartige, einfache Aufgaben anfallen, kann der eigene Betrieb günstiger sein als Abrechnung pro Token. Rechnen Sie Hardware, Strom und Arbeitszeit ehrlich mit ein.
+  - **Kontrolle:** Das Modell ändert sich nicht über Nacht, Sie bestimmen, wann Sie aktualisieren.
+
+  ## Grenzen
+  - **Hardware:** Modelle brauchen viel Arbeitsspeicher, am besten auf einer Grafikkarte. Je größer das Modell, desto teurer die Hardware. Kleinere oder „komprimierte“ (quantisierte) Varianten laufen auf normalen Rechnern, verlieren aber an Qualität.
+  - **Qualität:** Auf Alltags-Rechnern laufen meist kleinere Modelle. Bei schwierigen Aufgaben, langen Dokumenten und Fremdsprachen liegen sie oft hinter den größten Cloud-Modellen. Prüfen Sie das mit Ihren eigenen Testfällen.
+  - **Pflege:** Sie sind selbst für Installation, Updates, Sicherheit und Zugriffsschutz zuständig. Ein ungeschützter lokaler Server ist kein Datenschutzgewinn.
+  - **Funktionsumfang:** Bildverständnis, Websuche oder fertige Projekte gibt es lokal nur, wenn Sie sie selbst anbinden.
+
+  ## Werkzeuge allgemein
+  Es gibt Programme, mit denen Sie Modelle herunterladen und per Oberfläche oder Kommandozeile starten. Manche bieten eine Chat-Oberfläche, andere stellen eine Schnittstelle bereit, über die sich Ihre eigenen Anwendungen verbinden. Auch Hosting-Dienste in Europa oder im eigenen Rechenzentrum sind eine Zwischenlösung: offenes Modell, aber betrieben von einem Dienstleister.
+
+  ## Entscheidungshilfe: Cloud oder lokal?
+  Stellen Sie sich je Anwendungsfall vier Fragen:
+
+  - **Wie vertraulich** sind die Daten?
+  - **Wie anspruchsvoll** ist die Aufgabe (einfach sortieren oder schwierig analysieren)?
+  - **Wie häufig** fällt sie an, und wie viel kostet sie in der Cloud?
+  - **Wer pflegt** den Betrieb?
+
+  Oft ist die beste Antwort ein Mix: einfache, vertrauliche Massenaufgaben lokal, schwierige und seltene Aufgaben in der Cloud.
+
+  Für Technikfans: Ein Modell mit vielen Milliarden Parametern braucht grob so viel Speicher wie seine Dateigröße; Quantisierung reduziert die Genauigkeit der Zahlen und damit den Bedarf.
+merksatz: "Lokal gewinnt bei Vertraulichkeit, Offline-Nutzung und großen Mengen einfacher Aufgaben – Cloud bei Qualität und wenig Pflegeaufwand; oft ist ein Mix richtig."
+uebung:
+  titel: "Entscheidungsmatrix für drei Anwendungsfälle"
+  schritte:
+    - "Wählen Sie drei eigene Anwendungsfälle, bei denen Sie KI nutzen oder nutzen wollen (zum Beispiel Mails entwerfen, Verträge prüfen, Notizen sortieren)."
+    - "Setzen Sie den Auftrag unten in {assistent} ein und ersetzen Sie die Platzhalter in Klammern durch Ihre drei Fälle, in je einem Satz."
+    - "Prüfen Sie die Bewertung kritisch: Passt sie zu Ihrer tatsächlichen Datenlage und Ihren Regeln? Korrigieren Sie, was nicht stimmt."
+    - "Optional: Probieren Sie einen Fall mit einem Programm zum lokalen Ausführen kleiner Modelle aus, sofern Ihre Regeln das erlauben, und vergleichen Sie das Ergebnis mit der Cloud-Antwort."
+  frage: "Hilf mir bei der Entscheidung Cloud oder lokal. Meine drei Anwendungsfälle: 1. (Fall eins) 2. (Fall zwei) 3. (Fall drei). Erstelle eine Matrix mit den Zeilen Anwendungsfall und den Spalten Vertraulichkeit der Daten, Anspruch der Aufgabe, Häufigkeit, Pflegeaufwand, Empfehlung (Cloud, lokal oder Mix) und Begründung in einem Satz. Stelle mir zuerst bis zu fünf Rückfragen, wenn dir Angaben fehlen, und erfinde keine Preise oder Leistungsdaten."
+quiz:
+  - frage: "Was sind „offene Gewichte“?"
+    antworten:
+      - "Eine herunterladbare Modelldatei, die Sie selbst betreiben können"
+      - "Ein Modell, das jeder ohne Prüfung beliebig verwenden darf"
+      - "Ein Modell ohne Zufälligkeit"
+    richtig: 1
+    erklaerung: "Offene Gewichte lassen sich selbst betreiben. Die Lizenz kann trotzdem Einschränkungen enthalten, etwa für kommerzielle Nutzung."
+  - frage: "Welcher Fall spricht am ehesten für ein lokales Modell?"
+    antworten:
+      - "Gelegentliche, sehr knifflige Analyse eines öffentlichen Textes"
+      - "Täglich viele einfache Sortieraufgaben mit vertraulichen Dokumenten"
+      - "Eine Aufgabe, bei der Sie immer das größte verfügbare Modell brauchen"
+    richtig: 2
+    erklaerung: "Vertrauliche Daten und große Mengen einfacher Aufgaben sprechen für lokalen Betrieb. Anspruchsvolle, seltene Aufgaben liegen in der Cloud oft besser."
+  - frage: "Was wird bei lokalem Betrieb gern unterschätzt?"
+    antworten:
+      - "Der Pflegeaufwand für Updates, Sicherheit und Zugriffsschutz"
+      - "Dass keine Daten mehr verarbeitet werden"
+      - "Dass lokale Modelle immer besser sind als Cloud-Modelle"
+      - "Dass sie nur im Internet funktionieren"
+    richtig: 1
+    erklaerung: "Wer lokal betreibt, ist selbst für Installation, Aktualisierung und Absicherung verantwortlich. Ohne das geht der Datenschutzgewinn verloren."

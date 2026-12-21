@@ -25,6 +25,14 @@
   </section>
 
   <section class="card">
+    <h2>Wie viel Erfahrung haben Sie mit KI?</h2>
+    <p class="muted small">Der Kurs beginnt dann an der passenden Stelle. Alle Stufen bleiben immer offen.</p>
+{% for key, s in course.stufen.items() %}
+    <label class="wahl"><input type="radio" name="erfahrung" value="{{ key }}"{% if loop.first %} checked{% endif %}> {{ s.symbol }} {{ s.titel }}</label>
+{% endfor %}
+  </section>
+
+  <section class="card">
     <h2>Was interessiert Sie?</h2>
     <p class="muted small">Dazu erscheinen zusätzliche Lektionen. Die Grundlagen bekommen alle.</p>
 {% for key, label in course.interessen.items() %}
@@ -66,8 +74,16 @@
     <label class="feld">Handynummer bzw. E-Mail-Adresse
       <input type="text" name="helfer_kontakt" maxlength="80" placeholder="z. B. 0170 1234567">
     </label>
-    <p class="fehler" data-fehler hidden></p>
+  <p class="fehler" data-fehler hidden></p>
   </section>
+{% if spiel %}
+
+  <section class="card">
+    <h2>Punkte und Erfolge</h2>
+    <label class="wahl"><input type="checkbox" name="spiel_an" checked> Punkte, Level und Erfolge anzeigen</label>
+    <p class="muted small">Ausgeschaltet läuft alles ohne Spielelemente; der Spielstand wird still weitergeführt.</p>
+  </section>
+{% endif %}
 
   <button type="button" class="btn big" data-speichern>✓ Speichern</button>
   <p class="ok" data-gespeichert hidden>✓ Gespeichert. <a href="./">Zur Übersicht</a></p>

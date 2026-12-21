@@ -1,0 +1,71 @@
+titel: "Skills bauen: Ihre Anweisungen zum Wiederverwenden"
+kurz: "Ein Skill ist ein getestetes Anweisungspaket, das Sie jederzeit erneut einsetzen."
+dauer: 11
+text: |
+  Sie haben vermutlich schon einen sehr guten Prompt (eine Anweisung an die KI) geschrieben und ihn beim nächsten Mal mühsam aus dem Gedächtnis rekonstruiert. Ein **Skill** löst das: ein gespeichertes, benanntes Anweisungspaket für genau eine Art von Aufgabe. Je nach App heißt es Skill, eigener GPT, Gem, Projekt, Agent oder einfach „benutzerdefinierte Anweisungen“. Das Prinzip ist überall gleich.
+
+  ## Der Aufbau eines guten Skills
+  - **Name:** kurz und eindeutig, zum Beispiel „Protokoll aus Notizen“.
+  - **Zweck und Einsatz:** Wofür ist der Skill da, und wann soll er verwendet werden?
+  - **Eingaben:** Was bekommt er von Ihnen (Rohnotizen, Mail, Tabelle)? Was fragt er nach, wenn etwas fehlt?
+  - **Schritte:** Die Arbeitsweise in nummerierter Reihenfolge.
+  - **Ausgabeformat:** Wie das Ergebnis aussehen soll, etwa Überschriften, Tabelle, Länge, Tonfall.
+  - **Beispiele:** Ein oder zwei gelungene Beispiele zeigen oft mehr als drei Absätze Beschreibung.
+  - **Grenzen („Tu nicht“):** Was der Skill nie tun soll, zum Beispiel keine Zahlen erfinden, nichts versenden, bei Unklarheit nachfragen.
+
+  ## In der App speichern
+  Legen Sie den Text dort ab, wo Ihre App wiederverwendbare Anweisungen vorsieht: als Skill, GPT, Gem, Projekt oder Anweisungsdatei. Der Vorteil: Sie müssen ihn nur noch aufrufen oder öffnen, und andere können ihn mitnutzen.
+
+  ## Mit drei Testfällen prüfen
+  Ein Skill ist erst gut, wenn er mehr als einen Fall besteht. Testen Sie mindestens:
+
+  - **Den Normalfall:** typische Eingabe, erwartetes Ergebnis.
+  - **Den schwierigen Fall:** unvollständige, unordentliche oder widersprüchliche Eingabe.
+  - **Den Fall außerhalb der Grenzen:** eine Bitte, die der Skill ablehnen oder nachfragen soll.
+
+  Notieren Sie, was schiefgeht, und ändern Sie **jeweils nur eine Sache** in der Anweisung. Sonst wissen Sie nicht, was geholfen hat.
+
+  ## Version führen
+  Hängen Sie an Ihren Skill eine Versionszeile an („Version 1.2, 14.03., Ausgabeformat um Tabelle erweitert“) und speichern Sie die letzte funktionierende Fassung. Wird eine Änderung schlechter, gehen Sie zurück.
+
+  ## Ein Beispiel
+  Der Skill „Wochenbericht Verein“: Eingabe sind Stichpunkte der Trainer. Schritte: gruppieren, Termine herausziehen, offene Fragen markieren. Ausgabe: ein Absatz je Gruppe plus Liste „Offen“. Grenze: keine Namen von Kindern nennen.
+
+  ## Häufige Anfängerfehler
+  - **Zu allgemein:** „Schreibe gute Texte“ sagt der KI nichts. „Schreibe für Vereinsmitglieder, höchstens 150 Wörter, freundlich, ohne Fachwörter“ schon.
+  - **Zu viele Aufgaben in einem Skill:** Ein Skill für Protokolle, Mails und Social Media wird unscharf. Besser drei kleine Skills mit je einem klaren Zweck.
+  - **Keine Grenzen:** Ohne „Tu nicht“ ergänzt die KI gern Lücken mit Erfundenem. Schreiben Sie ausdrücklich: „Wenn eine Angabe fehlt, frage nach.“
+  - **Keine Prüfung des Ergebnisses:** Auch ein guter Skill ersetzt Ihr Gegenlesen nicht.
+
+  Für Technikfans: In vielen Werkzeugen ist ein Skill eine einfache Textdatei, häufig SKILL.md genannt. Im Kopf der Datei stehen Name und eine kurze Beschreibung, wann der Skill passt; darunter folgen die Anweisungen. Die KI liest zunächst nur die Beschreibung und lädt den Rest erst, wenn die Aufgabe dazu passt. So lassen sich viele Skills halten, ohne den Kontext (den Arbeitsspeicher der KI für ein Gespräch) zu überladen.
+merksatz: "Ein Skill ist eine benannte Anweisung mit Zweck, Eingaben, Schritten, Format und Grenzen – erst nach drei Testfällen und mit Versionsstand verlässlich."
+uebung:
+  titel: "Ihren ersten Skill schreiben und testen"
+  schritte:
+    - "Wählen Sie die Aufgabe, die Sie in der letzten Lektion als besten Kandidaten bewertet haben (oder eine andere, die sich oft wiederholt)."
+    - "Kopieren Sie den Auftrag unten, setzen Sie ihn in {assistent} ein und beantworten Sie die Fragen der KI."
+    - "Speichern Sie das fertige Ergebnis dort, wo Ihre App Skills, Projekte oder Anweisungen ablegt, und versehen Sie es mit einer Versionszeile."
+    - "Testen Sie ihn mit den drei vorgeschlagenen Testfällen und verbessern Sie ihn einmal. Sie haben danach einen getesteten Skill in Version 1.1."
+  frage: "Ich möchte gemeinsam mit dir einen wiederverwendbaren Skill für eine Aufgabe entwerfen, die ich oft erledige. Stelle mir nacheinander, jeweils eine Frage auf einmal, alles, was du für folgende Bestandteile brauchst: Name, Zweck und Einsatzzeitpunkt, Eingaben, Arbeitsschritte, Ausgabeformat, ein Beispiel sowie Grenzen („Tu nicht“). Fasse am Ende alles als fertigen, kopierbaren Anweisungstext zusammen, mit Versionszeile am Ende. Schlage danach drei Testfälle vor: einen Normalfall, einen schwierigen Fall und einen Fall außerhalb der Grenzen. Beginne mit der Frage, welche Aufgabe der Skill übernehmen soll."
+quiz:
+  - frage: "Was gehört in jeden guten Skill?"
+    antworten:
+      - "Nur der Name, der Rest ergibt sich"
+      - "Zweck, Eingaben, Schritte, Ausgabeformat und Grenzen"
+      - "Möglichst viele Wiederholungen derselben Anweisung"
+    richtig: 2
+    erklaerung: "Diese Bausteine machen das Verhalten nachvollziehbar und wiederholbar. Beispiele verbessern es zusätzlich."
+  - frage: "Warum testen Sie einen Skill mit drei verschiedenen Fällen?"
+    antworten:
+      - "Weil die KI sonst beleidigt ist."
+      - "Weil ein Skill nur mit einem einzigen Beispiel meist gut aussieht, aber bei unordentlichen Eingaben oder Grenzfällen versagt."
+      - "Damit er möglichst lang wird."
+    richtig: 2
+    erklaerung: "Normalfall, schwieriger Fall und Grenzfall zeigen Schwächen, die ein einzelner Test verdeckt."
+  - frage: "Sie ändern drei Dinge auf einmal, und das Ergebnis wird schlechter. Was ist das Problem?"
+    antworten:
+      - "Man weiß nicht, welche Änderung schuld ist, und kann sie schlecht gezielt zurücknehmen."
+      - "Skills dürfen grundsätzlich nur einmal geändert werden."
+      - "Das Ergebnis hat nichts mit der Änderung zu tun."
+    richtig: 1
+    erklaerung: "Kleine Schritte und ein Versionsstand erlauben, gezielt zur letzten guten Fassung zurückzukehren."

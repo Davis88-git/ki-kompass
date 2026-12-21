@@ -1,0 +1,73 @@
+titel: "Welche Aufgaben lohnen Automatisierung?"
+kurz: "Aufgaben bewerten, in Schritte zerlegen und entscheiden, wo Sie selbst freigeben."
+dauer: 9
+text: |
+  Wer KI regelmäßig nutzt, ist irgendwann versucht, alles zu automatisieren. Das ist ein Fehler: Manches spart täglich eine halbe Stunde, anderes kostet mehr Einrichtungszeit, als es je einbringt. Bevor Sie etwas bauen, lohnt sich deshalb eine nüchterne Auswahl.
+
+  ## Drei Fragen für jede Aufgabe
+  Bewerten Sie jeden Kandidaten mit Punkten von 1 (niedrig) bis 3 (hoch):
+
+  - **Häufigkeit:** Wie oft fällt die Aufgabe an? Täglich ergibt 3 Punkte, wenige Male im Jahr 1 Punkt.
+  - **Dauer:** Wie lange dauert sie jedes Mal? Eine Stunde ergibt 3 Punkte, fünf Minuten 1 Punkt.
+  - **Risiko:** Wie teuer ist ein Fehler? Hier gilt es umgekehrt: Ein Fehler in einem internen Entwurf ist 3 Punkte (unkritisch), ein Fehler in einer Rechnung oder einer Kundenzusage nur 1 Punkt.
+
+  Multiplizieren Sie die drei Werte. Je höher das Ergebnis, desto besser der Kandidat. Die Zahlen sind keine Wissenschaft, sondern ein Gesprächsanlass mit sich selbst. Sie decken aber zuverlässig auf, dass die wöchentliche Terminabsprache mehr bringt als das seltene Jahresprojekt.
+
+  ## Aufgaben in Schritte zerlegen
+  „Den Newsletter schreiben“ ist keine Aufgabe, sondern ein Bündel. Zerlegen Sie es:
+
+  - Themen sammeln
+  - Texte entwerfen
+  - Fakten prüfen
+  - Bilder auswählen
+  - Freigabe einholen
+  - Versenden
+
+  Erst danach sehen Sie, welche Schritte sich gut an eine KI abgeben lassen (Themen sammeln, Entwurf) und welche Urteilskraft oder Verantwortung verlangen (Fakten prüfen, Freigabe, Versand).
+
+  ## Mensch im Loop
+  Der Begriff **„Mensch im Loop“** (englisch „human in the loop“) bedeutet: An definierten Stellen im Ablauf entscheidet ein Mensch, bevor es weitergeht. Legen Sie diese Kontrollpunkte bewusst fest, am besten vor jedem Schritt, der **nach außen wirkt** oder sich **nicht rückgängig machen lässt**: Nachricht senden, Geld bewegen, Daten löschen, etwas veröffentlichen.
+
+  Eine gute Faustregel: Die KI bereitet vor, Sie geben frei. Mit wachsendem Vertrauen und nachgewiesener Qualität können Sie einzelne Kontrollpunkte später lockern – nie am Anfang.
+
+  ## Ein Beispiel
+  Sie koordinieren einen Verein. Jeden Montag fassen Sie die Rückmeldungen zum Training zusammen (Häufigkeit 3, Dauer 2, Risiko 3, also 18 Punkte). Die jährliche Satzungsänderung (1 × 3 × 1 = 3 Punkte) wäre dagegen ein schlechter Kandidat. Beim Montagsbericht übernimmt die KI das Sammeln und den Entwurf; Sie lesen und versenden selbst.
+
+  ## Die Aufgabenliste
+  Führen Sie eine einfache Liste: Aufgabe, drei Bewertungen, Ergebnis, Status („Idee“, „im Test“, „läuft“). Sie wächst nebenbei und zeigt Ihnen, womit Sie als Nächstes beginnen.
+
+  ## Woran Sie schlechte Kandidaten erkennen
+  - **Die Aufgabe ist noch nicht verstanden.** Wenn Sie selbst nicht erklären können, was ein gutes Ergebnis ist, kann es auch keine KI. Erledigen Sie sie zuerst ein paarmal von Hand und schreiben Sie auf, was Sie tun.
+  - **Der Ablauf ändert sich ständig.** Dann müssen Sie die Anweisung dauernd anpassen, und der Gewinn verschwindet.
+  - **Die Prüfung dauert so lange wie die Arbeit.** Rechnen Sie das Kontrollieren immer mit ein: Spart die KI zehn Minuten, und Sie prüfen neun, lohnt es sich kaum.
+merksatz: "Automatisieren Sie, was häufig, zeitaufwendig und wenig riskant ist – und lassen Sie die KI vorbereiten, während Sie freigeben."
+uebung:
+  titel: "Drei Kandidaten bewerten"
+  schritte:
+    - "Notieren Sie drei Aufgaben aus Ihrem Alltag oder Ihrer Arbeit, die sich wiederholen."
+    - "Kopieren Sie den Auftrag unten, setzen Sie ihn in {assistent} ein und ersetzen Sie die Platzhalter in Klammern durch Ihre drei Aufgaben."
+    - "Prüfen Sie die Bewertung und korrigieren Sie Punkte, die nicht stimmen."
+    - "Wählen Sie den Kandidaten mit dem höchsten Ergebnis. Sie haben danach eine bewertete Aufgabenliste und einen klaren ersten Automatisierungskandidaten."
+  frage: "Ich möchte herausfinden, welche meiner wiederkehrenden Aufgaben sich für eine Automatisierung mit KI lohnen. Meine drei Kandidaten sind: (Aufgabe 1), (Aufgabe 2), (Aufgabe 3). Bitte frage mich für jede Aufgabe nacheinander nach Häufigkeit, Dauer und Fehlerrisiko. Bewerte dann jeweils mit 1 bis 3 Punkten (beim Risiko 3 = unkritisch), multipliziere die Werte und gib mir eine Tabelle. Zerlege den Gewinner anschließend in Einzelschritte und markiere, an welchen Stellen ich als Mensch freigeben sollte."
+quiz:
+  - frage: "Welche Aufgabe ist nach Häufigkeit, Dauer und Risiko der beste Automatisierungskandidat?"
+    antworten:
+      - "Eine einmalige Vertragsprüfung mit hohem Schadensrisiko"
+      - "Die wöchentliche Zusammenfassung interner Notizen, 30 Minuten Aufwand, Fehler unkritisch"
+      - "Eine Jahresabrechnung, die nur einmal im Jahr anfällt"
+    richtig: 2
+    erklaerung: "Hier sind Häufigkeit und Dauer hoch, das Risiko ist niedrig. Die anderen beiden sind selten oder teuer bei Fehlern."
+  - frage: "Wofür steht „Mensch im Loop“?"
+    antworten:
+      - "Die KI läuft in einer Endlosschleife."
+      - "Die KI arbeitet völlig ohne Aufsicht."
+      - "An festgelegten Stellen entscheidet ein Mensch, bevor der Ablauf weitergeht."
+    richtig: 3
+    erklaerung: "Kontrollpunkte vor Schritten mit Außenwirkung halten die Verantwortung beim Menschen."
+  - frage: "Warum zerlegen Sie eine Aufgabe zuerst in Einzelschritte?"
+    antworten:
+      - "Damit man sieht, welche Schritte die KI übernehmen kann und wo ein Mensch entscheiden muss."
+      - "Damit die Aufgabe länger dauert und gründlicher wird."
+      - "Weil die KI sonst gar nicht antwortet."
+    richtig: 1
+    erklaerung: "Erst die Zerlegung zeigt, welche Teile sich eignen und wo Freigaben nötig sind."

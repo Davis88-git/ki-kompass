@@ -1,0 +1,64 @@
+titel: "Dauerhafte Anweisungen und Gedächtnis"
+kurz: "Der KI einmal sagen, wie Sie es mögen – statt es in jedem Chat zu wiederholen."
+dauer: 8
+text: |
+  Sie kennen das: In jedem neuen Gespräch erklären Sie wieder, dass Sie „Sie“ statt „du“ möchten, dass die Antworten kurz sein sollen und dass Sie kein Fachchinesisch mögen. Das muss nicht sein. Fast alle Assistenten bieten Wege, die KI **dauerhaft** auf Sie einzustellen.
+
+  ## Drei Werkzeuge im Überblick
+  Die Namen unterscheiden sich je nach App und ändern sich gelegentlich, das Prinzip bleibt gleich:
+  - **Benutzerdefinierte Anweisungen** (oft „Personalisierung“ oder „Custom Instructions“): Ein Textfeld in den Einstellungen. Der Inhalt wird bei jedem neuen Chat automatisch mitgeschickt.
+  - **Gedächtnis (Memory):** Die KI merkt sich Dinge aus Ihren Gesprächen selbst, etwa „wohnt in einer Mietwohnung“ oder „kocht vegetarisch“. Manche Apps merken sich auch nur, wenn Sie ausdrücklich sagen: „Merke dir das.“
+  - **Projekte oder eigene Assistenten** (je nach App Projekte, GPTs, Gems, Spaces …): Ein eigener „Arbeitsraum“ für ein Thema, mit eigenen Anweisungen und oft hochgeladenen Unterlagen. Praktisch etwa für „Reiseplanung Italien“ oder „Briefe an die Hausverwaltung“.
+
+  ## Was gehört in die Anweisungen?
+  - **Sprache und Anrede:** „Antworte auf Deutsch und sieh mich mit Sie an.“
+  - **Stil:** „Kurz und sachlich, keine Floskeln, bei Fachbegriffen eine kurze Erklärung.“
+  - **Hintergrund:** „Ich bin Rentnerin, habe einen Garten und wenig Technikerfahrung.“
+  - **Tabus:** „Keine Emojis, keine Werbung, keine Lobhudelei.“
+  - **Arbeitsweise:** „Wenn meine Frage unklar ist, frage zuerst nach, bevor du antwortest.“
+
+  ## Was gehört NICHT hinein?
+  Alles, was Sie auch nicht in einen normalen Chat schreiben würden: **Passwörter, Kontonummern, Ausweisdaten, Gesundheitsdetails mit Namen**. Anweisungen und Gedächtnis werden dauerhaft gespeichert, und ein vergessener Eintrag wirkt jahrelang weiter. Auch Geheimnisse anderer Menschen haben dort nichts verloren.
+
+  ## Eine Beispielanweisung
+  „Ich bin kein Technikexperte. Antworte immer auf Deutsch, sieh mich mit Sie an und erkläre Fachwörter in einem Halbsatz. Halte Antworten unter 150 Wörtern, außer ich bitte um mehr. Wenn du etwas nicht sicher weißt, sag es offen, statt zu raten.“
+
+  Der letzte Satz ist Gold wert: Er bremst das selbstsichere Erfinden.
+
+  ## Ein Projekt als Beispiel
+  Angenommen, Sie planen eine Reise. Legen Sie ein Projekt „Italienreise“ an und schreiben Sie in dessen Anweisungen: „Wir sind zwei Erwachsene, reisen mit dem Zug, mögen ruhige Orte und haben ein Budget von mittlerer Höhe. Schlage nur Dinge vor, die ohne Auto erreichbar sind.“ Laden Sie bei Bedarf Buchungsbestätigungen hoch. Jeder neue Chat in diesem Projekt kennt dann den Rahmen, ohne dass Sie ihn wiederholen. Achten Sie dabei darauf, dass Unterlagen mit persönlichen Daten nicht unnötig im Projekt liegen bleiben.
+
+  ## Kontrollieren und aufräumen
+  Gedächtnis ist nur nützlich, wenn es stimmt. Schauen Sie deshalb gelegentlich in die Einstellungen: Dort sehen Sie meist eine Liste der gemerkten Dinge und können einzelne löschen oder alles abschalten. Falsche oder veraltete Einträge führen zu schiefen Antworten, etwa wenn die KI noch glaubt, Sie hätten einen Hund, der längst nicht mehr da ist. Wer unvoreingenommene Antworten möchte, nutzt einen **temporären Chat** ohne Gedächtnis.
+merksatz: "Einmal sauber einstellen statt immer neu erklären – aber nichts Geheimes speichern und das Gedächtnis ab und zu prüfen."
+uebung:
+  titel: "Ihre eigene Anweisung bauen"
+  schritte:
+    - "Öffnen Sie {assistent} und suchen Sie in den Einstellungen nach „Personalisierung“, „Anweisungen“ oder „Gedächtnis“."
+    - "Kopieren Sie die Frage unten und setzen Sie sie in {assistent} ein. Beantworten Sie die Rückfragen der KI kurz."
+    - "Tragen Sie die entstandene Anweisung in das passende Feld ein und stellen Sie danach in einem neuen Chat eine Alltagsfrage."
+    - "Prüfen Sie: Antwortet die KI jetzt so, wie Sie es wollten? Wenn nicht, schärfen Sie die Anweisung nach."
+  frage: "Hilf mir, eine kurze dauerhafte Anweisung für dich zu schreiben. Stelle mir nacheinander höchstens fünf Fragen zu Anrede, Antwortlänge, Stil, meinem Hintergrund[[ (ich bin {beruf})]] und Dingen, die ich nicht mag. Fasse danach alles in einem Text von höchstens 100 Wörtern zusammen, den ich kopieren kann. Nimm keine sensiblen Daten wie Passwörter oder Nummern auf."
+quiz:
+  - frage: "Was gehört NICHT in dauerhafte Anweisungen oder das Gedächtnis?"
+    antworten:
+      - "Ihre bevorzugte Anrede"
+      - "Ihr Online-Banking-Passwort"
+      - "Ihr Wunsch nach kurzen Antworten"
+    richtig: 2
+    erklaerung: "Was dauerhaft gespeichert wird, wirkt lange nach. Passwörter und Nummern gehören nie in eine KI."
+  - frage: "Die KI redet plötzlich über einen Hund, den Sie nicht mehr haben. Woran liegt das vermutlich?"
+    antworten:
+      - "Ein veralteter Eintrag im Gedächtnis"
+      - "Die KI liest Ihre Gedanken"
+      - "Ein Fehler Ihres Handys"
+      - "Die KI hat Sie mit jemand anderem verwechselt"
+    richtig: 1
+    erklaerung: "Gemerkte Informationen können veralten. Schauen Sie in die Gedächtnis-Einstellungen und löschen Sie falsche Einträge."
+  - frage: "Wofür eignen sich Projekte oder eigene Assistenten (GPTs, Gems, Spaces …) besonders?"
+    antworten:
+      - "Für ein Thema, das Sie öfter bearbeiten, mit eigenen Anweisungen und Unterlagen"
+      - "Um die KI schneller rechnen zu lassen"
+      - "Um das Internet abzuschalten"
+    richtig: 1
+    erklaerung: "Ein Projekt bündelt Anweisungen und Material für ein wiederkehrendes Thema, sodass Sie nicht jedes Mal neu anfangen."

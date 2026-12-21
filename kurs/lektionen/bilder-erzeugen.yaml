@@ -1,0 +1,64 @@
+titel: "Bilder mit KI erzeugen und bearbeiten"
+kurz: "Gute Bildbeschreibungen schreiben, verbessern – und Rechte und Kennzeichnung beachten."
+dauer: 8
+text: |
+  Viele Assistenten können nicht nur Texte, sondern auch **Bilder erzeugen**: Einladungskarten, Illustrationen, Ideen für die Gartengestaltung oder ein Motiv für die Geburtstagskarte. Manche Apps haben dafür einen eigenen Bereich, bei anderen schreiben Sie einfach „Erstelle ein Bild von …“. Nicht jede App oder jeder Tarif bietet das an.
+
+  ## Eine gute Bildbeschreibung
+  Die KI malt nur, was Sie beschreiben. Hilfreich sind fünf Bausteine:
+  - **Motiv:** Was ist zu sehen? „Ein alter Apfelbaum mit einer Holzbank“
+  - **Stil:** „Aquarell“, „Foto“, „Bleistiftzeichnung“, „Kinderbuch-Illustration“
+  - **Licht und Stimmung:** „warmes Abendlicht“, „nebliger Morgen“
+  - **Bildaufbau und Format:** „Querformat“, „von weitem“, „Nahaufnahme“, „quadratisch für eine Karte“
+  - **Besonderes:** Farben, Jahreszeit, was NICHT zu sehen sein soll
+
+  Vorher: „Garten.“
+  Nachher: „Aquarell eines kleinen Bauerngartens im Spätsommer mit Sonnenblumen und einer Holzbank, warmes Abendlicht, Querformat, ohne Menschen.“
+
+  ## Schrittweise verbessern
+  Wie beim Fragen gilt: Das erste Bild ist ein Entwurf. Sagen Sie, was sich ändern soll: „Gleiches Bild, aber die Bank soll blau sein.“ „Mehr Blumen, weniger Himmel.“ „Etwas ruhiger und heller.“ Ändern Sie nur ein oder zwei Dinge pro Runde, sonst wird das Ergebnis schwer steuerbar.
+
+  ## Typische Schwächen
+  - **Hände und Finger** sind oft verformt oder haben die falsche Anzahl.
+  - **Text im Bild** (Schilder, Beschriftungen, Glückwünsche) wird häufig fehlerhaft oder unleserlich. Setzen Sie Schrift lieber später selbst in einem Programm ein.
+  - **Details und Logik:** Uhren, Spiegelungen, Besteck oder Musikinstrumente stimmen manchmal nicht.
+  - **Echtes ist nicht garantiert:** Ein „Foto“ der KI zeigt keine wahre Szene.
+
+  ## Eigene Fotos bearbeiten
+  Mit einem hochgeladenen Foto können Sie Änderungen beauftragen: „Entferne die Mülltonne im Hintergrund.“ „Mache daraus eine Bleistiftzeichnung.“ „Der Himmel soll bedeckt statt sonnig sein.“ Vergleichen Sie das Ergebnis genau mit dem Original, denn die KI verändert manchmal mehr als gewünscht, etwa Gesichter oder Details. Für Erinnerungsfotos, die Sie später brauchen, bewahren Sie immer das Original auf.
+
+  ## Rechte, Kennzeichnung, Personen
+  - Prüfen Sie die **Nutzungsbedingungen** Ihrer App: Was darf mit den Bildern geschehen, auch geschäftlich?
+  - **Kennzeichnen** Sie KI-Bilder, wenn sie veröffentlicht werden oder wenn Betrachter sonst getäuscht werden könnten. Gerade realistische Bilder können für echte Aufnahmen gehalten werden.
+  - Erzeugen Sie **keine Bilder echter Personen** ohne deren Einwilligung, erst recht keine peinlichen oder täuschenden Darstellungen. Das kann Persönlichkeitsrechte verletzen.
+  - Beim **Bearbeiten eigener Fotos** (Hintergrund ersetzen, Objekte entfernen, Stil ändern) gelten die Regeln der Datenschutz-Lektion: Fotos von Dritten, Kindern oder Ausweisen gehören nicht hochgeladen.
+merksatz: "Motiv, Stil, Licht, Format beschreiben, in kleinen Schritten verbessern – und echte Personen, Rechte und Kennzeichnung beachten."
+uebung:
+  titel: "Ein Bild in drei Runden"
+  schritte:
+    - "Öffnen Sie {assistent} (oder den Bildbereich der App). Falls Ihre App keine Bilder erzeugen kann, probieren Sie es mit der Beschreibung des Bildes und lesen Sie diese kritisch."
+    - "Kopieren Sie die Frage unten, passen Sie das Motiv an und senden Sie sie ab."
+    - "Verbessern Sie das Ergebnis in zwei weiteren Runden mit je einer kleinen Änderung."
+    - "Vergleichen Sie die drei Bilder: Was hat sich verbessert, was ist falsch geblieben (Hände, Text, Details)?"
+  frage: "Erstelle ein Bild: Eine gemütliche Terrasse im Sommer[[ für jemanden mit dem Hobby {hobbys}]], Stil Aquarell, warmes Abendlicht, Querformat, ohne Menschen und ohne Schrift im Bild. Zeige mir danach in einem Satz, welche Änderung du als nächstes vorschlagen würdest."
+quiz:
+  - frage: "Welche Bildbeschreibung führt wahrscheinlich zum besseren Ergebnis?"
+    antworten:
+      - "„Kinderbuch-Illustration eines Fuchses im Herbstwald, weiches Morgenlicht, quadratisches Format“"
+      - "„Schönes Bild“"
+    richtig: 1
+    erklaerung: "Motiv, Stil, Licht und Format geben der KI klare Vorgaben, mit denen sie arbeiten kann."
+  - frage: "Was misslingt KI-Bildern häufig?"
+    antworten:
+      - "Farben"
+      - "Text im Bild und Hände"
+      - "Landschaften"
+    richtig: 2
+    erklaerung: "Schrift und Finger sind klassische Schwachstellen. Prüfen Sie diese Stellen genau oder ergänzen Sie Text später selbst."
+  - frage: "Sie möchten ein täuschend echtes Bild eines Nachbarn erzeugen und veröffentlichen. Was gilt?"
+    antworten:
+      - "Das ist unproblematisch, es ist ja nur KI"
+      - "Nur mit dessen Einwilligung und mit Kennzeichnung als KI-Bild"
+      - "Es reicht, den Namen zu ändern"
+    richtig: 2
+    erklaerung: "Bilder echter Personen berühren Persönlichkeitsrechte. Ohne Einwilligung lassen Sie es, und realistische KI-Bilder sollten Sie kennzeichnen."

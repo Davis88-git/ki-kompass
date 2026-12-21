@@ -4,6 +4,7 @@
   var SIZE = "kompass-schrift";
   var HINT = "kompass-hinweis-weg";
   var PROFIL = "kompass-profil";
+  var SPIEL = "kompass-spiel";
   var WELCOME = "kompass-willkommen-weg";
   var SIZES = [100, 112, 125, 140, 160];
   var TEXT_FIELDS = ["vorname", "alter", "beruf", "hobbys", "familie", "helfer_name", "helfer_weg", "helfer_kontakt"];
@@ -35,6 +36,8 @@
   var interessen = daten.interessen || {};
   var assistenten = daten.assistenten || {};
   var standard = daten.standard || "";
+  var stufenKeys = (daten.stufen || []).map(function (s) { return s.key; });
+  var spiel = daten.spiel || null;
 
   // ---- Profil (nur lokal; Daten aus Links werden genauso geprüft) ----
   function clean(p) {
@@ -47,6 +50,8 @@
       : [];
     if (WEGE.indexOf(out.helfer_weg) === -1) out.helfer_weg = "whatsapp";
     out.alter = out.alter.replace(/\D/g, "").slice(0, 3);
+    out.erfahrung = stufenKeys.indexOf(p.erfahrung) !== -1 ? p.erfahrung : (stufenKeys[0] || "");
+    out.spiel = p.spiel === "aus" ? "aus" : "";
     return out;
   }
   var profil = clean(load(PROFIL, null));
@@ -58,8 +63,10 @@
     all("[data-profil-hinweis]").forEach(function (el) { el.hidden = true; });
     on(willkommen.querySelector("[data-willkommen-los]"), function () {
       var a = willkommen.querySelector('[name="w-assistent"]:checked');
+      var e = willkommen.querySelector('[name="w-erfahrung"]:checked');
       var p = clean({
         assistent: a ? a.value : standard,
+        erfahrung: e ? e.value : "",
         interessen: all('[name="w-interessen"]:checked', willkommen).map(function (el) { return el.value; })
       });
       save(PROFIL, p);
@@ -202,8 +209,13 @@
       : order.length + " Lektionen · jede dauert nur ein paar Minuten";
   });
   var weiter = document.querySelector("[data-weiter]");
+  var stufeVon = {};
+  lektionen.forEach(function (l) { stufeVon[l.id] = l.stufe; });
+  var minStufe = profil && profil.erfahrung ? Math.max(0, stufenKeys.indexOf(profil.erfahrung)) : 0;
+  var offen = order.filter(function (id) { return !isDone(id); });
+  // Wer als Fortgeschrittener/Experte startet, bekommt zuerst Lektionen der eigenen Stufe vorgeschlagen.
+  var next = offen.filter(function (id) { return stufenKeys.indexOf(stufeVon[id]) >= minStufe; })[0] || offen[0];
   if (weiter) {
-    var next = order.filter(function (id) { return !isDone(id); })[0];
     if (!next) {
       weiter.href = "nachrichten.html";
       weiter.textContent = "🎉 Alles geschafft! Zu den Nachrichten der Woche";
@@ -213,6 +225,17 @@
         (order.indexOf(next) + 1) + ": " + (titel[next] || "");
     }
   }
+  // Stufen: aktuelle offen, übrige eingeklappt; Fortschritt je Stufe
+  var aktuelleStufe = next ? stufeVon[next] : (stufenKeys[minStufe] || "");
+  all("[data-stufe]").forEach(function (det) {
+    if (det.tagName !== "DETAILS") return;
+    var lis = all("[data-lektion]", det);
+    if (!lis.length) { det.hidden = true; return; }
+    var fertig = lis.filter(function (li) { return isDone(li.getAttribute("data-lektion")); }).length;
+    det.open = det.getAttribute("data-stufe") === aktuelleStufe || stufenKeys.length < 2;
+    var text = det.querySelector("[data-stufe-text]");
+    if (text) text.textContent = fertig + " von " + lis.length + " erledigt";
+  });
 
   // Lektionsseite: Position und Nachbarn passend zum Profil
   all("[data-position]").forEach(function (el) {
@@ -238,7 +261,10 @@
       }
     }
     on(link, function () {
+      var frisch = load(DONE, []);
+      if (Array.isArray(frisch)) done = frisch;
       if (!isDone(id)) { done.push(id); save(DONE, done); }
+      if (spiel) lektionFertig(id);
     });
   });
   all("[data-zuruecksetzen]").forEach(function (btn) {
@@ -250,8 +276,466 @@
     });
   });
 
+  // ---- Spiel: Punkte, Level, Erfolge, Missionen (Regeln aus kurs/spiel.yaml, Stand nur lokal) ----
+  var stand = null;
+  var batch = null;
+
+  function neuerStand() {
+    return { xp: 0, lek: [], antw: {}, quiz: {}, perfekt: [], ueb: {}, prompts: 0, notiz: { tag: "", n: 0 },
+             mis: {}, erf: {}, tage: 0, serie: 0, beste: 0, letzter: "", msg: [] };
+  }
+  function obj(value) { return value && typeof value === "object" && !Array.isArray(value) ? value : {}; }
+  function zahl(value) { return typeof value === "number" && isFinite(value) && value >= 0 ? Math.floor(value) : 0; }
+  function ids(value) {
+    return Array.isArray(value) ? value.filter(function (x) { return typeof x === "string" && x.length < 80; }).slice(0, 500) : [];
+  }
+  // Prüft einen Spielstand aus dem Speicher oder aus einem Sicherungs-Code (nur bekannte Felder und Typen).
+  function cleanStand(raw) {
+    var s = neuerStand();
+    raw = obj(raw);
+    s.xp = zahl(raw.xp);
+    s.lek = ids(raw.lek);
+    s.perfekt = ids(raw.perfekt);
+    s.prompts = zahl(raw.prompts);
+    s.tage = zahl(raw.tage);
+    s.serie = zahl(raw.serie);
+    s.beste = zahl(raw.beste);
+    s.letzter = /^\d{4}-\d{2}-\d{2}$/.test(raw.letzter) ? raw.letzter : "";
+    Object.keys(obj(raw.antw)).slice(0, 1000).forEach(function (k) { s.antw[k] = raw.antw[k] === true; });
+    Object.keys(obj(raw.quiz)).slice(0, 1000).forEach(function (k) { if (raw.quiz[k] === 1) s.quiz[k] = 1; });
+    Object.keys(obj(raw.ueb)).slice(0, 500).forEach(function (k) { var r = zahl(raw.ueb[k]); if (r >= 1 && r <= 3) s.ueb[k] = r; });
+    Object.keys(obj(raw.erf)).slice(0, 500).forEach(function (k) { if (typeof raw.erf[k] === "string") s.erf[k] = raw.erf[k].slice(0, 10); });
+    Object.keys(obj(raw.mis)).slice(0, 500).forEach(function (k) {
+      var m = obj(raw.mis[k]), r = zahl(m.r);
+      if (r >= 1 && r <= 3) s.mis[k] = { r: r, n: typeof m.n === "string" ? m.n.slice(0, 400) : "", t: typeof m.t === "string" ? m.t.slice(0, 10) : "" };
+    });
+    var n = obj(raw.notiz);
+    s.notiz = { tag: typeof n.tag === "string" ? n.tag.slice(0, 10) : "", n: zahl(n.n) };
+    s.msg = Array.isArray(raw.msg) ? raw.msg.filter(function (m) { return m && typeof m.titel === "string"; }).slice(0, 20) : [];
+    return s;
+  }
+
+  function datum(d) {
+    function zwei(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + zwei(d.getMonth() + 1) + "-" + zwei(d.getDate());
+  }
+  function heute() { return datum(new Date()); }
+  function gestern() { var d = new Date(); return datum(new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1)); }
+  function datumLesbar(iso) { var t = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ""); return t ? t[3] + "." + t[2] + "." + t[1] : ""; }
+
+  function levelIndex(xp) {
+    var idx = 0;
+    spiel.level.forEach(function (lv, i) { if (xp >= lv.ab) idx = i; });
+    return idx;
+  }
+
+  function lektionenSichtbar() { return lektionen.filter(sichtbar); }
+
+  function zaehler() {
+    var z = { xp: stand.xp, level: levelIndex(stand.xp) + 1, prompts: stand.prompts, tage: stand.tage, serie: stand.beste,
+              quiz_richtig: Object.keys(stand.quiz).length, quiz_perfekt: stand.perfekt.length,
+              uebungen: Object.keys(stand.ueb).length, missionen: Object.keys(stand.mis).length };
+    z.rueckmeldungen = z.uebungen + z.missionen;
+    z.lektionen = 0;
+    var sicht = lektionenSichtbar();
+    sicht.forEach(function (l) {
+      if (!isDone(l.id)) return;
+      z.lektionen++;
+      z["lektionen_" + l.stufe] = (z["lektionen_" + l.stufe] || 0) + 1;
+    });
+    var module = {}, stufen = {};
+    sicht.forEach(function (l) {
+      module[l.modul] = module[l.modul] !== false && isDone(l.id);
+      stufen[l.stufe] = stufen[l.stufe] !== false && isDone(l.id);
+    });
+    z.module = Object.keys(module).filter(function (k) { return module[k]; }).length;
+    z.stufen = Object.keys(stufen).filter(function (k) { return stufen[k]; }).length;
+    spiel.missionen.forEach(function (m) {
+      if (!stand.mis[m.id]) return;
+      m.tags.forEach(function (t) { z["mission_" + t] = (z["mission_" + t] || 0) + 1; });
+    });
+    return z;
+  }
+
+  function sichern() { save(SPIEL, stand); }
+
+  // Andere Tabs oder zurückgeholte Seiten (bfcache) können den Stand verändert haben: vor jeder Aktion neu lesen.
+  function neuLaden() {
+    stand = cleanStand(load(SPIEL, null));
+    var d = load(DONE, []);
+    if (Array.isArray(d)) done = d;
+  }
+
+  function melde(titel, text, klasse) { stand.msg.push({ titel: titel, text: text || "", klasse: klasse || "" }); }
+
+  var toastQueue = [];
+  var toastLaeuft = false;
+  function naechsterToast() {
+    var box = document.querySelector("[data-toasts]");
+    var m = toastQueue.shift();
+    if (!m || !box || document.documentElement.classList.contains("spiel-aus")) { toastLaeuft = false; return; }
+    toastLaeuft = true;
+    var d = document.createElement("div");
+    d.className = "toast " + (m.klasse || "");
+    var strong = document.createElement("strong");
+    strong.textContent = m.titel;
+    d.appendChild(strong);
+    if (m.text) {
+      var span = document.createElement("span");
+      span.textContent = m.text;
+      d.appendChild(span);
+    }
+    var fertig = false;
+    function weg() {
+      if (fertig) return;
+      fertig = true;
+      d.remove();
+      setTimeout(naechsterToast, 250);
+    }
+    on(d, weg);
+    box.appendChild(d);
+    setTimeout(weg, m.klasse === "gross" ? 5000 : 3500);
+  }
+  // Meldungen nacheinander zeigen, damit sie den Inhalt nicht verdecken
+  function zeigeToast(m) {
+    toastQueue.push(m);
+    if (!toastLaeuft) naechsterToast();
+  }
+  function zeigeMeldungen() {
+    var queue = stand.msg;
+    stand.msg = [];
+    sichern();
+    queue.forEach(zeigeToast);
+  }
+
+  function erfolgePruefen(still) {
+    var z = zaehler(), neu = true;
+    while (neu) {
+      neu = false;
+      spiel.erfolge.forEach(function (e) {
+        if (stand.erf[e.id] || !(z[e.zaehler] >= e.min)) return;
+        stand.erf[e.id] = heute();
+        stand.xp += e.punkte;
+        neu = true;
+        if (!still) melde(e.symbol + " Erfolg: " + e.titel, e.punkte ? "+" + e.punkte + " Punkte" : "", "erfolg-toast");
+        z = zaehler();
+      });
+    }
+  }
+
+  function tagesbonus() {
+    var t = heute();
+    if (stand.letzter === t) return;
+    stand.serie = stand.letzter === gestern() ? stand.serie + 1 : 1;
+    stand.beste = Math.max(stand.beste, stand.serie);
+    stand.tage++;
+    stand.letzter = t;
+    stand.xp += spiel.punkte.tag;
+    batch.xp += spiel.punkte.tag;
+    batch.gruende.push("Tagesbonus");
+  }
+
+  // Führt eine belohnte Aktion aus; danach Erfolge, Level-Aufstieg und Meldungen.
+  // direkt=false: Meldungen erscheinen erst auf der nächsten Seite (z. B. beim Weiterklicken).
+  function aktion(fn, direkt) {
+    neuLaden();
+    batch = { xp: 0, gruende: [] };
+    var vorher = levelIndex(stand.xp);
+    tagesbonus();
+    fn();
+    var xpMelden = batch.xp;
+    var gruende = batch.gruende;
+    erfolgePruefen(false);
+    var nachher = levelIndex(stand.xp);
+    if (xpMelden > 0) stand.msg.unshift({ titel: "+" + xpMelden + " Punkte", text: gruende.join(" · "), klasse: "" });
+    if (nachher > vorher) {
+      var lv = spiel.level[nachher];
+      melde(lv.symbol + " Level " + (nachher + 1) + ": " + lv.titel + "!", "Glückwunsch – weiter so!", "gross");
+    }
+    sichern();
+    batch = null;
+    zeichne();
+    if (direkt !== false) zeigeMeldungen();
+  }
+
+  function punkte(n, grund) {
+    if (!(n > 0)) return;
+    stand.xp += n;
+    batch.xp += n;
+    if (grund) batch.gruende.push(grund);
+  }
+
+  function lektionFertig(id) {
+    neuLaden();
+    if (stand.lek.indexOf(id) !== -1) return;
+    var l = lektionen.filter(function (x) { return x.id === id; })[0];
+    aktion(function () {
+      stand.lek.push(id);
+      punkte(spiel.punkte.lektion[l ? l.stufe : stufenKeys[0]] || 0, "Lektion erledigt");
+    }, false);
+  }
+
+  function quizAntwort(lektionId, index, anzahl, richtig) {
+    neuLaden();
+    var key = lektionId + ":" + index;
+    if (has(stand.antw, key)) return;
+    aktion(function () {
+      stand.antw[key] = richtig;
+      if (richtig) {
+        stand.quiz[key] = 1;
+        punkte(spiel.punkte.quiz_richtig, "Quizfrage richtig");
+      }
+      var alle = true;
+      for (var i = 0; i < anzahl; i++) if (stand.antw[lektionId + ":" + i] !== true) alle = false;
+      if (alle && stand.perfekt.indexOf(lektionId) === -1) {
+        stand.perfekt.push(lektionId);
+        punkte(spiel.punkte.quiz_perfekt, "Quiz perfekt");
+      }
+    });
+  }
+
+  function uebungBewerten(lektionId, bewertung, mitPrompt) {
+    aktion(function () {
+      var erstmals = !has(stand.ueb, lektionId);
+      stand.ueb[lektionId] = bewertung;
+      if (!erstmals) return;
+      punkte(spiel.punkte.uebung, "Übung ausprobiert");
+      if (mitPrompt) stand.prompts++;
+    });
+  }
+
+  function missionFertig(id, bewertung, notiz) {
+    neuLaden();
+    var m = spiel.missionen.filter(function (x) { return x.id === id; })[0];
+    if (!m || stand.mis[id]) return;
+    aktion(function () {
+      stand.mis[id] = { r: bewertung, n: notiz.slice(0, 400), t: heute() };
+      stand.prompts += m.prompts;
+      punkte(m.xp, "Mission erledigt");
+    });
+  }
+
+  function promptNotiz() {
+    aktion(function () {
+      stand.prompts++;
+      if (stand.notiz.tag !== heute()) stand.notiz = { tag: heute(), n: 0 };
+      if (stand.notiz.n < spiel.punkte.prompt_notiz_pro_tag) {
+        stand.notiz.n++;
+        punkte(spiel.punkte.prompt_notiz, "Prompt #" + stand.prompts);
+      } else {
+        melde("💬 Prompt #" + stand.prompts, "Heute gibt es keine Punkte mehr dafür – es zählt trotzdem für Erfolge.");
+      }
+    });
+  }
+
+  var SMILEY = { 1: "😕 Hat nicht geklappt", 2: "🙂 Ging so", 3: "😀 Hat gut geklappt" };
+
+  function setText(selector, text) { all(selector).forEach(function (el) { el.textContent = text; }); }
+
+  function zeichne() {
+    var z = zaehler();
+    var idx = z.level - 1;
+    var cur = spiel.level[idx];
+    var nxt = spiel.level[idx + 1];
+    all("[data-chip]").forEach(function (el) { el.hidden = false; });
+    setText("[data-chip-text]", "Lv " + z.level);
+    setText("[data-level-symbol]", cur.symbol);
+    setText("[data-level-titel]", cur.titel);
+    setText("[data-level-kurz]", "Level " + z.level + " · " + cur.titel);
+    setText("[data-level-nummer]", "Level " + z.level + " von " + spiel.level.length);
+    setText("[data-level-text]", nxt
+      ? stand.xp + " Punkte · noch " + (nxt.ab - stand.xp) + " bis Level " + (z.level + 1) + ": " + nxt.titel
+      : stand.xp + " Punkte · höchstes Level erreicht!");
+    all("[data-level-fortschritt]").forEach(function (p) {
+      p.max = nxt ? nxt.ab - cur.ab : 1;
+      p.value = nxt ? stand.xp - cur.ab : 1;
+    });
+    var aktiv = stand.letzter === heute() || stand.letzter === gestern();
+    setText("[data-serie-text]", aktiv && stand.serie > 1
+      ? "🔥 " + stand.serie + " Tage in Folge · Erfolge, Missionen und Punkte ansehen →"
+      : "🏆 Erfolge, Missionen und Punkte ansehen →");
+    all("[data-stat]").forEach(function (el) {
+      var key = el.getAttribute("data-stat");
+      el.textContent = String(key === "erfolge" ? Object.keys(stand.erf).length : (key === "serie" ? (aktiv ? stand.serie : 0) : z[key] || 0));
+    });
+    all("[data-erfolg]").forEach(function (card) {
+      var e = spiel.erfolge.filter(function (x) { return x.id === card.getAttribute("data-erfolg"); })[0];
+      if (!e) return;
+      var frei = !!stand.erf[e.id];
+      card.classList.toggle("frei", frei);
+      card.classList.toggle("gesperrt", !frei);
+      var titelEl = card.querySelector("[data-erfolg-titel]");
+      var textEl = card.querySelector("[data-erfolg-beschreibung]");
+      if (frei || !e.geheim) {
+        titelEl.textContent = titelEl.getAttribute("data-echt");
+        textEl.textContent = textEl.getAttribute("data-echt");
+      }
+      var bar = card.querySelector("[data-erfolg-fortschritt]");
+      if (bar) bar.value = Math.min(z[e.zaehler] || 0, e.min);
+      var status = card.querySelector("[data-erfolg-status]");
+      if (status) {
+        status.textContent = frei ? "✓ freigeschaltet am " + datumLesbar(stand.erf[e.id]) + (e.punkte ? " · +" + e.punkte + " Punkte" : "")
+          : (e.geheim ? "" : Math.min(z[e.zaehler] || 0, e.min) + " von " + e.min + (e.punkte ? " · +" + e.punkte + " Punkte" : ""));
+      }
+    });
+    // Freigeschaltete zuerst, dann nach Fortschritt, Geheime zuletzt
+    all("[data-erfolge]").forEach(function (list) {
+      function rang(card) {
+        var e = spiel.erfolge.filter(function (x) { return x.id === card.getAttribute("data-erfolg"); })[0];
+        if (stand.erf[e.id]) return -1;
+        if (e.geheim) return 2;
+        return 1 - Math.min(z[e.zaehler] || 0, e.min) / e.min;
+      }
+      all("[data-erfolg]", list)
+        .map(function (card, i) { return { card: card, r: rang(card), i: i }; })
+        .sort(function (a, b) { return a.r - b.r || a.i - b.i; })
+        .forEach(function (x) { list.appendChild(x.card); });
+    });
+    all("[data-level-zeile]").forEach(function (li) {
+      li.classList.toggle("aktuell", Number(li.getAttribute("data-level-zeile")) === z.level);
+    });
+    var rest = Math.max(0, spiel.punkte.prompt_notiz_pro_tag - (stand.notiz.tag === heute() ? stand.notiz.n : 0));
+    setText("[data-prompt-text]", "Bisher " + stand.prompts + " Prompt" + (stand.prompts === 1 ? "" : "s") + " gemeldet. Heute noch " +
+      rest + " Eintr" + (rest === 1 ? "ag" : "äge") + " mit Punkten.");
+  }
+
+  function spielSeite() {
+    // Lektion: Vorschau der Punkte
+    var lektionEl = document.querySelector("[data-lektion-id]");
+    all("[data-xp-hinweis]").forEach(function (el) {
+      var id = lektionEl ? lektionEl.getAttribute("data-lektion-id") : "";
+      var n = spiel.punkte.lektion[el.getAttribute("data-stufe")] || 0;
+      if (id && stand.lek.indexOf(id) === -1 && n) {
+        el.textContent = "⭐ Für diese Lektion: +" + n + " Punkte";
+        el.hidden = false;
+      }
+    });
+    // Übungs-Rückmeldung
+    all("[data-uebung]").forEach(function (box) {
+      var id = box.getAttribute("data-uebung");
+      var ok = box.querySelector("[data-uebung-ok]");
+      var buttons = all("[data-bewertung]", box);
+      function zeige() {
+        var r = stand.ueb[id];
+        buttons.forEach(function (b) { b.classList.toggle("gewaehlt", Number(b.getAttribute("data-bewertung")) === r); });
+        if (r) { ok.textContent = "✓ Danke für die Rückmeldung: " + SMILEY[r]; ok.hidden = false; }
+      }
+      buttons.forEach(function (b) {
+        on(b, function () {
+          uebungBewerten(id, Number(b.getAttribute("data-bewertung")), box.hasAttribute("data-prompt"));
+          zeige();
+        });
+      });
+      zeige();
+    });
+    // Missionen
+    all("[data-mission]").forEach(function (det) {
+      var id = det.getAttribute("data-mission");
+      var form = det.querySelector("[data-mission-form]");
+      var fertig = det.querySelector("[data-mission-fertig]");
+      var erledigt = det.querySelector("[data-mission-erledigt]");
+      var status = det.querySelector("[data-mission-status]");
+      var gewaehlt = 0;
+      function zeigeErledigt() {
+        var m = stand.mis[id];
+        det.classList.add("erledigt");
+        form.hidden = true;
+        status.textContent = " · ✓ erledigt";
+        erledigt.textContent = "✓ Erledigt am " + datumLesbar(m.t) + " – " + SMILEY[m.r] + (m.n ? "\nNotiz: " + m.n : "");
+        erledigt.style.whiteSpace = "pre-wrap";
+        erledigt.hidden = false;
+      }
+      if (stand.mis[id]) { zeigeErledigt(); return; }
+      var buttons = all("[data-bewertung]", det);
+      buttons.forEach(function (b) {
+        on(b, function () {
+          gewaehlt = Number(b.getAttribute("data-bewertung"));
+          buttons.forEach(function (x) { x.classList.toggle("gewaehlt", x === b); });
+          fertig.disabled = false;
+        });
+      });
+      on(fertig, function () {
+        if (!gewaehlt) return;
+        var feld = det.querySelector('[name="notiz"]');
+        missionFertig(id, gewaehlt, feld ? feld.value.trim() : "");
+        zeigeErledigt();
+      });
+    });
+    all("[data-prompt-notiz]").forEach(function (b) { on(b, promptNotiz); });
+
+    // Sicherung
+    var status = document.querySelector("[data-sicherung-status]");
+    function sagt(text) { if (status) { status.textContent = text; status.hidden = false; } }
+    all("[data-sichern]").forEach(function (b) {
+      on(b, function () {
+        var code = "KK1." + encode({ s: JSON.stringify(stand), d: JSON.stringify(done) });
+        kopieren(code, null, function () { sagt("✓ Code kopiert. Auf dem anderen Gerät hier einsetzen."); });
+      });
+    });
+    all("[data-wiederherstellen]").forEach(function (b) {
+      on(b, function () {
+        var feld = document.querySelector("[data-wiederherstellen-feld]");
+        var text = (feld ? feld.value : "").trim();
+        var match = /^KK1\.([A-Za-z0-9_-]+)$/.exec(text);
+        var payload = null;
+        try {
+          if (match) {
+            var b64 = match[1].replace(/-/g, "+").replace(/_/g, "/");
+            while (b64.length % 4) b64 += "=";
+            var bin = atob(b64), bytes = new Uint8Array(bin.length);
+            for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            payload = JSON.parse(new TextDecoder().decode(bytes));
+          }
+        } catch (e) { payload = null; }
+        if (!payload) { sagt("Das ist kein gültiger Spielstand-Code."); return; }
+        var neu, erledigt;
+        try { neu = cleanStand(JSON.parse(payload.s)); erledigt = ids(JSON.parse(payload.d)); } catch (e) { sagt("Der Code ist beschädigt."); return; }
+        if (!window.confirm("Aktuellen Spielstand und Lektions-Häkchen durch den Code ersetzen?")) return;
+        neu.msg = [];
+        stand = neu;
+        done = erledigt;
+        save(DONE, done);
+        sichern();
+        location.reload();
+      });
+    });
+    all("[data-spiel-zuruecksetzen]").forEach(function (b) {
+      on(b, function () {
+        if (!window.confirm("Punkte, Level, Erfolge und Missions-Notizen wirklich löschen? Die Lektions-Häkchen bleiben.")) return;
+        stand = neuerStand();
+        sichern();
+        location.reload();
+      });
+    });
+  }
+
+  if (spiel) {
+    var gespeichert = load(SPIEL, null);
+    stand = cleanStand(gespeichert);
+    // Erster Start mit Spiel: bereits erledigte Lektionen still nachrechnen. Nach einem Zurücksetzen nicht erneut.
+    if (gespeichert === null) {
+      done.forEach(function (id) {
+        var l = lektionen.filter(function (x) { return x.id === id; })[0];
+        if (!l || stand.lek.indexOf(id) !== -1) return;
+        stand.lek.push(id);
+        stand.xp += spiel.punkte.lektion[l.stufe] || 0;
+      });
+      erfolgePruefen(true);
+      sichern();
+    }
+    zeichne();
+    spielSeite();
+    zeigeMeldungen();
+    window.addEventListener("pageshow", function (event) {
+      if (!event.persisted) return;
+      neuLaden();
+      zeichne();
+      zeigeMeldungen();
+    });
+  }
+
   // ---- Quiz ----
-  all("[data-frage]").forEach(function (box) {
+  all("[data-frage]").forEach(function (box, boxIndex, boxes) {
     var right = Number(box.getAttribute("data-richtig"));
     var buttons = all("button[data-antwort]", box);
     var feedback = box.querySelector("[data-rueckmeldung]");
@@ -265,6 +749,8 @@
         if (chosen !== right) btn.classList.add("falsch");
         feedback.querySelector("[data-ergebnis]").textContent = chosen === right ? "✓ Richtig!" : "✗ Nicht ganz.";
         feedback.hidden = false;
+        var lessonEl = document.querySelector("[data-lektion-id]");
+        if (spiel && lessonEl) quizAntwort(lessonEl.getAttribute("data-lektion-id"), boxIndex, boxes.length, chosen === right);
       });
     });
   });
@@ -348,12 +834,18 @@
       TEXT_FIELDS.forEach(function (f) { if (field(f)) p[f] = field(f).value; });
       var a = form.querySelector('[name="assistent"]:checked');
       p.assistent = a ? a.value : standard;
+      var e = form.querySelector('[name="erfahrung"]:checked');
+      p.erfahrung = e ? e.value : "";
+      var sp = form.querySelector('[name="spiel_an"]');
+      p.spiel = sp && !sp.checked ? "aus" : "";
       p.interessen = all('[name="interessen"]:checked', form).map(function (el) { return el.value; });
       return clean(p);
     };
     var schreiben = function (p) {
       TEXT_FIELDS.forEach(function (f) { if (field(f)) field(f).value = p[f] || (f === "helfer_weg" ? "whatsapp" : ""); });
       all('[name="assistent"]', form).forEach(function (el) { el.checked = el.value === p.assistent; });
+      all('[name="erfahrung"]', form).forEach(function (el) { el.checked = el.value === p.erfahrung; });
+      all('[name="spiel_an"]', form).forEach(function (el) { el.checked = p.spiel !== "aus"; });
       all('[name="interessen"]', form).forEach(function (el) { el.checked = p.interessen.indexOf(el.value) !== -1; });
     };
     var fehler = form.querySelector("[data-fehler]");

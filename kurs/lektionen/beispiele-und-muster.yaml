@@ -1,0 +1,66 @@
+titel: "Beispiele zeigen statt beschreiben"
+kurz: "Mit ein bis drei Beispielen lernt die KI Ihren Stil und Ihr Format."
+dauer: 8
+text: |
+  Manches lässt sich schwer beschreiben: „Schreibe locker, aber nicht albern, mit einem Augenzwinkern.“ Was heißt das genau? Viel einfacher ist es, ein **Beispiel** zu zeigen. Fachleute nennen das **Few-Shot-Prompting** („Few-Shot“ heißt: mit wenigen Beispielen). Die KI erkennt das Muster und setzt es fort.
+
+  ## Eigenen Stil nachahmen lassen
+  Statt Ihren Schreibstil zu beschreiben, fügen Sie zwei kurze Texte ein, die Sie selbst geschrieben haben, zum Beispiel Grußkarten oder Nachrichten an Ihr Team:
+
+  „Hier sind zwei Beispiele, wie ich schreibe: … Schreibe in genau diesem Ton einen Text für …“
+
+  Bitten Sie danach: „Beschreibe in drei Stichpunkten, was an meinem Stil typisch ist.“ So sehen Sie, ob die KI Ihren Stil wirklich erfasst hat.
+
+  ## Muster und Tabellenformat vorgeben
+  Auch Formate lassen sich am besten zeigen. Sie möchten Ihre Notizen immer gleich geordnet haben? Geben Sie eine Musterzeile vor:
+
+  - Beispiel: „Gießkanne | Garten | defekt, Griff gebrochen | ersetzen“
+  - Dann: „Ordne die folgenden Dinge im selben Muster ein: …“
+
+  Genauso funktionieren Muster für Tabellen („Spalten: Datum | Thema | nächster Schritt“), für Zusammenfassungen oder für Antworten auf Kundenfragen.
+
+  ## Ein Beispiel aus dem Alltag
+  Sie sortieren Ihre Fotos und wollen Dateinamen nach einem festen Muster vergeben. Zeigen Sie zwei Zeilen: „Geburtstag Oma, Juni 2023 wird zu 2023-06_Geburtstag-Oma“ und „Urlaub Ostsee, August 2022 wird zu 2022-08_Urlaub-Ostsee“. Fügen Sie dann eine Liste mit zehn weiteren Beschreibungen an. Die KI überträgt das Muster auf alle Zeilen, ohne dass Sie die Regel in Worte fassen mussten. Kontrollieren Sie die Ergebnisse trotzdem stichprobenartig.
+
+  ## Gute und schlechte Beispiele
+  Sie können auch zeigen, was Sie **nicht** wollen:
+
+  - Gutes Beispiel: „Danke für Ihre Nachricht. Ich melde mich bis Mittwoch mit einem Vorschlag.“
+  - Schlechtes Beispiel: „Vielen Dank im Voraus für Ihr geschätztes Interesse an unserem Hause.“
+
+  Sagen Sie dazu, **warum** das eine gut und das andere schlecht ist („kurz, konkret, ohne Floskeln“). Dann überträgt die KI die Regel auf neue Fälle, statt nur zu kopieren.
+
+  ## Grenzen
+  - **Zu ähnliche Beispiele** führen dazu, dass die KI sie fast wörtlich wiederholt. Wählen Sie Beispiele, die sich in Thema oder Länge unterscheiden und nur im gewünschten Stil gleichen.
+  - **Mehr ist nicht besser:** Meist reichen ein bis drei Beispiele. Zehn Beispiele machen den Auftrag unübersichtlich.
+  - **Vertrauliches:** Fügen Sie keine Texte mit Namen, Adressen oder Firmengeheimnissen ein. Ersetzen Sie sie vorher durch Platzhalter wie „Herr X“.
+  - **Prüfen Sie das Ergebnis:** Die KI imitiert Stil, nicht unbedingt Fakten. Inhalte müssen Sie weiterhin selbst kontrollieren.
+merksatz: "Ein gutes Beispiel sagt mehr als zehn Eigenschaften – aber wählen Sie wenige, unterschiedliche Beispiele, damit die KI nicht einfach kopiert."
+uebung:
+  titel: "Lassen Sie {assistent} Ihren Stil lernen"
+  schritte:
+    - "Suchen Sie zwei kurze Texte, die Sie selbst geschrieben haben (zum Beispiel Nachrichten oder Karten), und entfernen Sie Namen und Privates."
+    - "Kopieren Sie den Prompt unten in {assistent} und ersetzen Sie die beiden Platzhalter-Beispiele durch Ihre eigenen Texte."
+    - "Prüfen Sie: Klingt die Antwort nach Ihnen? Bitten Sie danach um eine Beschreibung Ihres Stils in drei Stichpunkten."
+  frage: "Hier sind zwei Beispiele, wie ich schreibe. Beispiel 1: „Liebe Anna, danke für die Blumen! Die stehen jetzt auf dem Küchentisch und machen gute Laune. Bis Samstag!“ Beispiel 2: „Hallo zusammen, kurze Erinnerung: Morgen um 10 Uhr treffen wir uns am Gartentor. Wetterfeste Schuhe nicht vergessen.“ Schreibe in genau diesem Ton eine kurze Nachricht, mit der ich meine Nachbarn zu einem Grillabend am Freitag einlade. Beschreibe danach in drei Stichpunkten, was an meinem Stil typisch ist."
+quiz:
+  - frage: "Was bedeutet Few-Shot-Prompting?"
+    antworten:
+      - "Die KI bekommt nur sehr kurze Fragen."
+      - "Die KI bekommt wenige Beispiele, an denen sie Stil oder Muster erkennt."
+      - "Die KI darf nur wenige Antworten geben."
+    richtig: 2
+    erklaerung: "„Few-Shot“ heißt: mit wenigen Beispielen. Die KI setzt das erkannte Muster fort."
+  - frage: "Sie geben fünf fast identische Beispielsätze vor. Was passiert wahrscheinlich?"
+    antworten:
+      - "Die Antworten werden besonders kreativ."
+      - "Die KI lehnt den Auftrag ab."
+      - "Die KI wiederholt die Beispiele fast wörtlich."
+    richtig: 3
+    erklaerung: "Zu ähnliche Beispiele führen zum Kopieren. Besser sind wenige Beispiele, die sich unterscheiden und nur im gewünschten Stil gleichen."
+  - frage: "Warum sollten Sie zu einem schlechten Beispiel auch sagen, warum es schlecht ist?"
+    antworten:
+      - "Damit die KI die Regel dahinter erkennt und auf neue Fälle überträgt."
+      - "Damit die Antwort länger wird."
+    richtig: 1
+    erklaerung: "Mit der Begründung („zu förmlich, voller Floskeln“) lernt die KI das Prinzip statt nur ein einzelnes Beispiel."

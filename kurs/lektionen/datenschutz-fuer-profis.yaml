@@ -1,0 +1,63 @@
+titel: "Datenschutz für Fortgeschrittene: die Daten-Ampel"
+kurz: "Entscheiden, was in eine KI darf, wie Sie anonymisieren und was Firmenregeln bedeuten."
+dauer: 9
+text: |
+  In der Einsteiger-Lektion kennen Sie die Postkarten-Regel. Wer mehr mit KI arbeitet, lädt Dokumente hoch, nutzt Gedächtnis und vielleicht ein Firmenkonto. Dann reicht eine einfache Regel nicht mehr, und eine **Daten-Ampel** hilft bei der Entscheidung.
+
+  ## Die Daten-Ampel
+  - **Grün – darf rein:** Allgemeine Fragen, öffentliche Informationen, eigene Texte ohne persönliche Angaben, erfundene Beispiele.
+  - **Gelb – nur mit Vorsicht:** Persönliches über Sie selbst (Hobbys, Wohnort grob, Beruf), Texte mit Namen von Bekannten, Entwürfe für Briefe, interne Arbeitsunterlagen. Erst **anonymisieren**, dann einfügen. Bei Firmendaten gilt zusätzlich: erst die Regeln prüfen.
+  - **Rot – nicht rein:** Passwörter, PINs, Kontodaten, Ausweisnummern, Gesundheitsdaten mit Namen, Betriebsgeheimnisse, Kundendaten, vertrauliche Daten anderer, die Sie nicht weitergeben dürfen.
+
+  ## Anonymisieren in der Praxis
+  Sie müssen nicht auf Hilfe verzichten, nur weil ein Text Namen enthält. Ersetzen Sie sie durch **Platzhalter**:
+  - Statt „Frau Müller aus der Hauptstraße 5“: „Kundin A aus Ort X“
+  - Statt „Meine Mutter Gisela hat Diabetes“: „Eine ältere Angehörige hat Diabetes“
+  - Statt Betrag und Kundennummer: „Betrag Y“, „Kundennummer Z“
+
+  Die Antwort der KI kann Sie dann in Ihrem eigenen Dokument wieder durch die echten Angaben ersetzen. Prüfen Sie auch **versteckte Angaben**: Dateinamen, Kopfzeilen, Unterschriften, Metadaten und Fotos im Hintergrund.
+
+  ## Ein Beispiel für die Ampel
+  Sie möchten eine Beschwerde an Ihren Vermieter formulieren. Grün ist die allgemeine Frage: „Wie schreibe ich eine sachliche Beschwerde wegen Schimmel?“ Gelb ist Ihr konkreter Fall: Hier nennen Sie nur „Wohnung, Baujahr alt, Schimmel im Bad seit drei Monaten“. Rot sind Ihre Adresse, Ihre Mietvertragsnummer und Fotos der Unterlagen. Den fertigen Brief ergänzen Sie am Ende selbst.
+
+  ## Einstellungen
+  - **Training abschalten:** Schalten Sie, wenn die App es anbietet, die Nutzung Ihrer Gespräche zum Training aus. Die Bezeichnung variiert („Modell verbessern“, „Datenfreigabe“ …).
+  - **Verlauf und temporäre Chats:** Ein temporärer oder „inkognito“-Chat speichert Gespräche nicht im Verlauf und nutzt das Gedächtnis nicht. Ganz ohne Speicherung beim Anbieter ist das nicht immer. Lesen Sie die Hinweise Ihrer App.
+  - **Gedächtnis und Verlauf aufräumen:** Löschen Sie, was dort nicht dauerhaft liegen soll.
+
+  ## Privat oder Firma?
+  Trennen Sie strikt. Ein **privates Konto** ist für Privates, ein **Firmenkonto** (oft mit eigenem Vertrag und Schutzvereinbarungen) für Dienstliches. Dienstliche Daten gehören nie in eine private KI-App, auch nicht „nur kurz“. Folgen Sie den **Regeln Ihres Arbeitgebers**: Welche Tools sind erlaubt, welche Daten dürfen hinein? Wenn es keine Regel gibt, fragen Sie nach, statt zu raten.
+
+  ## Was passiert nach dem Absenden?
+  Ihre Eingabe wird an den Anbieter übertragen und verarbeitet. Je nach Einstellung und Tarif kann sie gespeichert werden, für eine gewisse Zeit auch von Menschen zur Qualitätssicherung einsehbar sein oder zum Training dienen. Was einmal gesendet wurde, lässt sich nicht sicher zurückholen. Deshalb gilt: vor dem Absenden entscheiden, nicht danach.
+merksatz: "Erst die Ampel fragen, dann anonymisieren, dann senden: Rot nie, Gelb nur anonymisiert, Firmendaten nur nach Firmenregeln."
+uebung:
+  titel: "Einen Text anonymisieren"
+  schritte:
+    - "Nehmen Sie einen erfundenen oder bereits geschwärzten Beispieltext, zum Beispiel einen Brief an eine Hausverwaltung. Keine echten Daten."
+    - "Kopieren Sie die Frage unten und fügen Sie den Beispieltext statt des Platzhalters ein. Öffnen Sie dafür {assistent}."
+    - "Prüfen Sie die Liste der KI: Hat sie alles Persönliche gefunden? Was fehlt, ergänzen Sie."
+    - "Werfen Sie danach einen Blick in die Einstellungen von {assistent}: Ist das Training mit Ihren Gesprächen aus oder an?"
+  frage: "Ich möchte den folgenden Text anonymisieren, bevor ich ihn irgendwo einfüge. Liste alle Angaben auf, die eine Person oder Firma erkennbar machen (Namen, Adressen, Nummern, Daten, Orte, versteckte Hinweise) und schlage jeweils einen neutralen Platzhalter vor. Gib danach den anonymisierten Text aus. Text: [Beispieltext hier einfügen]"
+quiz:
+  - frage: "Wo gehört ein Passwort oder eine PIN in der Daten-Ampel hin?"
+    antworten:
+      - "Grün"
+      - "Gelb"
+      - "Rot"
+    richtig: 3
+    erklaerung: "Zugangsdaten gehören nie in einen KI-Chat, auch nicht anonymisiert oder „nur kurz“."
+  - frage: "Sie möchten einen Kundenbrief mit der KI überarbeiten. Was ist am sinnvollsten?"
+    antworten:
+      - "Den Brief mit allen Namen in die private KI-App einfügen"
+      - "Namen und Nummern durch Platzhalter ersetzen und die Firmenregeln beachten"
+      - "Nur die Anrede ändern, der Rest ist egal"
+      - "Den Brief in einem temporären Chat einfügen, dann ist alles geschützt"
+    richtig: 2
+    erklaerung: "Platzhalter schützen die Betroffenen, und die Firmenregeln legen fest, welche Tools erlaubt sind. Ein temporärer Chat allein macht Daten nicht unbedenklich."
+  - frage: "Was bewirkt ein temporärer Chat in der Regel?"
+    antworten:
+      - "Er taucht nicht im Verlauf auf und nutzt kein Gedächtnis; ganz ohne Speicherung beim Anbieter ist er nicht immer"
+      - "Er macht alle Eingaben automatisch anonym"
+    richtig: 1
+    erklaerung: "Temporäre Chats halten Ihren Verlauf sauber, ersetzen aber keine Vorsicht bei sensiblen Daten."

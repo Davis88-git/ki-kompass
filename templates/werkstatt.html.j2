@@ -1,0 +1,50 @@
+{% extends "base.html.j2" %}
+{% block title %}Werkstatt · {{ site.title }}{% endblock %}
+{% block main %}
+<h1>🎯 Werkstatt</h1>
+<p class="lead">Praxis-Missionen: kleine Aufgaben aus dem echten Leben, die Sie in Ihrer KI-App erledigen. Danach geben Sie kurz Rückmeldung – das bringt Punkte und schaltet Erfolge frei.</p>
+<p class="muted small" data-spiel>Nichts wird hochgeladen: Ihre Notizen bleiben auf diesem Gerät.</p>
+{% for stufe in stufen %}
+{% set items = missions|selectattr("stufe", "equalto", stufe.key)|list %}
+{% if items %}
+<section class="stufe-block" data-mission-stufe="{{ stufe.key }}">
+  <h2>{{ stufe.symbol }} {{ stufe.titel }}</h2>
+{% for m in items %}
+  <details class="card mission" data-mission="{{ m.id }}">
+    <summary>
+      <span class="mission-titel">{{ m.symbol }} {{ m.titel }}</span>
+      <span class="muted small mission-meta">+{{ m.xp }} Punkte<span data-mission-status></span></span>
+    </summary>
+    <p data-vorlage="{{ m.aufgabe.vorlage }}">{{ m.aufgabe.text }}</p>
+{% if m.schritte %}
+    <ol>
+{% for s in m.schritte %}
+      <li data-vorlage="{{ s.vorlage }}">{{ s.text }}</li>
+{% endfor %}
+    </ol>
+{% endif %}
+{% if m.prompt %}
+    <p class="label">Vorschlag für den Prompt:</p>
+    <blockquote class="prompt" id="prompt-{{ m.id }}" data-vorlage="{{ m.prompt.vorlage }}">{{ m.prompt.text }}</blockquote>
+    <button type="button" class="btn secondary" data-kopieren="prompt-{{ m.id }}">📋 Prompt kopieren</button>
+{% endif %}
+    <div class="rueckmeldung" data-mission-form>
+      <p class="label">{{ m.ergebnis }}</p>
+      <div class="bewertung" role="group" aria-label="Bewertung">
+        <button type="button" class="answer" data-bewertung="3">😀 Hat gut geklappt</button>
+        <button type="button" class="answer" data-bewertung="2">🙂 Ging so</button>
+        <button type="button" class="answer" data-bewertung="1">😕 Hat nicht geklappt</button>
+      </div>
+      <label class="feld">Kurze Notiz (optional, nur für Sie)
+        <textarea name="notiz" rows="3" maxlength="400"></textarea>
+      </label>
+      <button type="button" class="btn" data-mission-fertig disabled>✓ Mission erledigt</button>
+      <p class="muted small" data-mission-hinweis>Erst die Bewertung wählen – ehrlich zählt mehr als erfolgreich.</p>
+    </div>
+    <div class="ok" data-mission-erledigt hidden></div>
+  </details>
+{% endfor %}
+</section>
+{% endif %}
+{% endfor %}
+{% endblock %}

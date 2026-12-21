@@ -1,0 +1,70 @@
+{% extends "base.html.j2" %}
+{% block title %}Erfolge · {{ site.title }}{% endblock %}
+{% block main %}
+<h1>🏆 Erfolge</h1>
+
+<section class="card level-karte">
+  <div class="spiel-kopf">
+    <span class="spiel-symbol" data-level-symbol aria-hidden="true">🌱</span>
+    <div>
+      <p class="kicker" data-level-nummer>Level 1</p>
+      <p class="level-titel" data-level-titel>Neugierig</p>
+    </div>
+  </div>
+  <progress class="progress" max="1" value="0" data-level-fortschritt aria-label="Fortschritt zum nächsten Level"></progress>
+  <p class="muted" data-level-text>0 Punkte</p>
+</section>
+
+<section class="stats" aria-label="Zahlen">
+  <div class="stat"><strong data-stat="lektionen">0</strong><span>Lektionen</span></div>
+  <div class="stat"><strong data-stat="prompts">0</strong><span>Prompts</span></div>
+  <div class="stat"><strong data-stat="missionen">0</strong><span>Missionen</span></div>
+  <div class="stat"><strong data-stat="quiz_richtig">0</strong><span>Quiz richtig</span></div>
+  <div class="stat"><strong data-stat="serie">0</strong><span>Tage in Folge</span></div>
+  <div class="stat"><strong data-stat="erfolge">0</strong><span>Erfolge</span></div>
+</section>
+
+<section class="card">
+  <h2>💬 Prompt genutzt?</h2>
+  <p class="muted small">Jedes Mal, wenn Sie Ihre KI-App für etwas Echtes nutzen, tippen Sie hier. Der Zähler führt zu Erfolgen wie „20 Prompts gemacht“. Pro Tag gibt es für die ersten Einträge Punkte.</p>
+  <button type="button" class="btn" data-prompt-notiz>➕ Prompt genutzt</button>
+  <p class="muted small" data-prompt-text></p>
+  <p class="muted small"><a href="werkstatt.html">🎯 Zur Werkstatt: Missionen mit Rückmeldung</a></p>
+</section>
+
+<h2>Erfolge</h2>
+<div class="erfolge" data-erfolge>
+{% for e in achievements %}
+  <div class="card erfolg gesperrt" data-erfolg="{{ e.id }}"{% if e.geheim %} data-geheim{% endif %}>
+    <span class="erfolg-symbol" aria-hidden="true">{{ e.symbol }}</span>
+    <div class="erfolg-text">
+      <strong class="erfolg-titel" data-erfolg-titel data-echt="{{ e.titel }}">{% if e.geheim %}???{% else %}{{ e.titel }}{% endif %}</strong>
+      <span class="muted small" data-erfolg-beschreibung data-echt="{{ e.text }}">{% if e.geheim %}Geheimer Erfolg – einfach weiterlernen.{% else %}{{ e.text }}{% endif %}</span>
+      <progress class="progress klein" max="{{ e.min }}" value="0" data-erfolg-fortschritt aria-hidden="true"></progress>
+      <span class="muted small" data-erfolg-status>{% if e.punkte %}+{{ e.punkte }} Punkte{% endif %}</span>
+    </div>
+  </div>
+{% endfor %}
+</div>
+
+<details class="card">
+  <summary><strong>🪜 Alle Level</strong></summary>
+  <ol class="levelliste">
+{% for lv in level %}
+    <li data-level-zeile="{{ loop.index }}"><span aria-hidden="true">{{ lv.symbol }}</span> <strong>{{ lv.titel }}</strong> <span class="muted small">ab {{ lv.ab }} Punkten</span></li>
+{% endfor %}
+  </ol>
+</details>
+
+<section class="card">
+  <h2>💾 Spielstand sichern</h2>
+  <p class="muted small">Der Spielstand liegt nur auf diesem Gerät. Wechseln Sie das Handy oder nutzen Sie die App vom Home-Bildschirm, sichern Sie ihn hier: Code kopieren, auf dem anderen Gerät einsetzen.</p>
+  <button type="button" class="btn secondary" data-sichern>📋 Spielstand-Code kopieren</button>
+  <label class="feld">Code einsetzen
+    <textarea rows="3" data-wiederherstellen-feld placeholder="Hier den kopierten Code einfügen"></textarea>
+  </label>
+  <button type="button" class="btn secondary" data-wiederherstellen>⬇ Spielstand wiederherstellen</button>
+  <p class="small" data-sicherung-status hidden></p>
+  <button type="button" class="btn secondary" data-spiel-zuruecksetzen>Spielstand zurücksetzen</button>
+</section>
+{% endblock %}

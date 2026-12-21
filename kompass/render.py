@@ -97,6 +97,7 @@ def _lesson_view(entry: Entry, curriculum: Curriculum, cfg: Config, kurs_dir: Pa
         "module_index": entry.module_index,
         "module": entry.module.titel,
         "symbol": entry.module.symbol,
+        "stufe": entry.stufe,
         "interesse": lesson.interesse or "",
         "interesse_label": curriculum.course.interessen.get(lesson.interesse or "", ""),
         "titel": lesson.titel,
@@ -167,6 +168,48 @@ def _manifest(cfg: Config) -> dict:
     }
 
 
+def _mission_views(curriculum: Curriculum) -> list[dict]:
+    assistants = curriculum.assistants
+    defaults = {"assistent": assistants.assistenten[assistants.standard].name}
+
+    def personal(template: str) -> dict:
+        return {"vorlage": template, "text": fill(template, defaults)}
+
+    return [
+        {
+            "id": m.id,
+            "titel": m.titel,
+            "stufe": m.stufe,
+            "symbol": m.symbol,
+            "aufgabe": personal(m.aufgabe),
+            "schritte": [personal(s) for s in m.schritte],
+            "prompt": personal(m.prompt) if m.prompt else None,
+            "ergebnis": m.ergebnis,
+            "xp": m.xp,
+            "prompts": m.prompts,
+            "tags": m.tags,
+        }
+        for m in curriculum.missions
+    ]
+
+
+def _game_data(curriculum: Curriculum, missions: list[dict]) -> dict | None:
+    """Regeln für app.js (Punkte, Level, Erfolge-Bedingungen, Missionswerte)."""
+    game = curriculum.game
+    if not game:
+        return None
+    return {
+        "punkte": game.punkte.model_dump(),
+        "level": [{"ab": lv.ab, "titel": lv.titel, "symbol": lv.symbol} for lv in game.level],
+        "erfolge": [
+            {"id": e.id, "titel": e.titel, "symbol": e.symbol, "zaehler": e.zaehler, "min": e.min,
+             "punkte": e.punkte, "geheim": e.geheim}
+            for e in game.erfolge
+        ],
+        "missionen": [{"id": m["id"], "xp": m["xp"], "prompts": m["prompts"], "tags": m["tags"]} for m in missions],
+    }
+
+
 def _write(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8", newline="\n")
 
@@ -200,18 +243,37 @@ def render_site(
             "index": i,
             "titel": m.titel,
             "symbol": m.symbol,
+            "stufe": m.stufe,
             "lessons": [v for v in lessons if v["module_index"] == i],
         }
         for i, m in enumerate(curriculum.course.module, start=1)
     ]
+    stufen = [
+        {
+            "key": key,
+            "titel": level.titel,
+            "symbol": level.symbol,
+            "beschreibung": level.beschreibung,
+            "modules": [m for m in modules if m["stufe"] == key],
+            "total": sum(len(m["lessons"]) for m in modules if m["stufe"] == key),
+        }
+        for key, level in curriculum.course.stufen.items()
+    ]
+    stufen = [s for s in stufen if s["modules"]]
+    missions = _mission_views(curriculum)
     news = _news_view(news_weeks, curriculum, tz)
     assistants = curriculum.assistants
-    # Für app.js (Profil, Interessen, Reihenfolge); als JSON-Datenblock eingebettet, wird nicht ausgeführt.
+    # Für app.js (Profil, Interessen, Reihenfolge, Spiel); als JSON-Datenblock eingebettet, wird nicht ausgeführt.
     kursdaten = {
-        "lektionen": [{"id": v["id"], "titel": v["titel"], "interesse": v["interesse"]} for v in lessons],
+        "lektionen": [
+            {"id": v["id"], "titel": v["titel"], "interesse": v["interesse"], "stufe": v["stufe"], "modul": v["module_index"]}
+            for v in lessons
+        ],
+        "stufen": [{"key": s["key"], "titel": s["titel"], "symbol": s["symbol"]} for s in stufen],
         "interessen": curriculum.course.interessen,
         "assistenten": {k: a.name for k, a in assistants.assistenten.items()},
         "standard": assistants.standard,
+        "spiel": _game_data(curriculum, missions),
     }
     common = {
         "site": cfg.site,
@@ -220,6 +282,7 @@ def render_site(
         "total": len(lessons),
         "order": [v["id"] for v in lessons],
         "kursdaten": kursdaten,
+        "spiel": curriculum.game,
         "assistenten": [{"key": k, "name": a.auswahl or a.name, "anbieter": a.anbieter} for k, a in assistants.assistenten.items()],
         "stamp": f"Stand {long_date(generated_at.astimezone(tz).date())}",
     }
@@ -229,7 +292,7 @@ def render_site(
         old.unlink()
     pages = {
         "index.html": env.get_template("index.html.j2").render(
-            **common, page="index", modules=modules, latest=news[0] if news else None
+            **common, page="index", modules=modules, stufen=stufen, latest=news[0] if news else None
         ),
         "nachrichten.html": env.get_template("nachrichten.html.j2").render(**common, page="nachrichten", weeks=news),
         "glossar.html": env.get_template("glossar.html.j2").render(
@@ -238,6 +301,13 @@ def render_site(
         "hilfe.html": env.get_template("hilfe.html.j2").render(**common, page="hilfe"),
         "profil.html": env.get_template("profil.html.j2").render(**common, page="profil"),
     }
+    if curriculum.game:
+        pages["erfolge.html"] = env.get_template("erfolge.html.j2").render(
+            **common, page="erfolge", level=curriculum.game.level, achievements=curriculum.game.erfolge
+        )
+        pages["werkstatt.html"] = env.get_template("werkstatt.html.j2").render(
+            **common, page="werkstatt", stufen=stufen, missions=missions
+        )
     lesson_template = env.get_template("lektion.html.j2")
     for view in lessons:
         pages[f"{view['id']}.html"] = lesson_template.render(**common, page="lektion", l=view)

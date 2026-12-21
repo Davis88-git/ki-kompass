@@ -32,6 +32,9 @@
 <header class="bar">
   <div class="wrap bar-row">
     <a class="brand" href="./">🧭 {{ site.title }}</a>
+{% if spiel %}
+    <a class="chip" href="erfolge.html" data-spiel data-chip hidden aria-label="Level und Punkte">⭐ <span data-chip-text></span></a>
+{% endif %}
     <div class="size" role="group" aria-label="Schriftgröße">
       <button type="button" data-schrift="-1" aria-label="Schrift kleiner">A−</button>
       <button type="button" data-schrift="1" aria-label="Schrift größer">A+</button>
@@ -51,6 +54,10 @@
 <footer class="footer wrap">
   <nav class="footnav" aria-label="Bereiche">
     <a href="./"{% if page == "index" %} aria-current="page"{% endif %}>🏠 Übersicht</a>
+{% if spiel %}
+    <a href="werkstatt.html"{% if page == "werkstatt" %} aria-current="page"{% endif %} data-spiel>🎯 Werkstatt</a>
+    <a href="erfolge.html"{% if page == "erfolge" %} aria-current="page"{% endif %} data-spiel>🏆 Erfolge</a>
+{% endif %}
     <a href="nachrichten.html"{% if page == "nachrichten" %} aria-current="page"{% endif %}>📰 Nachrichten</a>
     <a href="glossar.html"{% if page == "glossar" %} aria-current="page"{% endif %}>📖 Begriffe</a>
     <a href="hilfe.html"{% if page == "hilfe" %} aria-current="page"{% endif %}>❔ Hilfe</a>
@@ -59,6 +66,7 @@
   <a class="btn secondary" href="#" data-helfer hidden><span>💬 Frage? <span data-helfer-name></span> fragen</span></a>
   <p>{{ stamp }}</p>
 </footer>
+<div class="toasts" data-toasts aria-live="polite"></div>
 <script>{{ js }}</script>
 </body>
 </html>

@@ -22,6 +22,7 @@ from markupsafe import Markup, escape
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator, model_validator
 
 from .config import ConfigError, load_yaml
+from .spiel import Spiel
 
 LESSON_ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 KEY = re.compile(r"^[a-z][a-z0-9_]*$")
@@ -104,9 +105,20 @@ class Lesson(_Strict):
         return self
 
 
+class Stufe(_Strict):
+    """Kursstufe (Einsteiger, Fortgeschritten, Experte …)."""
+
+    titel: str = Field(min_length=1)
+    symbol: str = ""
+    beschreibung: str = ""
+    zielgruppe: str = Field("", description="Ersetzt 'audience' aus config.yaml im Hörfassungs-Prompt")
+    sprache: str = Field("", description="Hinweis zu Sprachniveau und Fachbegriffen im Hörfassungs-Prompt")
+
+
 class Module(_Strict):
     titel: str = Field(min_length=1)
     symbol: str = ""
+    stufe: str | None = Field(None, description="Schlüssel aus kurs.yaml → stufen; Standard: die erste Stufe")
     lektionen: list[str] = Field(min_length=1)
 
 
@@ -118,16 +130,36 @@ class Term(_Strict):
 class Course(_Strict):
     titel: str = Field(min_length=1)
     untertitel: str = ""
+    stufen: dict[str, Stufe] = Field(
+        default_factory=lambda: {"einsteiger": Stufe(titel="Einsteiger", symbol="🌱")},
+        min_length=1,
+        description="Reihenfolge = Schwierigkeit; Module müssen danach sortiert sein",
+    )
     interessen: dict[str, str] = Field(default_factory=dict, description="Schlüssel → Bezeichnung im Profil")
     module: list[Module] = Field(min_length=1)
 
-    @field_validator("interessen")
+    @field_validator("interessen", "stufen")
     @classmethod
-    def _keys(cls, value: dict[str, str]) -> dict[str, str]:
+    def _keys(cls, value: dict) -> dict:
         bad = [k for k in value if not KEY.match(k)]
         if bad:
-            raise ValueError(f"ungültige Interessen-Schlüssel (a-z, 0-9, _): {bad}")
+            raise ValueError(f"ungültige Schlüssel (a-z, 0-9, _): {bad}")
         return value
+
+    @model_validator(mode="after")
+    def _module_levels(self) -> Course:
+        order = list(self.stufen)
+        last = 0
+        for module in self.module:
+            if module.stufe is None:
+                module.stufe = order[0]
+            if module.stufe not in self.stufen:
+                raise ValueError(f"Modul '{module.titel}': Stufe '{module.stufe}' fehlt in stufen")
+            position = order.index(module.stufe)
+            if position < last:
+                raise ValueError(f"Modul '{module.titel}': Module müssen nach Stufe sortiert sein ({', '.join(order)})")
+            last = position
+        return self
 
     @field_validator("module")
     @classmethod
@@ -140,6 +172,33 @@ class Course(_Strict):
         if dupes:
             raise ValueError(f"Lektionen mehrfach eingeplant: {dupes}")
         return value
+
+
+class Mission(_Strict):
+    """Praxis-Aufgabe außerhalb der Lektionen (kurs/missionen.yaml); Rückmeldung per Selbstauskunft."""
+
+    id: str
+    titel: str = Field(min_length=1, max_length=60)
+    stufe: str
+    symbol: str = "🎯"
+    aufgabe: str = Field(min_length=1)
+    schritte: list[str] = Field(default_factory=list)
+    prompt: str = Field("", description="Optional: kopierbarer Prompt (Platzhalter wie in Übungen)")
+    ergebnis: str = Field(min_length=1, description="Leitfrage für die Rückmeldung")
+    xp: int = Field(ge=1)
+    prompts: int = Field(0, ge=0, description="Wie viele Prompts diese Mission zum Prompt-Zähler beiträgt")
+    tags: list[str] = Field(default_factory=list, description="Zähler mission_<tag> für Erfolge")
+
+    @model_validator(mode="after")
+    def _valid(self) -> Mission:
+        if not KEY.match(self.id):
+            raise ValueError(f"ungültige Missions-ID '{self.id}' (a-z, 0-9, _)")
+        bad = [t for t in self.tags if not KEY.match(t)]
+        if bad:
+            raise ValueError(f"{self.id}: ungültige Tags {bad}")
+        for text in (self.aufgabe, *self.schritte, self.prompt):
+            check_placeholders(text)
+        return self
 
 
 class Assistant(_Strict):
@@ -184,7 +243,8 @@ class Entry:
     module: Module
     number: int
     content_hash: str
-
+    stufe: str = ""
+    level: Stufe | None = None
 
 @dataclass(frozen=True)
 class Curriculum:
@@ -192,6 +252,8 @@ class Curriculum:
     entries: list[Entry]
     glossary: list[Term]
     assistants: Assistants
+    game: Spiel | None = None
+    missions: tuple[Mission, ...] = ()
 
     def by_id(self, lesson_id: str) -> Entry:
         for entry in self.entries:
@@ -231,7 +293,8 @@ def load_curriculum(root: Path) -> Curriculum:
                 raise ConfigError(f"{path}: interesse '{lesson.interesse}' fehlt in kurs.yaml → interessen")
             if lesson.anleitung and lesson.anleitung not in assistants.anleitungen:
                 raise ConfigError(f"{path}: anleitung '{lesson.anleitung}' fehlt in assistenten.yaml → anleitungen")
-            entries.append(Entry(lesson_id, lesson, module_index, module, len(entries) + 1, content_hash(lesson)))
+            entries.append(Entry(lesson_id, lesson, module_index, module, len(entries) + 1, content_hash(lesson),
+                                 module.stufe or "", course.stufen.get(module.stufe or "")))
     glossary: list[Term] = []
     if (root / "glossar.yaml").is_file():
         raw = load_yaml(root / "glossar.yaml") or []
@@ -240,7 +303,35 @@ def load_curriculum(root: Path) -> Curriculum:
         except (ValidationError, TypeError) as exc:
             raise ConfigError(f"{root / 'glossar.yaml'}: {exc}") from exc
         glossary.sort(key=lambda t: t.begriff.casefold())
-    return Curriculum(course, entries, glossary, assistants)
+    game, missions = _load_game(root, course)
+    return Curriculum(course, entries, glossary, assistants, game, missions)
+
+
+def _load_game(root: Path, course: Course) -> tuple[Spiel | None, tuple[Mission, ...]]:
+    missions: list[Mission] = []
+    path = root / "missionen.yaml"
+    if path.is_file():
+        try:
+            missions = [Mission.model_validate(m) for m in (load_yaml(path) or [])]
+        except (ValidationError, TypeError) as exc:
+            raise ConfigError(f"{path}: {exc}") from exc
+        ids = [m.id for m in missions]
+        dupes = sorted({i for i in ids if ids.count(i) > 1})
+        if dupes:
+            raise ConfigError(f"{path}: Missions-IDs mehrfach vergeben: {dupes}")
+        unknown = sorted({m.stufe for m in missions} - set(course.stufen))
+        if unknown:
+            raise ConfigError(f"{path}: unbekannte Stufen {unknown}")
+    game = None
+    path = root / "spiel.yaml"
+    if path.is_file():
+        game = _validated(Spiel, path)
+        assert isinstance(game, Spiel)
+        try:
+            game.check_against(set(course.stufen), {t for m in missions for t in m.tags})
+        except ValueError as exc:
+            raise ConfigError(f"{path}: {exc}") from exc
+    return game, tuple(missions)
 
 
 def unplanned(root: Path, curriculum: Curriculum) -> list[str]:

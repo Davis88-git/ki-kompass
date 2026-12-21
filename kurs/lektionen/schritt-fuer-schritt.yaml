@@ -1,0 +1,69 @@
+titel: "Große Aufgaben in Etappen lösen"
+kurz: "Aufgaben zerlegen, Rückfragen zulassen und Zwischenergebnisse prüfen."
+dauer: 9
+text: |
+  Wer der KI eine große Aufgabe in einem Rutsch gibt – „Plane meine Geburtstagsfeier komplett“ –, bekommt oft eine glatte, aber oberflächliche Antwort. Profis arbeiten stattdessen in **Etappen**. Das ist wie beim Hausbau: erst der Plan, dann das Fundament, dann die Wände.
+
+  ## Aufgaben zerlegen (Prompt-Ketten)
+  Teilen Sie die Aufgabe in kleine Schritte und lösen Sie einen nach dem anderen im selben Chat. Das nennt man **Prompt-Kette**: Das Ergebnis des einen Schrittes ist die Grundlage des nächsten. Beispiel Gartenfest:
+
+  - Schritt 1: „Sammle Ideen für ein Motto, nur Stichworte.“
+  - Schritt 2: „Nimm Motto 3. Erstelle daraus eine Gästeliste-Vorlage und einen groben Zeitplan.“
+  - Schritt 3: „Schreibe zum Zeitplan eine Einkaufsliste.“
+  - Schritt 4: „Formuliere die Einladung.“
+
+  Der Vorteil: Sie können nach jeder Etappe eingreifen, statt am Ende alles auseinandernehmen zu müssen.
+
+  ## Rückfragen zulassen
+  Die KI rät oft, wenn Informationen fehlen. Nehmen Sie ihr das Raten ab:
+
+  „Stelle mir erst bis zu fünf Fragen, die du brauchst, um gut zu antworten. Beantworte noch nichts, bevor ich geantwortet habe.“
+
+  Das ist besonders nützlich, wenn Sie selbst nicht genau wissen, was wichtig ist, etwa bei einer Reiseplanung, einem Brief an eine Behörde oder einem Wochenplan. Die Fragen der KI zeigen Ihnen außerdem, woran Sie noch gar nicht gedacht haben.
+
+  ## Zwischenergebnisse prüfen
+  Halten Sie nach jeder Etappe kurz an und lesen Sie das Ergebnis. Ein Fehler in Schritt 1 zieht sich sonst durch alle weiteren Schritte. Korrigieren Sie sofort: „Punkt 2 stimmt nicht, wir haben nur 20 Gäste. Rechne neu.“
+
+  ## Annahmen und Begründung offenlegen
+  Wenn die KI etwas annehmen muss, tut sie das still. Fordern Sie es offen ein:
+
+  - „Nenne am Ende alle Annahmen, die du getroffen hast.“
+  - „Begründe jede Empfehlung in einem Satz.“
+  - „Markiere, was du nicht sicher weißt.“
+
+  So erkennen Sie Stellen, an denen die Antwort auf einer falschen Annahme beruht, zum Beispiel einem Budget oder einer Personenzahl, die Sie nie genannt haben.
+
+  ## Ein Beispiel: Brief an eine Behörde
+  Statt „Schreib mir einen Widerspruch“ gehen Sie so vor: Erst lassen Sie die KI Rückfragen stellen (Worum geht es, welches Datum hat der Bescheid, was wollen Sie erreichen?). Dann lassen Sie eine Gliederung vorschlagen und prüfen sie. Erst danach folgt der Brieftext, Absatz für Absatz. Zum Schluss fragen Sie: „Welche Annahmen hast du getroffen, und was sollte ich vor dem Absenden noch selbst prüfen?“ So bleibt jeder Schritt in Ihrer Hand.
+
+  ## Wann lohnt sich das?
+  Bei Rezeptideen nicht. Aber bei allem, was mehrere Entscheidungen enthält oder wichtig ist: Planungen, längere Texte, Vergleiche, Anträge. Faustregel: Wenn Sie die Aufgabe einem Menschen nicht in einem Satz übergeben würden, zerlegen Sie sie auch für die KI.
+merksatz: "Zerlegen Sie große Aufgaben in Etappen, lassen Sie die KI erst Fragen stellen und verlangen Sie ihre Annahmen – so steuern Sie den Weg, nicht nur das Ziel."
+uebung:
+  titel: "Erst fragen, dann planen"
+  schritte:
+    - "Kopieren Sie den Prompt unten in {assistent}."
+    - "Beantworten Sie die Fragen der KI knapp, aber ehrlich für Ihre eigene Situation."
+    - "Lesen Sie den Plan und die Liste der Annahmen. Korrigieren Sie eine Annahme, die nicht stimmt, und lassen Sie den Plan anpassen."
+  frage: "Ich möchte in den nächsten vier Wochen mehr Bewegung in meinen Alltag bringen. Stelle mir zuerst bis zu fünf Fragen, die du für einen passenden Plan brauchst, und warte auf meine Antworten. Danach erstelle einen Wochenplan als Tabelle. Nenne unter der Tabelle alle Annahmen, die du getroffen hast, und begründe jede Empfehlung in einem Satz."
+quiz:
+  - frage: "Was ist eine Prompt-Kette?"
+    antworten:
+      - "Ein sehr langer Prompt mit vielen Anweisungen auf einmal"
+      - "Mehrere Prompts, bei denen das Ergebnis eines Schrittes die Grundlage des nächsten ist"
+      - "Ein Prompt, den man mehrfach hintereinander wiederholt"
+    richtig: 2
+    erklaerung: "Bei einer Kette lösen Sie die Aufgabe in Etappen und können nach jedem Schritt prüfen und korrigieren."
+  - frage: "Warum lohnt es sich, die KI vor der Antwort Rückfragen stellen zu lassen?"
+    antworten:
+      - "Weil die KI dann nicht mehr irren kann."
+      - "Weil die Antwort dann immer kürzer wird."
+      - "Weil sie sonst fehlende Angaben oft stillschweigend errät."
+    richtig: 3
+    erklaerung: "Ohne Rückfragen füllt die KI Lücken selbst auf. Mit Rückfragen steuern Sie, welche Angaben sie bekommt."
+  - frage: "Wozu dient die Bitte „Nenne alle Annahmen, die du getroffen hast“?"
+    antworten:
+      - "Sie sehen, auf welchen unausgesprochenen Voraussetzungen die Antwort beruht, und können sie korrigieren."
+      - "Sie erfahren, wie die KI technisch funktioniert."
+    richtig: 1
+    erklaerung: "Offengelegte Annahmen zeigen Schwachstellen, etwa ein erfundenes Budget oder eine falsche Personenzahl."

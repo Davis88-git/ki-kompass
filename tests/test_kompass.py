@@ -57,6 +57,21 @@ def write_lesson_field(root: Path, lesson_id: str, old: str, new: str) -> None:
     path.write_text(path.read_text(encoding="utf-8").replace(old, new), encoding="utf-8")
 
 
+def mini_game(root: Path) -> None:
+    (root / "spiel.yaml").write_text(
+        "punkte:\n  lektion: {einsteiger: 30}\n"
+        "level:\n  - { ab: 0, titel: Start }\n  - { ab: 50, titel: Weiter }\n"
+        'erfolge:\n  - { id: erste, symbol: "🎬", titel: Erste, text: Erste Lektion, zaehler: lektionen, min: 1 }\n'
+        '  - { id: probe_gemacht, symbol: "🧩", titel: Probe, text: Probe, zaehler: mission_probe, min: 1 }\n',
+        encoding="utf-8",
+    )
+    (root / "missionen.yaml").write_text(
+        '- id: probe\n  stufe: einsteiger\n  titel: "Probe"\n  aufgabe: "Öffnen Sie {assistent}."\n'
+        '  ergebnis: "Wie war es?"\n  xp: 20\n  tags: [probe]\n',
+        encoding="utf-8",
+    )
+
+
 class FakeClient:
     """Liefert ein festes Dialog-Skript und 1 s Stille als Audio."""
 
@@ -89,6 +104,49 @@ class CourseTests(unittest.TestCase):
         self.assertEqual(used, set(curriculum.course.interessen), "jedes Interesse braucht mindestens eine Lektion")
         for entry in curriculum.entries:
             self.assertTrue(entry.lesson.quiz, f"{entry.id}: Quiz fehlt")
+        stages = set(curriculum.course.stufen)
+        self.assertEqual({e.stufe for e in curriculum.entries}, stages, "jede Stufe braucht Lektionen")
+        self.assertIsNotNone(curriculum.game)
+        self.assertEqual({m.stufe for m in curriculum.missions}, stages, "jede Stufe braucht Missionen")
+
+    def test_stages_must_exist_and_modules_must_be_sorted(self):
+        stages = ('stufen:\n  leicht: {titel: "Leicht"}\n  schwer: {titel: "Schwer"}\n'
+                  'interessen:\n  garten: "Garten"\n')
+        cases = {
+            "unknown": 'module:\n  - titel: "Teil"\n    stufe: mittel\n    lektionen: [eins, zwei]\n',
+            "unsorted": 'module:\n  - titel: "A"\n    stufe: schwer\n    lektionen: [eins]\n'
+                        '  - titel: "B"\n    stufe: leicht\n    lektionen: [zwei]\n',
+        }
+        for name, modules in cases.items():
+            with self.subTest(name), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                mini_course(root)
+                (root / "kurs.yaml").write_text('titel: "Test"\n' + stages + modules, encoding="utf-8")
+                with self.assertRaises(ConfigError):
+                    load_curriculum(root)
+
+    def test_game_rules_are_checked_against_course(self):
+        cases = {
+            "unbekannter Zähler": ("zaehler: lektionen,", "zaehler: gibt_es_nicht,"),
+            "unbekannte Mission": ("zaehler: lektionen,", "zaehler: mission_unbekannt,"),
+            "unbekannte Stufe": ("zaehler: lektionen,", "zaehler: lektionen_mittel,"),
+            "Level ohne Start 0": ("ab: 0,", "ab: 10,"),
+        }
+        for name, (old, new) in cases.items():
+            with self.subTest(name), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                mini_course(root)
+                mini_game(root)
+                path = root / "spiel.yaml"
+                path.write_text(path.read_text(encoding="utf-8").replace(old, new), encoding="utf-8")
+                with self.assertRaises(ConfigError):
+                    load_curriculum(root)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mini_course(root)
+            mini_game(root)
+            curriculum = load_curriculum(root)
+            self.assertEqual([m.id for m in curriculum.missions], ["probe"])
 
     def test_fill_drops_optional_sections_with_empty_fields(self):
         template = "[[Ich bin {alter} Jahre alt. ]]Öffne {assistent}.[[ Beruf: {beruf}.]]"
@@ -157,6 +215,15 @@ class CourseTests(unittest.TestCase):
 
 
 class AudioTests(unittest.TestCase):
+    def test_script_instruction_uses_stage_audience(self):
+        curriculum = load_curriculum(ROOT / "kurs")
+        cfg = config()
+        basic = audio.build_script_instruction(cfg, 400, 800, curriculum.by_id("was-ist-ki").level)
+        expert = audio.build_script_instruction(cfg, 400, 800, curriculum.by_id("skills-bauen").level)
+        self.assertIn("Englisch vermeiden", basic)
+        self.assertNotIn("Englisch vermeiden", expert)
+        self.assertIn("Skills und Agenten", expert)
+
     def test_script_prompt_is_neutral(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -270,6 +337,36 @@ class RenderTests(unittest.TestCase):
             self.assertNotIn("Böse Meldung", news)
             self.assertIn("Woche ab 30. November 2026", news)
             self.assertIn('href="eins.html"', news)
+
+    def test_render_site_with_game_writes_achievements_and_workshop(self):
+        cfg = config()
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            kurs, mp3s, out = base / "kurs", base / "audio", base / "dist"
+            mini_course(kurs)
+            mini_game(kurs)
+            mp3s.mkdir()
+            curriculum = load_curriculum(kurs)
+            render_site(cfg, curriculum, [], generated_at=NOW, out_dir=out, template_dir=ROOT / "templates",
+                        static_dir=ROOT / "static", kurs_dir=kurs, audio_dir=mp3s)
+            self.assertIn('data-erfolg="erste"', (out / "erfolge.html").read_text(encoding="utf-8"))
+            workshop = (out / "werkstatt.html").read_text(encoding="utf-8")
+            self.assertIn('data-mission="probe"', workshop)
+            self.assertIn('data-vorlage="Öffnen Sie {assistent}.">Öffnen Sie Alpha.</p>', workshop)
+            self.assertIn('data-lektion-id="eins"', (out / "eins.html").read_text(encoding="utf-8"))
+            self.assertIn('"spiel": {', (out / "index.html").read_text(encoding="utf-8"))
+
+    def test_render_site_without_game_has_no_game_pages(self):
+        cfg = config()
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            kurs, mp3s, out = base / "kurs", base / "audio", base / "dist"
+            mini_course(kurs)
+            mp3s.mkdir()
+            render_site(cfg, load_curriculum(kurs), [], generated_at=NOW, out_dir=out, template_dir=ROOT / "templates",
+                        static_dir=ROOT / "static", kurs_dir=kurs, audio_dir=mp3s)
+            self.assertFalse((out / "erfolge.html").exists())
+            self.assertNotIn("erfolge.html", (out / "index.html").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

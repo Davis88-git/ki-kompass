@@ -1,0 +1,74 @@
+titel: "KI-Agenten verstehen"
+kurz: "Was einen Agenten vom Chat unterscheidet und wann er sich wirklich lohnt."
+dauer: 10
+text: |
+  Das Wort **Agent** wird für vieles verwendet. Gemeint ist ein KI-System, das nicht nur antwortet, sondern **selbst Schritte ausführt**, um ein Ziel zu erreichen. Verstehen Sie die Bauteile, können Sie Versprechen realistisch einschätzen.
+
+  ## Die vier Bauteile
+  - **Modell:** das Sprachmodell, das „denkt“ und entscheidet.
+  - **Werkzeuge:** Funktionen, die es aufrufen kann, etwa Suche, Dateien lesen, Kalender, E-Mail, Programme ausführen.
+  - **Gedächtnis:** Was bisher geschah, steht im Kontext (dem Text, den das Modell gerade „vor sich hat“). Manche Systeme speichern zusätzlich Notizen für spätere Läufe.
+  - **Schleife:** Der Agent **plant** den nächsten Schritt, **handelt** (ruft ein Werkzeug auf), **prüft** das Ergebnis und wiederholt das, bis das Ziel erreicht oder ein Abbruch ausgelöst ist.
+
+  ## Chat, Assistent, Agent
+  - **Chat:** Sie fragen, die KI antwortet. Jede Handlung bleibt bei Ihnen.
+  - **Assistent:** Ein Chat mit festen Anweisungen und Wissen, etwa ein Skill oder Projekt. Er antwortet besser, handelt aber nicht eigenständig.
+  - **Agent:** Er erhält ein Ziel („Finde drei Termine für das Treffen und entwirf die Einladung“) und arbeitet mehrere Schritte selbst ab.
+
+  Die Grenzen sind fließend. Viele Apps nennen schon einen Chat mit Websuche „Agent“. Fragen Sie deshalb immer: **Was kann das System tatsächlich tun, ohne dass ich zwischendurch bestätige?**
+
+  ## Autonomiestufen
+  - **Vorschlagen:** Der Agent plant und schlägt vor, Sie führen aus.
+  - **Nach Freigabe handeln:** Er bereitet alles vor und fragt vor jeder wirksamen Handlung nach.
+  - **Selbstständig:** Er handelt ohne Rückfrage.
+
+  Beginnen Sie auf der untersten Stufe und steigen Sie erst auf, wenn Ergebnisse über viele Läufe verlässlich waren. Für Handlungen mit Außenwirkung, etwa Versand, Zahlung oder Löschen, bleibt die Freigabe sinnvoll.
+
+  ## Typische Fehler
+  - **Endlosschleifen:** Der Agent wiederholt denselben erfolglosen Schritt. Setzen Sie eine Obergrenze für Schritte.
+  - **Falsche Annahmen:** Er füllt Lücken mit Erfundenem und baut darauf auf. Ein früher Irrtum zieht sich durch alle Folgeschritte.
+  - **Kosten:** Viele Schritte bedeuten viele Modellaufrufe, und das kann je nach Abrechnung teuer oder zeitraubend werden.
+  - **Zu große Aufträge:** „Organisiere alles“ endet selten gut.
+
+  ## Agent oder einfacher Ablauf?
+  Ist der Weg **immer gleich** (erst A, dann B, dann C), genügt ein fester Workflow oder ein Skill. Er ist billiger, schneller und leichter zu prüfen. Ein Agent lohnt sich, wenn der Weg **vom Zwischenergebnis abhängt**: Er muss suchen, vergleichen, nachfassen und entscheiden.
+
+  **Beispiel:** „Fasse jeden Montag die Rückmeldungen zusammen“ ist ein fester Ablauf. „Finde heraus, welcher Termin im Mai für alle sieben Teilnehmer passt, und entwirf die Einladung“ hat offene Wege (Kalender abgleichen, Alternativen prüfen) und ist ein Agentenfall, mit Freigabe vor dem Versand.
+  ## Was Sie einem Agenten mitgeben sollten
+  - **Ein klares Ziel** mit erkennbarem Ende („fertig, wenn drei Terminvorschläge vorliegen“).
+  - **Erlaubte Werkzeuge** und ausdrücklich verbotene Handlungen.
+  - **Eine Obergrenze** für Schritte oder Zeit sowie eine Regel für den Notfall: „Wenn du nach drei Versuchen nicht weiterkommst, höre auf und berichte, was fehlt.“
+  - **Die Bitte um Zwischenberichte**, damit Sie nachvollziehen können, was er getan hat.
+
+  Ein Agent arbeitet nur so gut wie sein Auftrag. Die Sorgfalt aus den früheren Lektionen (Ziel, Format, Grenzen) zahlt sich hier doppelt aus, weil Fehler sich über mehrere Schritte fortpflanzen.
+merksatz: "Ein Agent ist Modell plus Werkzeuge, Gedächtnis und Schleife. Starten Sie mit Vorschlägen und Freigaben, und nutzen Sie ihn nur, wenn ein fester Ablauf nicht reicht."
+uebung:
+  titel: "Einen Agentenauftrag sauber entwerfen"
+  schritte:
+    - "Wählen Sie eine Aufgabe, bei der der Weg vom Zwischenergebnis abhängt (zum Beispiel einen Termin finden, Angebote vergleichen oder etwas recherchieren)."
+    - "Kopieren Sie den Auftrag unten, setzen Sie ihn in {assistent} ein und ersetzen Sie den Platzhalter in Klammern durch Ihre Aufgabe."
+    - "Vergleichen Sie die Antwort mit Ihrer Einschätzung: Stimmt die Stufe der Autonomie für Sie?"
+    - "Sie haben danach einen schriftlichen Agentenauftrag mit Ziel, Werkzeugen, Freigaben und Abbruchregeln. Sie müssen ihn noch nicht ausführen."
+  frage: "Ich überlege, folgende Aufgabe an einen KI-Agenten zu geben: (meine Aufgabe). Prüfe zuerst ehrlich, ob dafür ein Agent nötig ist oder ein fester Ablauf genügt, und begründe es. Falls ein Agent sinnvoll ist, schreibe einen Auftrag mit: Ziel, benötigten Werkzeugen, Autonomiestufe (vorschlagen, nach Freigabe handeln oder selbstständig), Stellen, an denen er mich um Freigabe bitten muss, höchster Schrittzahl und Abbruchregeln für den Fall, dass er nicht weiterkommt. Nenne außerdem drei Fehler, auf die ich achten sollte."
+quiz:
+  - frage: "Woran erkennen Sie einen Agenten im Unterschied zu einem normalen Chat?"
+    antworten:
+      - "Er schreibt längere Antworten."
+      - "Er führt zur Zielerreichung mehrere Schritte mit Werkzeugen selbst aus."
+      - "Er benötigt keine Anweisungen."
+    richtig: 2
+    erklaerung: "Das Kennzeichen ist die Schleife aus Planen, Handeln und Prüfen mit Werkzeugen, nicht die Antwortlänge."
+  - frage: "Wann reicht ein fester Workflow oder Skill statt eines Agenten?"
+    antworten:
+      - "Wenn der Ablauf immer gleich ist und der Weg nicht vom Zwischenergebnis abhängt"
+      - "Wenn die Aufgabe sehr wichtig ist"
+      - "Nie, ein Agent ist immer besser"
+    richtig: 1
+    erklaerung: "Feste Abläufe sind günstiger, schneller und leichter zu prüfen."
+  - frage: "Welche Stufe ist für den Einstieg mit einem neuen Agenten am vernünftigsten?"
+    antworten:
+      - "Selbstständig handeln, damit er Zeit spart"
+      - "Vorschlagen oder nach Freigabe handeln"
+      - "Das ist egal"
+    richtig: 2
+    erklaerung: "Anfangs wissen Sie noch nicht, wie verlässlich er arbeitet. Freigaben begrenzen den Schaden."

@@ -1,26 +1,65 @@
 # KI-Kompass
 
-Ein KI-Lernkurs für Einsteiger jeden Alters als statische, handytaugliche Seite: Deutsch, große Schrift, kurze
-Lektionen mit Hörfassung, Übung im KI-Assistenten der Wahl (ChatGPT, Gemini, Claude, Copilot …) und kleinem
-Quiz. Jede Person passt den Kurs über **„Mein Profil“** an sich an – das Profil bleibt auf dem Gerät. Dazu jede
-Woche „KI-Nachrichten – einfach erklärt“. Kein Login, kein Server, kein Tracking. Technisch ein Ableger von
-[daily-ai-briefing](https://github.com/Davis88-git/daily-ai-briefing) (GitHub Actions + Gemini Free Tier +
-GitHub Pages).
+Ein KI-Lernkurs für **Einsteiger, Fortgeschrittene und Experten** als statische, handytaugliche Seite: Deutsch,
+große Schrift, kurze Lektionen mit Hörfassung, Übung im KI-Assistenten der Wahl (ChatGPT, Gemini, Claude,
+Copilot …) und kleinem Quiz – dazu **Punkte, Level und Erfolge** und eine **Werkstatt** mit Praxis-Missionen.
+Jede Person passt den Kurs über **„Mein Profil“** an sich an – Profil und Spielstand bleiben auf dem Gerät.
+Dazu jede Woche „KI-Nachrichten – einfach erklärt“. Kein Login, kein Server, kein Tracking. Technisch ein
+Ableger von [daily-ai-briefing](https://github.com/Davis88-git/daily-ai-briefing) (GitHub Actions + Gemini Free
+Tier + GitHub Pages).
 
 ## Was die Lernenden bekommen
 
-- **16 Grundlagen-Lektionen für alle** ([kurs/kurs.yaml](kurs/kurs.yaml)): Was ist KI? · Erste Schritte mit dem
-  KI-Assistenten · Briefe & Fotos · Mit Verstand und Vorsicht (Fehler, Datenschutz, **Schockanruf mit KI-Stimme**,
-  Deepfakes) · KI in der Welt (Arbeit, EU-Regeln, Ausblick)
-- **8 Wahl-Lektionen nach Interessen:** Familie · Handwerk/Haus/Garten · Beruf/Büro · Reisen · Gesundheit ·
-  Kochen/Haushalt · Verein/Ehrenamt · Fotos/Erinnerungen
-- Je Lektion (5–8 Min.): Text, **🎧 Gespräch zweier KI-Stimmen** (+ Mitlesen), **🔊 Vorlesen** per Gerätestimme,
-  💡 Merksatz, 📱 Anleitung für die eigene KI-App, ✋ Übung mit „📋 Frage kopieren“, ❓ 2–3 Quizfragen
-- **Fortschritt** nur lokal auf dem Gerät: „Weiter mit Lektion X“, Häkchen, Fortschrittsbalken
+Der Kurs hat drei **Stufen** ([kurs/kurs.yaml](kurs/kurs.yaml) → `stufen`); beim ersten Öffnen (oder im Profil)
+wählt man seine Erfahrung, der große „Weiter“-Knopf beginnt dann bei der passenden Stufe. Alle Stufen bleiben
+immer offen.
+
+- 🌱 **Einsteiger – 16 Grundlagen-Lektionen für alle:** Was ist KI? · Erste Schritte mit dem KI-Assistenten ·
+  Briefe & Fotos · Mit Verstand und Vorsicht (Fehler, Datenschutz, **Schockanruf mit KI-Stimme**, Deepfakes) ·
+  KI in der Welt (Arbeit, EU-Regeln, Ausblick) – plus **8 Wahl-Lektionen nach Interessen:** Familie ·
+  Handwerk/Haus/Garten · Beruf/Büro · Reisen · Gesundheit · Kochen/Haushalt · Verein/Ehrenamt · Fotos/Erinnerungen
+- 🚀 **Fortgeschritten – 10 Lektionen:** Prompting wie ein Profi (Bausteine, Beispiele, Schritt für Schritt,
+  Prompts verbessern) · Die KI auf sich einstellen (eigene Anweisungen, Dokumente & Daten, Recherche, Bilder) ·
+  Zuverlässig und sicher arbeiten (Ergebnisse prüfen, Datenschutz für Profis)
+- 🧠 **Experte – 10 Lektionen:** Automatisieren (Aufgaben finden, **Skills bauen**, Agenten verstehen, Werkzeuge
+  anbinden) · Tiefer verstehen (Tokens & Kontext, Wissensbasis/RAG, Testen & Vergleichen, Sicherheit für Agenten,
+  lokale Modelle) · KI im Team einführen
+- Je Lektion (5–12 Min.): Text, **🎧 Gespräch zweier KI-Stimmen** (+ Mitlesen), **🔊 Vorlesen** per Gerätestimme,
+  💡 Merksatz, 📱 Anleitung für die eigene KI-App, ✋ Übung mit „📋 Frage kopieren“ und **Rückmeldung**, ❓ 2–3
+  Quizfragen
+- **Fortschritt** nur lokal auf dem Gerät: „Weiter mit Lektion X“, Häkchen, Fortschrittsbalken je Stufe
 - **A− / A+** für die Schriftgröße, helles/dunkles Design automatisch, große Tippflächen
 - **📰 Nachrichten der Woche**: 3 Meldungen aus deutschsprachigen Quellen, einfach erklärt, mit „Was heißt das
   für mich?“ und Verweis auf die passende Lektion
 - **📖 Begriffe A–Z**, **❔ Hilfe** und **👤 Mein Profil**
+
+## Spielelemente (Punkte, Level, Erfolge)
+
+Alles läuft im Browser (`localStorage`, Schlüssel `kompass-spiel`); die Regeln stehen in
+[kurs/spiel.yaml](kurs/spiel.yaml), die Praxis-Aufgaben in [kurs/missionen.yaml](kurs/missionen.yaml). Wer lieber
+ohne Spiel lernt, schaltet es im Profil aus (der Spielstand läuft still weiter).
+
+| Baustein | Beschreibung |
+|---|---|
+| **Punkte (XP)** | Lektion erledigt (Einsteiger 30 / Fortgeschritten 50 / Experte 80), Quizfrage richtig (10, einmalig), Quiz perfekt (+20), Übung ausprobiert (15), Mission (je Mission), Tagesbonus (10) |
+| **Level** | 12 Level von „Neugierig“ 🌱 bis „KI-Legende“ 👑 (u. a. Prompt-Handwerker, Skill-Schmied, Agenten-Architekt, KI-Stratege) |
+| **Erfolge** | 44 Erfolge, teils geheim, mit Fortschrittsbalken: z. B. „Erster Skill“, „Prompt-Routine“ (20 Prompts), „Wochenserie“, „Faktenprüfer“, „Agenten-Führerschein“ |
+| **Rückmeldungen** | Nach jeder Übung 😀/🙂/😕; Missionen zusätzlich mit Notiz. Ehrliche Rückmeldung zählt (auch „hat nicht geklappt“ gibt Punkte) |
+| **Werkstatt** | 🎯 Praxis-Missionen je Stufe, z. B. „Mein erster Skill“, „Fünf Behauptungen prüfen“, „Eine Aufgabe automatisieren“, „Prompt-Injection-Köder“ |
+| **Prompt-Zähler** | Auf „🏆 Erfolge“ meldet man selbst jeden genutzten Prompt (bis 5 Einträge/Tag mit Punkten) |
+| **Serie** | Aufeinanderfolgende aktive Tage (Erfolge ab 3, 7, 30 Tagen) |
+| **Sicherung** | „Spielstand-Code kopieren / wiederherstellen“ (Gerätewechsel, iPhone-Home-Bildschirm-App hat eigenen Speicher) |
+
+Erfolge hängen an **Zählern** (`lektionen`, `lektionen_<stufe>`, `module`, `stufen`, `quiz_richtig`,
+`quiz_perfekt`, `uebungen`, `prompts`, `missionen`, `mission_<tag>`, `rueckmeldungen`, `serie`, `tage`, `xp`,
+`level`). Der Build prüft Zähler, Stufen und Missions-Tags und bricht bei Tippfehlern mit klarer Meldung ab.
+Erfolgs- und Missions-IDs nie umbenennen. Der Spielstand ist reine Selbstauskunft – ohne Server gibt es keine
+Bestenliste; das ist Absicht (Datenschutz, keine Konten).
+
+**Wenn die statische Seite nicht mehr reicht:** Konto + geräteübergreifender Spielstand, Team-Ranglisten oder
+Missions-Auswertung wären der Moment für Firebase (Auth + Firestore, PWA-Service-Worker) wie in `family-brain`.
+Die Spiellogik in `templates/app.js` ist so getrennt (`aktion()`, `cleanStand()`), dass nur das Laden/Speichern des
+Spielstands ausgetauscht werden müsste.
 
 ## Personalisierung
 
@@ -32,6 +71,8 @@ Weitere steht freiwillig unter „👤 Mein Profil“:
 |---|---|
 | KI-App (ChatGPT, Gemini, Claude, Copilot, andere) | App-Anleitungen (installieren, sprechen, Foto, Datenschutz) und „{assistent}“ in Übungen |
 | Interessen | Passende Wahl-Lektionen erscheinen; die übrigen stehen unter „Weitere Themen“ |
+| Erfahrung (Einsteiger, Fortgeschritten, Experte) | Der „Weiter“-Knopf beginnt bei dieser Stufe; deren Abschnitt ist aufgeklappt |
+| Punkte und Erfolge anzeigen | Schaltet Level-Anzeige, Meldungen, Werkstatt- und Erfolge-Links ein oder aus |
 | Alter, Beruf, Hobbys, Familie (optional) | Werden in die Übungsfragen eingesetzt, die man selbst in die KI-App kopiert |
 | Vorname | Begrüßung auf der Übersicht |
 | Ansprechperson (WhatsApp, SMS, Anruf oder E-Mail) | Knopf „💬 Frage? … fragen“ unten auf jeder Seite |
@@ -64,6 +105,8 @@ Die Seite wird mit dem vorhandenen Stand gebaut, der nächste Lauf holt Fehlende
 | `kurs/lektionen/*.yaml` | Eine Datei je Lektion (Format siehe unten) |
 | `kurs/assistenten.yaml` | App-Anleitungen je KI-Assistent |
 | `kurs/glossar.yaml` | Begriffe A–Z |
+| `kurs/spiel.yaml` | Punkte, Level und Erfolge (Spielregeln) |
+| `kurs/missionen.yaml` | Praxis-Missionen der Werkstatt |
 | `kurs/skripte/*.json` | Von Gemini erzeugte Dialoge der Hörfassungen – prüfbar und korrigierbar |
 | `audio/*.mp3` | Hörfassungen (Dateiname enthält Hash des Dialogs) |
 | `data/news.json`, `data/seen.json` | Nachrichten-Archiv (12 Wochen) und bereits gesehene Artikel |
@@ -87,7 +130,7 @@ Wie bei daily-ai-briefing; derselbe Gemini-Key kann verwendet werden (Free Tier,
    ```
 
 6. Der erste Lauf startet durch den Push, erzeugt die ersten 4 Hörfassungen und veröffentlicht die Seite.
-   Die restlichen Hörfassungen kommen mit den täglichen Läufen (24 Lektionen ≈ 6 Tage; schneller: Actions →
+   Die restlichen Hörfassungen kommen mit den täglichen Läufen (44 Lektionen ≈ 11 Tage; schneller: Actions →
    **KI-Kompass** → **Run workflow**, mehrmals am Tag). Erste Nachrichten: am Sonntag oder per **Run workflow**
    mit Haken „news“.
 7. **Hörfassungen gegenhören** und bei Bedarf `kurs/skripte/<id>.json` korrigieren (siehe unten).
@@ -146,6 +189,20 @@ passt: „Öffnen Sie {assistent}“, „setzen Sie sie in {assistent} ein“. D
 **Neue KI-App oder neues Interesse:** Assistent in `kurs/assistenten.yaml` ergänzen (alle Anleitungen sind Pflicht)
 bzw. Interesse in `kurs/kurs.yaml` → `interessen` eintragen und mindestens eine Lektion mit `interesse:` anlegen.
 Lektions-IDs nie umbenennen – der Fortschritt der Lernenden hängt daran.
+
+**Stufen:** In `kurs/kurs.yaml` → `stufen` stehen Einsteiger, Fortgeschritten und Experte (Reihenfolge =
+Schwierigkeit). Jedes Modul trägt `stufe: <schlüssel>` (ohne Angabe: die erste Stufe) und die Module müssen nach
+Stufe sortiert sein. `zielgruppe` und `sprache` einer Stufe ersetzen die Angaben aus `config.yaml` nur im
+Prompt der Hörfassung (Experten-Lektionen dürfen Fachbegriffe nutzen). Neue Stufe = neuer Eintrag in `stufen`
+und in `kurs/spiel.yaml` → `punkte.lektion` (Punkte je Lektion).
+
+**Mission anlegen:** Eintrag in `kurs/missionen.yaml` (`id`, `stufe`, `titel`, `aufgabe`, `schritte`, optional
+`prompt` zum Kopieren, `ergebnis` = Leitfrage der Rückmeldung, `xp`, `prompts` = Beitrag zum Prompt-Zähler,
+`tags`). Aus Tags entstehen Zähler `mission_<tag>`, an die Erfolge in `kurs/spiel.yaml` anknüpfen. Platzhalter wie
+in Übungen.
+
+**Erfolg anlegen:** Eintrag in `kurs/spiel.yaml` → `erfolge` (`id`, `titel`, `symbol`, `text`, `zaehler`, `min`,
+optional `punkte`, `geheim`).
 
 **Hörfassung korrigieren:** In `kurs/skripte/<id>.json` den Text im `dialog` ändern und pushen – nur die MP3 wird
 neu vertont, das Skript bleibt. Komplett neu schreiben lassen: Skriptdatei löschen. Sprecher, Stimmen und

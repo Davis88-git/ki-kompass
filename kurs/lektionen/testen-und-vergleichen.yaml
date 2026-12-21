@@ -1,0 +1,65 @@
+titel: "Testen und Vergleichen: Prompts systematisch prüfen"
+kurz: "Mit einer kleinen Testtabelle erkennen Sie, ob Ihr Prompt wirklich besser geworden ist."
+dauer: 10
+text: |
+  Sie haben einen Prompt oder Skill verbessert, und das Ergebnis „fühlt sich besser an“. Stimmt das auch bei den nächsten zehn Fällen? Weil Sprachmodelle nicht jedes Mal gleich antworten, täuscht der Eindruck aus einem einzigen Versuch leicht. Fachleute nennen das systematische Prüfen **Evals** (von „Evaluation“, Bewertung). Im Kleinen geht das mit Stift und Tabelle.
+
+  ## Schritt 1: Testfälle sammeln
+  Legen Sie fünf bis zehn Eingaben fest, die Ihr Prompt bewältigen soll. Mischen Sie drei Arten:
+
+  - **Typische Fälle:** der Alltag, auf den der Prompt ausgelegt ist.
+  - **Schwierige Fälle:** knapper, unordentlicher oder mehrdeutiger Input, Sonderfälle, sehr lange Texte.
+  - **Fallen:** Eingaben, bei denen die richtige Reaktion „weiß ich nicht“, „fehlt“ oder „nicht möglich“ ist, oder in denen eine falsche Annahme steckt.
+
+  Echte, anonymisierte Beispiele aus Ihrer Arbeit sind besser als ausgedachte. Und: Nehmen Sie jeden Fall, bei dem die KI Sie einmal geärgert hat, in die Sammlung auf.
+
+  ## Schritt 2: Kriterien festlegen, bevor Sie testen
+  Schreiben Sie auf, woran Sie ein gutes Ergebnis erkennen. Wenige, klar prüfbare Kriterien, zum Beispiel: Alle geforderten Punkte enthalten? Länge eingehalten? Nichts erfunden? Ton passend? Bewerten Sie je Kriterium einfach mit ✓ oder ✗. Das ist genauer als Gesamtnoten und vermeidet, dass Sie sich das Ergebnis schönreden.
+
+  ## Schritt 3: Vergleichen
+  Lassen Sie **Variante A** (alter Prompt) und **Variante B** (neuer Prompt) über dieselben Testfälle laufen. Genauso vergleichen Sie zwei Modelle oder zwei Apps: gleiche Eingaben, gleiche Kriterien. Wichtig dabei:
+
+  - **Nur eine Änderung pro Durchlauf.** Wer Anweisung, Beispiele und Modell gleichzeitig ändert, weiß hinterher nicht, was gewirkt hat.
+  - **Mehrfach laufen lassen.** Wiederholen Sie wacklige Fälle zwei- bis dreimal. Gelingt es nur manchmal, ist der Prompt nicht stabil.
+  - **Stichproben ernst nehmen:** Ein Fall, der kippt, ist ein Befund, auch wenn neun andere gut sind.
+
+  ## KI als Bewerter – mit Vorsicht
+  Sie können ein Modell bitten, Ergebnisse anhand Ihrer Kriterien zu bewerten. Das spart Zeit bei vielen Fällen. Aber: KI-Bewerter bevorzugen oft längere, selbstsicher klingende Antworten, übersehen Fehler und bewerten nicht immer gleich. Geben Sie klare Kriterien vor, lassen Sie jede Bewertung begründen und prüfen Sie Stichproben selbst. Bei Fakten und heiklen Themen bewerten Sie immer von Hand.
+
+  ## Ergebnisse notieren
+  Führen Sie ein Protokoll: Datum, Prompt-Version, Modell, Ergebnis je Fall, Beobachtung. Nach einem halben Jahr wissen Sie sonst nicht mehr, warum Version 3 besser war als Version 5. Und wenn ein neues Modell erscheint, lassen Sie einfach Ihre Testfälle erneut laufen.
+
+  Für Technikfans: Solche Testsammlungen lassen sich automatisieren, etwa mit einem Skript, das alle Fälle durchläuft und die Ergebnisse in eine Tabelle schreibt. Für den Einstieg genügt eine Tabellenkalkulation.
+merksatz: "Ein gutes Gefühl ist kein Test: Sammeln Sie Fälle (typisch, schwierig, Falle), legen Sie Kriterien vorab fest und ändern Sie immer nur eine Sache."
+uebung:
+  titel: "Testtabelle mit fünf Fällen bauen"
+  schritte:
+    - "Wählen Sie einen eigenen Prompt oder Skill und eine zweite Variante davon (zum Beispiel mit zusätzlicher Anweisung oder einem Beispiel)."
+    - "Setzen Sie den Auftrag unten in {assistent} ein und fügen Sie Ihren Prompt ein. So erhalten Sie eine Tabelle mit fünf Fällen und Kriterien."
+    - "Passen Sie Fälle und Kriterien an, damit sie zu Ihrer Arbeit passen. Ersetzen Sie Erfundenes durch eigene, anonymisierte Beispiele."
+    - "Führen Sie beide Varianten in neuen Chats über alle fünf Fälle aus und tragen Sie je Kriterium ✓ oder ✗ ein."
+    - "Zählen Sie die ✓ je Variante und notieren Sie in einem Satz, was Sie ändern oder behalten."
+  frage: "Ich möchte zwei Varianten eines Prompts vergleichen. Erstelle mir eine Testtabelle mit genau fünf Testfällen für meinen Prompt, den ich dir unten einfüge: zwei typische Fälle, zwei schwierige Fälle und eine Falle, bei der die richtige Reaktion Nachfragen oder Ablehnen wäre. Schreibe zu jedem Fall die Beispieleingabe und was ein gutes Ergebnis ausmacht. Schlage außerdem vier klar prüfbare Kriterien vor, die ich je Fall mit ja oder nein bewerten kann. Ergebnis als Tabelle mit Spalten für Fall, Eingabe, Erwartung, Variante A und Variante B. Mein Prompt: (hier einfügen)"
+quiz:
+  - frage: "Warum sollten Sie bei einem Vergleich nur eine Sache auf einmal ändern?"
+    antworten:
+      - "Sonst wird die KI müde."
+      - "Sonst wissen Sie nicht, welche Änderung die Wirkung hatte."
+      - "Die meisten Apps erlauben nur eine Änderung."
+    richtig: 2
+    erklaerung: "Nur wenn sich ein Faktor ändert, lässt sich eine Veränderung im Ergebnis ihm zuordnen."
+  - frage: "Welcher Testfall ist eine „Falle“?"
+    antworten:
+      - "Ein ganz normaler, häufiger Auftrag"
+      - "Ein besonders langer Auftrag"
+      - "Eine Eingabe, bei der die richtige Antwort „dazu fehlen Angaben“ lautet"
+      - "Eine Eingabe in Großbuchstaben"
+    richtig: 3
+    erklaerung: "Fallen zeigen, ob die KI erfindet oder nachfragt, statt blind zu antworten."
+  - frage: "Was sollten Sie beachten, wenn eine KI Ergebnisse bewertet?"
+    antworten:
+      - "Klare Kriterien vorgeben, Begründungen verlangen und Stichproben selbst prüfen."
+      - "Ihre Urteile gelten als endgültig, Nachprüfen ist überflüssig."
+      - "Nie Kriterien nennen, damit sie unvoreingenommen bleibt."
+    richtig: 1
+    erklaerung: "KI-Bewerter bevorzugen oft lange, selbstsicher klingende Antworten und sind nicht immer konsistent. Kriterien und Stichproben halten sie in Schach."

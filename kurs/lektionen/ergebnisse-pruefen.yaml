@@ -1,0 +1,61 @@
+titel: "KI-Antworten verlässlich prüfen"
+kurz: "Eine feste Prüf-Routine gegen erfundene Quellen, falsche Zahlen und Selbstsicherheit."
+dauer: 9
+text: |
+  Sie kennen die Ampel-Regel: Grün nutzen, Gelb prüfen, Rot den Fachmann fragen. Hier lernen Sie, **wie** Sie prüfen, und zwar mit einer festen Routine, damit Sie nicht jedes Mal neu überlegen müssen.
+
+  ## Typische Fehlerarten
+  - **Erfundene Quellen:** Titel, Studien, Urteile oder Links, die es nicht gibt, aber echt klingen.
+  - **Veraltete Fakten:** Die KI kennt Dinge nur bis zu einem bestimmten Zeitpunkt. Regeln, Preise und Ansprechpartner ändern sich.
+  - **Selbstsicher falsch:** Der Tonfall verrät nichts. Falsches klingt genauso überzeugend wie Richtiges.
+  - **Rechenfehler:** Besonders bei mehreren Schritten, Prozenten oder Einheiten.
+
+  ## Die Prüf-Routine in fünf Schritten
+  **1. Behauptungen markieren lassen.** Bitten Sie: „Liste alle überprüfbaren Tatsachen aus deiner Antwort als nummerierte Liste auf und gib je an, wie sicher du dir bist.“ So sehen Sie, was Sie prüfen müssen, statt alles zu prüfen.
+
+  **2. Quellen verlangen und selbst öffnen.** „Nenne zu jeder Tatsache eine Quelle mit Link.“ Dann öffnen Sie die Links. Existiert die Seite? Steht dort wirklich, was die KI behauptet? Ein Link, der ins Leere führt, ist ein klares Warnzeichen. Bevorzugen Sie Behörden, Fachverbände und etablierte Medien.
+
+  **3. Gegenprobe.** Stellen Sie die Frage anders oder in einem neuen Chat. Fragen Sie auch: „Was spricht gegen diese Aussage?“ Oder fragen Sie ein zweites KI-Modell oder eine klassische Suchmaschine. Widersprüche zeigen, wo Sie genauer hinsehen müssen.
+
+  **4. Zahlen nachrechnen.** Lassen Sie die KI jeden Rechenschritt zeigen und rechnen Sie grob selbst nach. Prüfen Sie auch, ob die Einheiten und das Datum stimmen.
+
+  **5. Risikostufe festlegen.** Bei Rezeptideen genügt ein Blick. Bei Gesundheit, Recht und Geld gilt: Die KI bereitet höchstens das Gespräch vor, entschieden wird mit Arzt, Anwältin, Bank oder Beratungsstelle.
+
+  ## Beispiel
+  Die KI behauptet: „Nach dem Gesetz XY können Sie die Kosten komplett absetzen (Paragraf 12).“ Die Routine: Quelle verlangen, Paragraf auf der Seite des Gesetzgebers nachlesen, bei Geld zusätzlich Steuerberatung oder Finanzamt fragen. Findet sich der Paragraf nicht oder sagt er etwas anderes, war es eine Erfindung.
+
+  ## Ein Rechenbeispiel
+  Die KI rechnet: „Bei 3 Prozent Zinsen auf 8.000 Euro bekommen Sie nach einem Jahr 240 Euro.“ Prüfen Sie im Kopf: 1 Prozent von 8.000 sind 80, also 3 Prozent 240. Stimmt. Bei „nach drei Jahren“ oder bei Steuern wird es komplizierter, dann lassen Sie sich jeden Rechenschritt einzeln zeigen und nutzen zur Kontrolle einen Taschenrechner. Prüfen Sie dabei auch, ob die KI mit den Zahlen gerechnet hat, die Sie genannt haben, und nicht mit eigenen Annahmen.
+
+  ## Realistisch bleiben
+  Nicht jede Antwort verdient die volle Routine. Je höher das Risiko, desto mehr Schritte. Und: Wenn Ihnen etwas komisch vorkommt, folgen Sie diesem Gefühl und prüfen Sie nach.
+merksatz: "Markieren, Quellen selbst öffnen, Gegenprobe, nachrechnen – und je höher das Risiko, desto gründlicher."
+uebung:
+  titel: "Prüfen Sie eine Antwort wie ein Profi"
+  schritte:
+    - "Kopieren Sie den Prompt unten in {assistent} und lesen Sie die Antwort."
+    - "Öffnen Sie mindestens zwei der genannten Quellen selbst. Existieren sie, und steht dort, was behauptet wurde?"
+    - "Stellen Sie die Gegenprobe: Fragen Sie in einem neuen Chat „Was spricht gegen diese Aussagen?“ und halten Sie fest, was sich widerspricht."
+  frage: "Erkläre mir in fünf Sätzen, wie viel Wasser ein erwachsener Mensch pro Tag trinken sollte und warum. Liste danach alle überprüfbaren Tatsachen als nummerierte Liste auf, gib bei jeder an, wie sicher du dir bist, und nenne eine Quelle mit Link. Sag ausdrücklich, wenn du keine verlässliche Quelle kennst, statt eine zu erfinden."
+quiz:
+  - frage: "Die KI nennt eine Quelle mit Link. Was ist der wichtigste nächste Schritt?"
+    antworten:
+      - "Nichts: Ein Link beweist, dass die Aussage stimmt."
+      - "Den Link selbst öffnen und prüfen, ob die Seite existiert und die Aussage wirklich enthält."
+      - "Die KI fragen, ob sie sich sicher ist, und deren Antwort glauben."
+    richtig: 2
+    erklaerung: "Quellen können erfunden oder falsch wiedergegeben sein. Nur das eigene Öffnen schafft Sicherheit."
+  - frage: "Welche Aussage über den Tonfall der KI stimmt?"
+    antworten:
+      - "Falsche Antworten klingen meist unsicher."
+      - "Der Tonfall sagt nichts darüber, ob eine Antwort stimmt – Falsches kann überzeugend klingen."
+      - "Je länger die Antwort, desto richtiger ist sie."
+    richtig: 2
+    erklaerung: "Selbstsicherer Ton ist kein Qualitätsmerkmal. Deshalb brauchen Sie eine feste Prüf-Routine."
+  - frage: "Sie wollen mit KI-Hilfe entscheiden, ob Sie einen Mietvertrag unterschreiben. Welches Vorgehen passt?"
+    antworten:
+      - "Die KI-Einschätzung genügt, sie kennt alle Gesetze."
+      - "Die Aussagen markieren und prüfen, und bei Rechtsfragen eine Beratung hinzuziehen, zum Beispiel einen Mieterverein."
+      - "Dieselbe Frage dreimal stellen. Kommt dreimal dasselbe, stimmt es."
+    richtig: 2
+    erklaerung: "Bei Recht, Geld und Gesundheit ist das Risiko hoch. Dort ist die KI nur Vorbereitung. Auch gleiche Antworten sind kein Beweis, denn die KI kann sich konsequent irren."

@@ -1,0 +1,65 @@
+titel: "Recherchieren mit KI – Quellen prüfen"
+kurz: "Websuche und Tiefenrecherche nutzen, ohne sich auf Behauptungen zu verlassen."
+dauer: 9
+text: |
+  Ein Sprachmodell kennt nur, womit es trainiert wurde, und das hat ein Stichtag. Aktuelles wie Preise, Öffnungszeiten, Gesetzesänderungen oder Nachrichten weiß es von sich aus nicht. Deshalb bieten die meisten Assistenten eine **Websuche** an: Die KI sucht im Internet, liest Seiten und fasst sie zusammen. Je nach App heißt das „Im Web suchen“, „Suche“ oder ähnlich. Manchmal schaltet sie sich automatisch ein, manchmal müssen Sie sie aktivieren.
+
+  ## Zwei Stufen
+  - **Websuche:** Schnell, für eine konkrete Frage. „Was gilt aktuell für …?“
+  - **Tiefenrecherche** (je nach App „Deep Research“, „Ausführliche Recherche“): Die KI arbeitet mehrere Minuten, liest viele Quellen und liefert einen Bericht mit Quellenangaben. Sinnvoll für größere Fragen wie „Welche Heizungsarten kommen für mein Haus infrage, und wie unterscheiden sie sich?“
+
+  ## Suchmaschine oder KI?
+  - **Suchmaschine:** Gut, wenn Sie eine bestimmte Seite finden wollen (Fahrplan, Behörde, Shop) oder verschiedene Meinungen selbst vergleichen möchten.
+  - **KI mit Suche:** Gut, wenn Sie einen Überblick brauchen, Quellen zusammengeführt haben möchten oder die Frage eher ein Gespräch ist.
+
+  Beides schließt sich nicht aus. Oft ist die KI der schnelle Einstieg und die Suchmaschine die Kontrolle.
+
+  ## Zusammenfassung ist nicht Originalquelle
+  Die KI gibt wieder, was sie verstanden hat, und das kann verkürzt oder verdreht sein. Gehen Sie deshalb so vor:
+  - **Quellen verlangen** und die wichtigsten **selbst öffnen**. Gibt es die Seite wirklich? Steht dort, was die KI behauptet?
+  - **Datum prüfen:** Ist die Quelle aktuell? Ein Artikel von vor Jahren kann bei Preisen oder Regeln längst überholt sein.
+  - **Wer steckt dahinter?** Behörde, Verbraucherzentrale, Hersteller, Werbeseite oder anonymer Blog? Das verändert das Gewicht.
+  - **Gegenprobe:** Bei wichtigen Dingen eine zweite, unabhängige Quelle suchen.
+
+  ## Woran Sie eine wackelige Antwort erkennen
+  - Es werden keine oder nur sehr allgemeine Quellen genannt („Experten sagen …“).
+  - Der Link führt ins Leere oder zu einer Seite, die etwas anderes sagt.
+  - Sehr genaue Zahlen oder Zitate ohne Beleg wirken überzeugend, sind aber ein Warnsignal.
+  - Die Antwort klingt zu glatt, obwohl die Fachwelt die Frage umstritten sieht.
+
+  In solchen Fällen fragen Sie nach: „Woher genau stammt diese Angabe? Nenne die Stelle in der Quelle.“ Findet die KI nichts, war die Angabe wahrscheinlich nicht belegt.
+
+  ## Ein Recherche-Prompt mit Gliederung
+  Statt „Wärmepumpe?“ besser: „Recherchiere im Web, was bei der Entscheidung für eine Wärmepumpe im Altbau wichtig ist. Gliedere die Antwort in: 1. Kurzfazit, 2. Vorteile, 3. Nachteile und Risiken, 4. offene Fragen, 5. Quellen mit Datum und Link. Trenne klar zwischen gesicherten Fakten und Einschätzungen. Wenn sich Quellen widersprechen, nenne beide Sichtweisen.“
+
+  Mit solch einer Gliederung erkennen Sie schnell, was belegt ist und wo Lücken sind.
+merksatz: "Websuche macht die KI aktueller, aber nicht unfehlbar: Quellen verlangen, selbst öffnen, Datum prüfen."
+uebung:
+  titel: "Eine Recherche mit Gegenprobe"
+  schritte:
+    - "Überlegen Sie sich eine Frage, bei der Aktualität zählt, etwa zu einer Regelung, einem Produkt oder einer Veranstaltung in Ihrer Nähe."
+    - "Schalten Sie in {assistent} die Websuche ein (falls nötig). Kopieren Sie die Frage unten und ersetzen Sie das Thema durch Ihres."
+    - "Öffnen Sie zwei der genannten Quellen und prüfen Sie Datum und Aussage."
+    - "Beurteilen Sie: Hat die Zusammenfassung die Quellen richtig wiedergegeben?"
+  frage: "Recherchiere im Web zu folgendem Thema: [Ihr Thema hier einsetzen]. Gliedere die Antwort in: 1. Kurzfazit, 2. wichtigste Fakten, 3. Unsicherheiten und Widersprüche, 4. Quellen mit Titel, Datum und Link. Trenne gesicherte Fakten von Einschätzungen und sag mir, wie aktuell die Quellen sind."
+quiz:
+  - frage: "Wozu dient die Websuche eines Assistenten vor allem?"
+    antworten:
+      - "Sie holt aktuelle Informationen, die nicht im Training enthalten sind"
+      - "Sie macht die KI unfehlbar"
+      - "Sie ersetzt den Datenschutz"
+    richtig: 1
+    erklaerung: "Das Modell hat einen Wissensstichtag. Die Websuche ergänzt Neueres, ersetzt aber nicht das Prüfen."
+  - frage: "Die KI nennt eine Quelle. Was tun Sie bei einer wichtigen Entscheidung?"
+    antworten:
+      - "Der KI vertrauen, sie hat ja eine Quelle genannt"
+      - "Die Quelle öffnen, Datum und Inhalt prüfen und möglichst eine zweite suchen"
+      - "Die Frage so lange wiederholen, bis die Antwort gefällt"
+    richtig: 2
+    erklaerung: "Eine genannte Quelle ist erst dann ein Beleg, wenn Sie nachgesehen haben, dass sie existiert und das Gesagte stützt."
+  - frage: "Wann ist eine klassische Suchmaschine oft besser als die KI?"
+    antworten:
+      - "Wenn Sie eine bestimmte Seite finden oder Meinungen selbst vergleichen wollen"
+      - "Wenn Sie einen Text umformulieren möchten"
+    richtig: 1
+    erklaerung: "Für gezieltes Finden und eigenes Vergleichen ist die Suchmaschine direkter. Die KI ist stark beim Überblick und Zusammenfassen."

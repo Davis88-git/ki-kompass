@@ -25,7 +25,7 @@
 {% endif %}
 </section>
 
-<article class="lesson" id="lektion">
+<article class="lesson" id="lektion" data-lektion-id="{{ l.id }}" data-stufe="{{ l.stufe }}">
 {{ l.text }}
   <aside class="merksatz">
     <p class="label">💡 Merksatz</p>
@@ -64,6 +64,17 @@
     <button type="button" class="btn secondary" data-kopieren="frage-{{ l.id }}">📋 Frage kopieren</button>
     <p class="muted small">Danach in der App lange auf das Eingabefeld tippen und „Einsetzen“ wählen.</p>
 {% endif %}
+{% if spiel %}
+    <div class="rueckmeldung" data-spiel data-uebung="{{ l.id }}"{% if l.uebung.frage %} data-prompt="1"{% endif %}>
+      <p class="label">Ausprobiert? Wie war das Ergebnis?</p>
+      <div class="bewertung" role="group" aria-label="Bewertung der Übung">
+        <button type="button" class="answer" data-bewertung="3">😀 Hat gut geklappt</button>
+        <button type="button" class="answer" data-bewertung="2">🙂 Ging so</button>
+        <button type="button" class="answer" data-bewertung="1">😕 Hat nicht geklappt</button>
+      </div>
+      <p class="ok" data-uebung-ok hidden></p>
+    </div>
+{% endif %}
   </section>
 {% endif %}
 </article>
@@ -87,6 +98,9 @@
 {% endif %}
 
 <section class="finish">
+{% if spiel %}
+  <p class="muted small" data-spiel data-xp-hinweis data-stufe="{{ l.stufe }}" hidden></p>
+{% endif %}
   <a class="btn big" href="{% if l.next %}{{ l.next.id }}.html{% else %}./{% endif %}" data-erledigt="{{ l.id }}">✓ Erledigt{% if l.next %} – weiter{% else %} – zur Übersicht{% endif %}</a>
   <p class="muted" data-naechste>{% if l.next %}Als Nächstes: {{ l.next.titel }}{% else %}Das war die letzte Lektion. Herzlichen Glückwunsch!{% endif %}</p>
   <p class="pager">

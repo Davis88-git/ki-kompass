@@ -21,7 +21,7 @@ from typing import Any
 from pydantic import BaseModel, Field
 
 from .config import Config
-from .kurs import Curriculum, Entry, fill, plain_text
+from .kurs import Curriculum, Entry, Stufe, fill, plain_text
 from .llm import InvalidResponse, LLMError, as_data, generate, generation_config
 
 log = logging.getLogger(__name__)
@@ -114,18 +114,20 @@ def _script_schema(hosts: Sequence[str]) -> type[BaseModel]:
     return ScriptModel
 
 
-def build_script_instruction(cfg: Config, target: int, limit: int) -> str:
+def build_script_instruction(cfg: Config, target: int, limit: int, level: Stufe | None = None) -> str:
     first, second = cfg.audio.hosts
-    return f"""Du schreibst das Skript für eine kurze Hör-Lektion eines KI-Einsteigerkurses.
-Zuhörer: {cfg.audience}
-Sprecher: {first.name} (erklärt, {first.style or 'ruhig'}) und {second.name} (stellt die Fragen, die ein Einsteiger stellen würde, {second.style or 'neugierig'}).
+    audience = (level.zielgruppe if level and level.zielgruppe else cfg.audience)
+    language = (level.sprache if level and level.sprache else
+                "Einfache Sprache, kurze Sätze, Fachbegriffe sofort erklären, Englisch vermeiden oder direkt übersetzen.")
+    return f"""Du schreibst das Skript für eine kurze Hör-Lektion eines KI-Kurses.
+Zuhörer: {audience}
+Sprecher: {first.name} (erklärt, {first.style or 'ruhig'}) und {second.name} (stellt die Fragen, die die Zuhörer stellen würden, {second.style or 'neugierig'}).
 
 Schreibe ein natürliches, freundliches Gespräch auf Deutsch:
 - Etwa {target} Wörter, niemals mehr als {limit}.
 - Inhalt: ausschließlich die Lektion zwischen den Markierungen. Keine neuen Fakten, Zahlen, Namen, Produkte oder Daten erfinden.
   Einfache Vergleiche aus dem Alltag sind erlaubt, wenn sie nichts Neues behaupten.
-- Den Zuhörer mit "Sie" ansprechen. Einfache Sprache, kurze Sätze, Fachbegriffe sofort erklären, Englisch vermeiden
-  oder direkt übersetzen. Ruhiges Tempo: lieber weniger Punkte gründlich als alles hastig.
+- Den Zuhörer mit "Sie" ansprechen. {language} Ruhiges Tempo: lieber weniger Punkte gründlich als alles hastig.
 - Beginne mit einer kurzen Begrüßung und dem Thema, ende mit dem Merksatz der Lektion und einer Ermutigung,
   die Übung auszuprobieren (falls es eine gibt).
 - Die Hörfassung ist für alle Zuhörer gleich: Nichts über den Zuhörer annehmen (Alter, Beruf, Familie).
@@ -196,7 +198,7 @@ def write_script(
 ) -> Script:
     hosts = [h.name for h in cfg.audio.hosts]
     target, limit = target_words(cfg, entry)
-    gen_config = generation_config(cfg, build_script_instruction(cfg, target, limit), _script_schema(hosts))
+    gen_config = generation_config(cfg, build_script_instruction(cfg, target, limit, entry.level), _script_schema(hosts))
     turns, model = generate(
         client, build_script_prompt(entry, neutral_assistant), gen_config, cfg, f"Skript {entry.id}",
         lambda text: parse_script(text, hosts, limit), attempts=min(2, cfg.models.max_attempts), sleep=sleep,

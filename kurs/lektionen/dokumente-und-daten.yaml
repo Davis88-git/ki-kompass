@@ -1,0 +1,61 @@
+titel: "Dokumente und Tabellen auswerten lassen"
+kurz: "Dateien hochladen, zusammenfassen, Fragen stellen – und Ergebnisse nachprüfen."
+dauer: 8
+text: |
+  Neben Text und Fotos können die meisten Assistenten **Dateien** lesen: PDFs, Word-Dokumente, Textdateien und Tabellen. Sie hängen die Datei wie ein Foto an (Büroklammer oder Plus) und stellen Ihre Frage dazu. Das spart Zeit bei Verträgen, Bescheiden, Berichten oder Anleitungen.
+
+  ## Was gut funktioniert
+  - **Zusammenfassen:** „Fasse dieses Dokument in fünf Punkten zusammen. Was muss ich selbst tun, und bis wann?“
+  - **Gezielte Fragen:** „Welche Kündigungsfrist steht in diesem Vertrag? Zitiere die Stelle wörtlich.“
+  - **Vereinfachen:** „Erkläre mir den Abschnitt 4 so, dass ich ihn ohne Vorwissen verstehe.“
+  - **Vergleichen:** „Was unterscheidet Angebot A von Angebot B? Bitte als Tabelle.“
+  - **Tabellen auswerten:** Bei einer Haushaltsliste etwa „Summiere die Ausgaben je Monat und nenne die drei größten Posten.“ Viele Apps können dazu Rechenprogramme ausführen und sogar **Diagramme** zeichnen.
+
+  ## Tabellen und Diagramme
+  Bei Tabellen (Excel- oder CSV-Dateien) beschreiben Sie am besten zuerst, was die Spalten bedeuten: „Spalte A ist das Datum, Spalte B die Kategorie, Spalte C der Betrag in Euro.“ Dann fragen Sie: „Welche Kategorie ist am teuersten? Zeige mir die Monatssummen als Balkendiagramm.“ Lassen Sie sich außerdem erklären, wie die KI vorgegangen ist, etwa welche Zeilen sie ausgeschlossen hat. So erkennen Sie Missverständnisse, bevor Sie sich auf das Diagramm verlassen.
+
+  ## Der wichtigste Trick: Belege verlangen
+  Bitten Sie immer um **Fundstellen**: „Nenne zu jeder Aussage die Seite oder den Abschnitt.“ Dann können Sie im Original nachschlagen, ob es wirklich so dasteht. Ohne diese Bitte besteht die Gefahr, dass die KI etwas plausibel Klingendes ergänzt.
+
+  ## Grenzen
+  - **Sehr lange Dokumente:** Die KI kann nur eine begrenzte Textmenge auf einmal im Blick behalten. Bei dicken Büchern oder Akten werden Teile übersehen oder nur grob erfasst. Arbeiten Sie dann kapitelweise.
+  - **Gescannte Seiten:** Ein Scan ist oft nur ein Bild. Die Texterkennung kann Zahlen, Tabellen und Handschrift falsch lesen. Prüfen Sie wichtige Zahlen.
+  - **Rechenfehler:** Sprachmodelle rechnen nicht immer zuverlässig, vor allem im Kopf. Fragen Sie, ob die Berechnung mit einem Rechenwerkzeug erfolgte, und rechnen Sie bei wichtigen Summen stichprobenartig nach (zum Beispiel mit dem Taschenrechner).
+  - **Layout:** Verschachtelte Tabellen, Fußnoten und Spalten werden manchmal durcheinandergebracht.
+
+  ## Vertraulichkeit
+  Eine hochgeladene Datei ist keine Postkarte mehr, sondern oft ein ganzes Dokument voller Namen, Adressen und Nummern. Laden Sie keine Verträge, Arztbriefe oder Gehaltsabrechnungen mit echten Daten hoch, solange Sie nicht wissen, wie Ihre App sie behandelt. Schwärzen Sie vorher, was nicht nötig ist, oder kopieren Sie nur den relevanten Abschnitt. Mehr dazu in der Lektion zum Datenschutz für Profis.
+
+  ## Vorher-Nachher
+  - Vorher: „Was steht da drin?“
+  - Nachher: „Das ist ein Stromliefervertrag. Nenne mir Laufzeit, Kündigungsfrist, Preisanpassungsklauseln und alles, was mich überraschen könnte. Gib jeweils die Fundstelle an.“
+merksatz: "Datei anhängen, gezielt fragen, Fundstellen verlangen – und Zahlen und Zitate immer im Original nachprüfen."
+uebung:
+  titel: "Ein Dokument befragen"
+  schritte:
+    - "Wählen Sie ein unkritisches Dokument, etwa eine Bedienungsanleitung, eine Broschüre oder einen öffentlichen Bericht als PDF. Keine privaten Unterlagen."
+    - "Hängen Sie es in {assistent} an, kopieren Sie die Frage unten und setzen Sie sie ein."
+    - "Schlagen Sie zwei der genannten Fundstellen im Original nach."
+    - "Stimmt alles? Notieren Sie, was die KI richtig und was sie falsch oder ungenau wiedergegeben hat."
+  frage: "Fasse das angehängte Dokument in höchstens fünf Punkten zusammen. Nenne zu jedem Punkt die Seite oder den Abschnitt. Zitiere außerdem wörtlich den wichtigsten Satz. Wenn etwas im Dokument nicht steht, schreibe das ausdrücklich, statt zu raten."
+quiz:
+  - frage: "Warum sollten Sie nach Fundstellen fragen?"
+    antworten:
+      - "Damit die Antwort länger wird"
+      - "Damit Sie die Aussagen im Original nachprüfen können"
+      - "Damit die KI schneller antwortet"
+    richtig: 2
+    erklaerung: "Mit Seitenangabe oder Zitat lässt sich schnell prüfen, ob die KI richtig gelesen hat."
+  - frage: "Sie laden einen eingescannten Kontoauszug hoch, und die KI nennt eine Summe. Was ist klug?"
+    antworten:
+      - "Die Summe ungeprüft übernehmen"
+      - "Die Summe mit dem Original und einem Taschenrechner kontrollieren"
+    richtig: 2
+    erklaerung: "Bei Scans kann die Texterkennung Zahlen falsch lesen, und Sprachmodelle verrechnen sich gelegentlich. Wichtige Zahlen prüfen Sie selbst."
+  - frage: "Ihr Dokument hat 400 Seiten. Wie gehen Sie am besten vor?"
+    antworten:
+      - "Kapitelweise arbeiten und jeweils gezielte Fragen stellen"
+      - "Alles auf einmal hochladen und eine Zusammenfassung verlangen"
+      - "Nur die erste Seite hochladen und auf das Beste hoffen"
+    richtig: 1
+    erklaerung: "Bei sehr langen Texten werden Teile leicht übersehen. Kapitelweise und mit gezielten Fragen bleibt das Ergebnis verlässlicher."

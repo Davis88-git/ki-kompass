@@ -2,7 +2,35 @@
 # Neue Lektion: Datei anlegen, hier eintragen, pushen. Dateien, die hier nicht stehen, gelten als Entwurf.
 # Lektions-IDs nicht umbenennen – der Fortschritt der Lernenden hängt daran.
 titel: "Künstliche Intelligenz – verstehen und nutzen"
-untertitel: "Ein Kurs in kleinen Schritten. Ohne Fachchinesisch, ohne Englisch, in Ihrem Tempo."
+untertitel: "Vom ersten Gespräch bis zum eigenen KI-Assistenten – in drei Stufen, in Ihrem Tempo."
+
+# Stufen: Reihenfolge = Schwierigkeit. Module müssen nach Stufe sortiert sein (Standard: erste Stufe).
+# zielgruppe/sprache ersetzen die Angaben aus config.yaml nur für die Hörfassung dieser Stufe.
+stufen:
+  einsteiger:
+    titel: "Einsteiger"
+    symbol: "🌱"
+    beschreibung: "Verstehen, ausprobieren, Vorsicht lernen. Keine Vorkenntnisse nötig."
+  fortgeschritten:
+    titel: "Fortgeschritten"
+    symbol: "🚀"
+    beschreibung: "Besser fragen, die KI auf sich einstellen, Ergebnisse prüfen, mit Dokumenten und Recherche arbeiten."
+    zielgruppe: >-
+      Erwachsene, die den Einsteigerteil kennen: Sie chatten regelmäßig mit einem KI-Assistenten und wollen
+      bessere Ergebnisse, mehr Werkzeuge und mehr Verlässlichkeit.
+    sprache: >-
+      Klare Sprache, Fachbegriffe wie Prompt oder Kontext sind erlaubt und werden kurz erklärt. Englische Begriffe
+      nur, wenn sie üblich sind.
+  experte:
+    titel: "Experte"
+    symbol: "🧠"
+    beschreibung: "Automatisieren, Skills und Agenten bauen, Technik, Tests und Sicherheit verstehen, KI im Team einführen."
+    zielgruppe: >-
+      Erfahrene Anwender, die KI täglich nutzen und eigene Abläufe, Skills und Agenten bauen oder im Team einführen
+      wollen.
+    sprache: >-
+      Dichter und fachlicher; übliche Fachbegriffe (Token, Agent, Skill, Kontextfenster, RAG, MCP) werden beim ersten
+      Auftreten in einem Satz erklärt. Keine Programmierkenntnisse voraussetzen.
 
 # Interessen, die man im Profil ankreuzen kann. Lektionen mit "interesse: <schlüssel>" erscheinen nur,
 # wenn das Interesse angekreuzt ist (ohne Profil: alle Lektionen).
@@ -60,3 +88,53 @@ module:
       - ki-und-arbeit
       - regeln-fuer-ki
       - wie-geht-es-weiter
+
+  - titel: "Prompting wie ein Profi"
+    symbol: "🎯"
+    stufe: fortgeschritten
+    lektionen:
+      - prompt-bausteine
+      - beispiele-und-muster
+      - schritt-fuer-schritt
+      - prompts-verbessern
+
+  - titel: "Die KI auf Sie einstellen"
+    symbol: "🧰"
+    stufe: fortgeschritten
+    lektionen:
+      - eigene-anweisungen
+      - dokumente-und-daten
+      - recherche-mit-ki
+      - bilder-erzeugen
+
+  - titel: "Zuverlässig und sicher arbeiten"
+    symbol: "✅"
+    stufe: fortgeschritten
+    lektionen:
+      - ergebnisse-pruefen
+      - datenschutz-fuer-profis
+
+  - titel: "Automatisieren"
+    symbol: "⚙️"
+    stufe: experte
+    lektionen:
+      - automatisierung-finden
+      - skills-bauen
+      - agenten-verstehen
+      - werkzeuge-anbinden
+
+  - titel: "Tiefer verstehen"
+    symbol: "🔬"
+    stufe: experte
+    lektionen:
+      - tokens-und-kontext
+      - wissensbasis-rag
+      - testen-und-vergleichen
+      - sicherheit-fuer-agenten
+      - lokale-und-offene-modelle
+
+  - titel: "KI im Team"
+    symbol: "🏢"
+    stufe: experte
+    lektionen:
+      - ki-im-team-einfuehren
