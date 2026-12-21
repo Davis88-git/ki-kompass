@@ -34,8 +34,10 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - name: Checkout
+      - name: Checkout (jeweils der neueste Stand, auch wenn der Lauf in der Warteschlange stand)
         uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -91,7 +93,14 @@ jobs:
               echo "changed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            # Konflikt (z. B. dieselbe Datei wurde parallel erzeugt): Erzeugtes verwerfen, der nächste Lauf holt es nach.
+            if ! git pull --rebase origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+              echo "Rebase-Konflikt – erzeugte Inhalte verworfen, nächster Lauf holt sie nach"
+              git reset --hard "origin/${GITHUB_REF_NAME}"
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
           done
           exit 1
 
