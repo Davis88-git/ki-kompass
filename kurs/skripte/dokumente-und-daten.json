@@ -1,0 +1,100 @@
+{
+ "lektion": "dokumente-und-daten",
+ "quelle": "fcbd48c786",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen. Heute schauen wir uns an, wie Sie Dokumente und Tabellen von Ihrer KI auswerten lassen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir. Das klingt extrem praktisch. Man kann also wirklich ganze Dateien direkt an die KI übergeben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, ganz genau. Die meisten Assistenten können PDFs, Word-Dokumente, einfache Textdateien oder Tabellen lesen. Sie hängen die Datei einfach über das Büroklammer- oder Plus-Symbol an und stellen Ihre Frage dazu."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart bestimmt eine Menge Zeit beim Lesen. Bei welchen Aufgaben klappt das denn besonders gut?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr gut funktioniert das Zusammenfassen, zum Beispiel mit der Bitte: Fasse dieses Dokument in fünf Punkten zusammen, und was muss ich selbst tun und bis wann? Sie können aber auch ganz gezielte Fragen stellen, etwa nach Kündigungsfristen mit wörtlichem Zitat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn ein Abschnitt voller Fachbegriffe ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann bitten Sie die KI einfach, den Abschnitt so zu erklären, dass Sie ihn ohne Vorwissen verstehen. Auch das Vergleichen klappt hervorragend: Sie können zwei Angebote gegenüberstellen und das Ergebnis als übersichtliche Tabelle anfordern."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Du hast vorhin Tabellen erwähnt. Wie gehe ich denn vor, wenn ich eine Excel- oder CSV-Datei auswerten möchte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Am besten beschreiben Sie der KI zuerst kurz, was in den Spalten steht. Sagen Sie zum Beispiel: Spalte A ist das Datum, Spalte B die Kategorie und Spalte C der Betrag in Euro. Danach fragen Sie gezielt nach den Ausgaben oder lassen sich ein Balkendiagramm zeichnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Rechnet die KI denn dabei immer verlässlich?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Viele Apps können dafür Rechenprogramme ausführen. Lassen Sie sich aber immer erklären, wie die KI vorgegangen ist und welche Zeilen sie vielleicht ausgeschlossen hat. Rechnen Sie wichtige Summen trotzdem stichprobenartig mit dem Taschenrechner nach, denn Sprachmodelle machen beim Kopfrechnen manchmal Fehler."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es noch einen Trick, um sicherzugehen, dass die Antworten wirklich im Dokument stehen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, das ist sogar der wichtigste Trick: Verlangen Sie immer Belege. Bitten Sie die KI, zu jeder Aussage die Seitenzahl oder den Abschnitt zu nennen. Ohne diese Bitte besteht die Gefahr, dass die KI Lücken mit plausibel klingenden Dingen füllt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Dann kann ich direkt im Original nachschlagen. Wo stößt die KI denn an ihre Grenzen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Bei sehr langen Dokumenten, wie dicken Büchern oder Akten. Da verliert sie leicht den Überblick und überfliegt Inhalte nur grob, weshalb Sie besser kapitelweise arbeiten sollten. Auch Scans sind tückisch, weil die Texterkennung Zahlen oder Handschriften falsch lesen kann, und verschachtelte Layouts bringen manche Modelle durcheinander."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein wichtiges Thema ist sicher auch die Vertraulichkeit, oder? In solchen Dateien stehen ja oft sensible Daten."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Eine hochgeladene Datei ist keine Postkarte mehr, sondern enthält oft vollständige Namen, Adressen oder Summen. Laden Sie keine Verträge, Arztbriefe oder Gehaltsabrechnungen mit echten Daten hoch, solange Sie nicht wissen, wie Ihre App damit umgeht. Schwärzen Sie sensible Angaben vorher oder kopieren Sie nur die nötigen Textabschnitte heraus."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr guter Hinweis. Wie formuliere ich meine Frage denn am besten, damit ich ein verlässliches Ergebnis bekomme?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Statt nur vage zu fragen: Was steht da drin?, sagen Sie lieber: Das ist ein Stromliefervertrag. Nenne mir Laufzeit, Kündigungsfrist, Preisanpassungsklauseln und alles, was mich überraschen könnte. Gib jeweils die Fundstelle an."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Der Unterschied ist deutlich: Viel präziser und direkt überprüfbar. Was ist unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Datei anhängen, gezielt fragen, Fundstellen verlangen – und Zahlen und Zitate immer im Original nachprüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und für die Praxis haben wir heute auch eine Übung vorbereitet."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Wählen Sie ein unkritisches Dokument als PDF, zum Beispiel eine Anleitung, eine Broschüre oder einen öffentlichen Bericht. Bitten Sie Ihre KI darum, den Text in höchstens fünf Punkten zusammenzufassen, Fundstellen zu nennen und den wichtigsten Satz wörtlich zu zitieren. Schlagen Sie danach zwei Fundstellen im Original nach und prüfen Sie das Ergebnis. Probieren Sie es am besten gleich aus!"
+  }
+ ]
+}

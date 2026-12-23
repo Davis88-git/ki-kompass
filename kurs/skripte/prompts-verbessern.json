@@ -1,0 +1,100 @@
+{
+ "lektion": "prompts-verbessern",
+ "quelle": "cfd660f4f2",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion. Heute zeigen wir Ihnen, wie Sie Ihre Prompts gezielt verbessern und eine eigene Sammlung anlegen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das kenne ich gut. Oft passt die erste Antwort der KI nicht perfekt. Meistens fange ich dann einfach von vorne an und hoffe auf Glück."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das machen viele so. Aber Profis arbeiten anders. Sie iterieren, das heißt, sie verbessern in kleinen, gezielten Schritten und merken sich, was funktioniert hat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie sieht so ein Schritt aus? Ändere ich am besten alles auf einmal, wenn mir das Ergebnis nicht gefällt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das sollten Sie vermeiden. Ändern Sie immer nur eine Sache pro Runde. Wenn Sie in einem Rutsch Rolle, Länge, Ton und Format anpassen, wissen Sie hinterher nicht, was eigentlich geholfen hat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein. Also lieber erst den Ton anpassen, und im nächsten Schritt dann die Länge?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Stellen Sie sich vor, Sie lassen sich eine Absage-Mail schreiben. Fassung eins ist zu steif. Sie sagen dann nur: etwas persönlicher, aber weiterhin höflich."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn Fassung zwei dann zwar im Ton gut ist, aber viel zu lang?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann kommt Runde drei. Sie sagen einfach: Kürze auf fünf Sätze. So haben Sie zwei kleine Schritte mit zwei klaren Wirkungen gemacht, ohne den guten Ton wieder zu verlieren."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann ich die KI eigentlich auch als Kritiker für meine Texte einsetzen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, das funktioniert hervorragend. Starten Sie dafür am besten einen neuen Chat, damit die KI nicht an ihrer eigenen Fassung hängt. Dann geben Sie ihr die Rolle des Gegenlesers."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie könnte ein solcher Befehl für die KI klingen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Zum Beispiel so: Du bist ein strenger, aber fairer Lektor. Nenne die drei größten Schwächen dieses Textes und schlage je eine konkrete Verbesserung vor. Ändere den Text noch nicht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist wichtig mit dem Ändere noch nicht, damit ich selbst die Kontrolle behalte und entscheide, welche Kritik ich annehme."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr gut beobachtet. Sie können die KI sogar fragen, wie sie Ihren Prompt verbessern würde, wenn das Ergebnis nicht Ihren Vorstellungen entsprach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das heißt, ich frage die KI einfach, welche Informationen ihr gefehlt haben, um besser zu antworten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das. Und wenn ein Prompt dann richtig gut funktioniert hat, sollten Sie ihn unbedingt speichern, statt ihn jedes Mal neu zu erfinden."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wo speichert man solche Prompts am besten ab?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "In einer einfachen Notiz-App, einem Textdokument oder einer Tabelle. Viele KI-Apps bieten dafür auch gespeicherte Anweisungen an. Benennen Sie die Prompts am besten nach ihrem Zweck, wie etwa E-Mail höflich ablehnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Schon fünf bewährte Prompts sparen im Alltag also spürbar Zeit."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Kommen wir nun zum Merksatz dieser Lektion. Ändern Sie pro Runde nur eine Sache, lassen Sie die KI Ihre Texte und Prompts kritisch prüfen und speichern Sie, was funktioniert."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was können unsere Zuhörer jetzt üben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie es aus. Wählen Sie einen Prompt, der bisher nur eine mittelmäßige Antwort gebracht hat, oder nehmen Sie das Beispiel mit der E-Mail an den Vermieter. Lassen Sie die KI Ihren Prompt verbessern und speichern Sie die neue Fassung in Ihrer Sammlung."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "lektion": "schritt-fuer-schritt",
+ "quelle": "968e9ccfe6",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zu unserer heutigen Lektion! Wir sprechen darüber, wie Sie große Aufgaben am besten in Etappen lösen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Anna, wenn ich einer KI eine große Aufgabe gebe, wie etwa die komplette Planung einer Feier, wirkt die Antwort oft auf den ersten Blick gut, ist aber eigentlich ziemlich oberflächlich. Woran liegt das?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das passiert, wenn man alles in einem Rutsch verlangt. Profis arbeiten stattdessen Schritt für Schritt. Das ist wie beim Hausbau: Man beginnt mit dem Plan, gießt dann das Fundament und baut erst danach die Wände auf."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man teilt das Ganze also auf. Wie sieht das konkret im Chat aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie teilen die Aufgabe in kleine Schritte und bearbeiten einen nach dem anderen im selben Chat. Das nennt man eine Prompt-Kette. Ein Prompt ist Ihre Eingabe an die KI, und das Ergebnis des ersten Schritts wird zur Grundlage für den nächsten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hast du dafür ein praktisches Beispiel?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nehmen wir ein Gartenfest. Im ersten Schritt bitten Sie die KI nur um Ideen für ein Motto als Stichworte. Im zweiten Schritt wählen Sie ein Motto aus und lassen eine Vorlage für die Gästeliste sowie einen groben Zeitplan erstellen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und danach baut man darauf auf?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. In Schritt drei lassen Sie zum Zeitplan eine Einkaufsliste schreiben. Und im vierten Schritt formulieren Sie die passende Einladung. Der große Vorteil ist, dass Sie nach jeder Etappe eingreifen können, statt am Ende alles mühsam auseinandernehmen zu müssen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt sehr übersichtlich. Aber was mache ich, wenn mir am Anfang selbst noch wichtige Informationen fehlen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann lassen Sie Rückfragen zu. Wenn Angaben fehlen, fängt die KI oft an zu raten. Nehmen Sie ihr das Raten ab, indem Sie schreiben: Stelle mir erst bis zu fünf Fragen, die du brauchst, um gut zu antworten, und beantworte noch nichts, bevor ich geantwortet habe."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das hilft bestimmt bei Dingen wie Reiseplanungen, einem Wochenplan oder einem Brief an eine Behörde."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Die Fragen der KI zeigen Ihnen oft auch Aspekte, an die Sie selbst noch gar nicht gedacht haben. Ganz wichtig ist dabei: Prüfen Sie die Zwischenergebnisse immer sofort. Ein Fehler im ersten Schritt zieht sich sonst durch alle folgenden Etappen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Also direkt korrigieren, wenn etwas nicht stimmt, zum Beispiel bei der Gästezahl."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Schreiben Sie einfach: Punkt zwei stimmt nicht, wir haben nur zwanzig Gäste, rechne neu. Zudem sollten Sie die Annahmen und Begründungen der KI offen einfordern. Denn wenn die KI etwas annimmt, tut sie das meistens still."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie fordert man das am besten ein?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nutzen Sie Sätze wie: Nenne am Ende alle Annahmen, die du getroffen hast. Oder: Begründe jede Empfehlung in einem Satz, und markiere, was du nicht sicher weißt. So entlarven Sie falsche Annahmen, etwa bei einem Budget."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie würde das dann beispielsweise bei einem Brief an eine Behörde aussehen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Statt einfach nur zu sagen, die KI solle einen Widerspruch schreiben, lassen Sie sie erst fragen: Worum geht es, welches Datum hat der Bescheid, was wollen Sie erreichen? Danach prüfen Sie eine Gliederung, lassen den Text Absatz für Absatz schreiben und fragen am Schluss, welche Annahmen getroffen wurden und was Sie noch selbst prüfen sollten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss man das jetzt bei jeder kleinen Frage machen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, bei Rezeptideen lohnt sich das nicht. Aber bei allem, was mehrere Entscheidungen enthält oder wichtig ist, wie Planungen, längere Texte, Vergleiche oder Anträge. Die Faustregel lautet: Wenn Sie die Aufgabe einem Menschen nicht in einem einzigen Satz übergeben würden, zerlegen Sie sie auch für die KI."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr einleuchtender Maßstab. Lass uns zum Abschluss den Merksatz dieser Lektion festhalten."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hier ist er: Zerlegen Sie große Aufgaben in Etappen, lassen Sie die KI erst Fragen stellen und verlangen Sie ihre Annahmen – so steuern Sie den Weg, nicht nur das Ziel."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich einmal in Ihrer bevorzugten KI-App aus! Nutzen Sie die Übung aus der Lektion für einen vierwöchigen Bewegungsplan. Lassen Sie sich erst Fragen stellen, beantworten Sie diese und passen Sie am Ende eine unpassende Annahme an. Viel Erfolg dabei!"
+  }
+ ]
+}

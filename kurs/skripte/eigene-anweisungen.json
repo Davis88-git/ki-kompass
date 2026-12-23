@@ -1,0 +1,100 @@
+{
+ "lektion": "eigene-anweisungen",
+ "quelle": "e26c36b958",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion. Wir sprechen darüber, wie Sie Ihrem KI-Assistenten dauerhafte Anweisungen geben und wie das Gedächtnis der KI funktioniert."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt sehr nützlich. Mich nervt es nämlich im Alltag, wenn ich in jedem neuen Gespräch wieder von vorne anfangen muss. Ich muss jedes Mal sagen, dass ich die Höflichkeitsform Sie bevorzuge und kurze Antworten möchte."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das müssen Sie nicht mehr tun. Fast alle modernen Assistenten bieten Wege, die KI dauerhaft auf Ihre Vorlieben einzustellen. Es gibt dafür im Wesentlichen drei Werkzeuge."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Welche drei Werkzeuge sind das?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das erste sind benutzerdefinierte Anweisungen, die oft auch Personalisierung oder Custom Instructions heißen. Das ist ein Textfeld in den Einstellungen, und dieser Text wird bei jedem neuen Gespräch automatisch im Hintergrund mitgeschickt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstehe, das gilt dann also für jeden Chat. Und was ist das zweite Werkzeug?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das zweite ist das Gedächtnis, auf Englisch Memory. Hier merkt sich die KI bestimmte Dinge aus Ihren Gesprächen ganz von selbst, zum Beispiel, dass Sie in einer Mietwohnung leben oder gerne vegetarisch kochen. In manchen Apps merkt sie es sich auch erst, wenn Sie ausdrücklich sagen: Merke dir das."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Praktisch. Und das dritte Werkzeug?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das sind Projekte oder eigene Assistenten. Je nach Anwendung heißen sie Projekte, GPTs, Gems oder Spaces. Das ist im Grunde ein eigener Arbeitsraum für ein bestimmtes Thema, mit eigenen Anweisungen und oft auch hochgeladenen Unterlagen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Können Sie dafür ein Beispiel geben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Denken Sie an eine Italienreise. Sie legen ein Projekt Italienreise an und schreiben dort hinein: Wir sind zwei Erwachsene, reisen mit dem Zug, mögen ruhige Orte und haben ein mittleres Budget. Bitte schlage nur Ausflugsziele vor, die ohne Auto erreichbar sind. Jeder neue Chat in diesem Projekt weiß das sofort."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart wirklich viel Tipparbeit. Was genau sollte man denn generell in solche Anweisungen schreiben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können Ihre bevorzugte Sprache und Anrede festlegen, also Deutsch und die Anrede mit Sie. Sie können den Stil bestimmen, etwa kurz, sachlich und ohne Floskeln. Auch ein kurzer Hintergrund hilft, zum Beispiel: Ich bin im Ruhestand und habe wenig Technikerfahrung."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann man der KI auch sagen, was sie lassen soll?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau, Sie können Tabus definieren, wie keine Emojis oder keine Werbung. Sehr wertvoll ist auch die Arbeitsweise: Wenn du etwas nicht sicher weißt, sag es offen, statt zu raten. Das bremst das selbstsichere Erfinden von falschen Antworten spürbar."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es auch Dinge, die man auf keinen Fall hineinschreiben sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, absolut. Alles, was Sie auch niemals in einen normalen Chat schreiben würden. Passwörter, Kontonummern, Ausweisdaten oder Gesundheitsdetails mit Namen haben dort nichts zu suchen. Solche Anweisungen und das Gedächtnis bleiben dauerhaft gespeichert, und ein vergessener Eintrag wirkt jahrelang nach. Auch Geheimnisse anderer Personen gehören nicht hinein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie behalte ich denn den Überblick darüber, was sich die KI eigentlich schon über mich gemerkt hat?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Schauen Sie gelegentlich in die Einstellungen Ihrer App. Dort finden Sie meist eine Liste aller gemerkten Fakten. Sie können einzelne Punkte löschen oder die Funktion ganz abschalten. Das ist wichtig, denn veraltete Einträge führen zu schiefen Antworten, etwa wenn die KI glaubt, Sie hätten noch ein Haustier, das gar nicht mehr da ist. Wer einmal ganz unvoreingenommene Antworten möchte, nutzt am besten einen temporären Chat ohne Gedächtnis."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein. Wie lautet unser Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unser Merksatz lautet: Einmal sauber einstellen statt immer neu erklären – aber nichts Geheimes speichern und das Gedächtnis ab und zu prüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das nehme ich mir direkt zu Herzen. Gibt es dazu auch eine passende Übung?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja. Öffnen Sie Ihre KI-App und suchen Sie in den Einstellungen nach Personalisierung, Anweisungen oder Gedächtnis. Lassen Sie sich dann von der KI selbst dabei helfen, eine kurze Anweisung von unter hundert Wörtern für sich zu erstellen, tragen Sie das Ergebnis ein und testen Sie es gleich in einem neuen Chat."
+  }
+ ]
+}
