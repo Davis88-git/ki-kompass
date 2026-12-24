@@ -1,0 +1,88 @@
+{
+ "lektion": "datenschutz-fuer-profis",
+ "quelle": "07f592147a",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo Anna! Ich nutze meine KI inzwischen ja fast täglich für Briefe, Mails und Dokumente. Aber manchmal frage ich mich schon, was mit all diesen Daten eigentlich passiert."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hallo Thomas! Das ist eine sehr wichtige Frage. Wer regelmäßig mit KI arbeitet und vielleicht sogar Dokumente hochlädt, braucht mehr als nur die einfache Postkarten-Regel. Genau dafür schauen wir uns heute die Daten-Ampel an."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Eine Daten-Ampel klingt anschaulich. Wie muss ich mir das vorstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz einfach wie eine normale Ampel mit drei Farben. Grün bedeutet: Das darf problemlos rein. Das sind allgemeine Fragen, öffentliche Informationen oder erfundene Beispiele ohne persönliche Angaben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was ist mit Gelb? Da wird es wahrscheinlich vorsichtiger?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Gelb steht für nur mit Vorsicht. Das betrifft Persönliches über Sie selbst wie Hobbys oder den Beruf, aber auch Texte mit Namen von Bekannten oder interne Arbeitsunterlagen. Die Regel hier lautet: Erst anonymisieren, dann einfügen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie anonymisiere ich solche Texte am besten, ohne auf die Hilfe der KI zu verzichten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie ersetzen echte Namen und Daten einfach durch Platzhalter. Statt Frau Müller schreiben Sie Kundin A, statt einer konkreten Krankheit nur eine allgemeine Beschreibung. Die echten Angaben fügen Sie nach der Antwort der KI in Ihrem eigenen Dokument einfach wieder ein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was bedeutet Rot bei der Daten-Ampel?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Rot bedeutet absolut nicht hinein. Dazu gehören Passwörter, PINs, Kontodaten, Ausweisnummern, Gesundheitsdaten mit Namen, Betriebsgeheimnisse oder vertrauliche Kundendaten. Diese Dinge dürfen niemals an die KI übermittelt werden."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein. Was ist denn, wenn ich einen Beschwerdebrief an meinen Vermieter schreiben möchte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Da hilft die Ampel perfekt. Grün ist die allgemeine Frage nach dem Schreiben. Gelb ist Ihr konkreter Fall, also etwa die Beschreibung des Schadens ohne Namen. Rot sind Ihre Adresse, die Vertragsnummer und Fotos der Unterlagen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann ich in den Einstellungen der App noch mehr für den Datenschutz tun?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, unbedingt. Schalten Sie, wenn die App es anbietet, die Nutzung Ihrer Gespräche zum Training ab. Die Bezeichnung dafür variiert oft ein wenig. Auch temporäre Chats oder ein aufgeräumter Verlauf helfen, die Privatsphäre zu wahren."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es da einen Unterschied zwischen privater Nutzung und der Arbeit im Büro?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein ganz wichtiger Unterschied. Trennen Sie Privat und Firma stets strikt. Dienstliche Daten gehören niemals in eine private KI-App, und Sie sollten immer den Regeln Ihres Arbeitgebers folgen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Weil einmal gesendete Daten nicht mehr zurückgeholt werden können, richtig?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Was einmal abgesendet wurde, wird verarbeitet und lässt sich nicht mehr sicher zurückholen. Deshalb entscheidet man immer vor dem Absenden, nicht erst danach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr klarer Leitfaden. Fassen wir das am besten noch einmal für alle zusammen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sehr gerne. Unser Merksatz für heute lautet: Erst die Ampel fragen, dann anonymisieren, dann senden: Rot nie, Gelb nur anonymisiert, Firmendaten nur nach Firmenregeln. Probieren Sie es am besten gleich einmal mit einem erfundenen Text in Ihrer App aus!"
+  }
+ ]
+}

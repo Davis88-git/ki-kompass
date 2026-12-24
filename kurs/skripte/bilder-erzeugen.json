@@ -1,0 +1,84 @@
+{
+ "lektion": "bilder-erzeugen",
+ "quelle": "041a159cae",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Willkommen zu unserer heutigen Lektion. Wir sprechen darüber, wie Sie mit KI Bilder erzeugen und bearbeiten können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Viele von uns nutzen KI ja bisher vor allem für Texte. Geht das bei Bildern genauso einfach?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, viele Assistenten können das. Sie tippen einfach einen Satz wie: Erstelle ein Bild von einer Einladungskarte, einer Idee für den Garten oder einem Motiv für die Geburtstagskarte. Manche Apps haben dafür einen eigenen Bereich, bei anderen schreiben Sie es direkt im Chat, wobei nicht jeder Tarif diese Funktion anbietet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und worauf kommt es bei der Eingabe an? Weiß die KI automatisch, was ich mir vorstelle?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die KI malt nur, was Sie beschreiben. Am besten helfen fünf Bausteine: erstens das Motiv, also was zu sehen ist, und zweitens der Stil, etwa Aquarell, Foto oder Kinderbuch-Illustration. Drittens Licht und Stimmung, viertens Bildaufbau und Format, wie Querformat oder Nahaufnahme, und fünftens Besonderheiten wie Farben oder was nicht im Bild sein soll."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wenn ich also nur das Wort Garten eintippe, bleibt das Ergebnis eher ein Zufallstreffer?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Viel besser ist: Aquarell eines kleinen Bauerngartens im Spätsommer mit Sonnenblumen und einer Holzbank, warmes Abendlicht, Querformat, ohne Menschen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist schon sehr präzise. Was mache ich denn, wenn das erste Bild trotzdem noch nicht ganz passt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Betrachten Sie das erste Bild einfach als Entwurf. Verbessern Sie es Schritt für Schritt und verlangen Sie nur ein oder zwei Änderungen pro Runde, wie: Gleiches Bild, aber die Bank soll blau sein, oder: Mehr Blumen, weniger Himmel. Bei zu vielen Wünschen auf einmal wird das Ergebnis schwer steuerbar."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es typische Schwächen, auf die man achten sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, Hände und Finger sind oft verformt oder haben die falsche Anzahl. Text im Bild wie Schilder oder Glückwünsche wird häufig unleserlich oder fehlerhaft, den setzen Sie lieber später selbst in einem Programm ein. Achten Sie auch auf Details wie Uhren, Besteck oder Spiegelungen, und denken Sie daran, dass ein fotorealistisches Bild keine echte Szene darstellt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man kann ja auch eigene Fotos hochladen. Worauf kommt es dabei an?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie können zum Beispiel beauftragen, eine Mülltonne im Hintergrund zu entfernen oder aus dem Foto eine Bleistiftzeichnung zu machen. Vergleichen Sie das Ergebnis aber genau mit dem Original, da die KI manchmal auch Gesichter oder andere Details ungewollt verändert. Behalten Sie das Originalbild für Erinnerungen also unbedingt auf."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie sieht es mit Rechten und dem Datenschutz aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Prüfen Sie die Nutzungsbedingungen Ihrer App, gerade für geschäftliche Zwecke. Kennzeichnen Sie KI-Bilder, wenn sie veröffentlicht werden, um niemanden zu täuschen. Erzeugen Sie keine Bilder echter Personen ohne deren Einwilligung, und laden Sie keine Fotos von Dritten, Kindern oder Ausweisen hoch."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das sind wichtige Grundregeln. Fassen wir das Ganze mit unserem Merksatz zusammen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der Merksatz lautet: Motiv, Stil, Licht, Format beschreiben, in kleinen Schritten verbessern – und echte Personen, Rechte und Kennzeichnung beachten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich in unserer Übung aus: Erstellen Sie in drei Runden ein Bild einer gemütlichen Terrasse und beobachten Sie, wie es sich mit jeder kleinen Anpassung verändert."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Viel Freude beim Experimentieren und bis zur nächsten Lektion!"
+  }
+ ]
+}

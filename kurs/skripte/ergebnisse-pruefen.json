@@ -1,0 +1,96 @@
+{
+ "lektion": "ergebnisse-pruefen",
+ "quelle": "c747095146",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo zusammen! Anna, ich nutze die KI ja mittlerweile für ganz vieles im Alltag. Aber manchmal habe ich einfach das Gefühl, sie klingt so überzeugend, dass ich gar nicht weiß, ob das jetzt wirklich stimmt."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hallo Thomas! Das ist ein sehr bekanntes Gefühl und es trügt dich nicht. Die KI klingt oft absolut selbstsicher, egal ob die Antwort richtig ist oder kompletter Unsinn. Deswegen schauen wir uns heute an, wie Sie KI-Antworten verlässlich prüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Genau das brauche ich. Du hast mir doch letztens von der Ampel-Regel erzählt: Grün nutzen, Gelb prüfen, Rot den Fachmann fragen. Aber wie prüfe ich richtig, ohne jedes Mal ratlos dazustehen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dafür gibt es eine feste Routine in fünf Schritten. Schauen wir uns erst an, was oft schiefgeht. Typische Fehler sind erfundene Quellen, veraltete Fakten, eben diese selbstsichere Art bei Fehlern und manchmal auch ganz einfache Rechenfehler."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Erfundene Quellen? Macht die KI das absichtlich?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, sie hat keine Absicht, aber sie baut Sätze so zusammen, dass sie wahrscheinlich klingen. Manchmal erfindet sie eben Titel, Studien oder Links, die es in der Realität überhaupt nicht gibt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Verstehe. Und wie hilft mir jetzt die Prüf-Routine dabei?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der erste Schritt ist ganz einfach: Lassen Sie sich Behauptungen markieren. Bitten Sie die KI, alle überprüfbaren Tatsachen aus ihrer Antwort als nummerierte Liste aufzulisten und anzugeben, wie sicher sie sich ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ah, so sehe ich sofort, was ich überhaupt kontrollieren muss und muss nicht den ganzen Text durchsuchen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Der zweite Schritt: Verlangen Sie Quellen und öffnen Sie diese selbst. Fragen Sie nach einer Quelle mit Link, und prüfen Sie dann eigenhändig, ob die Seite existiert und ob dort wirklich das steht, was die KI behauptet."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein Link, der ins Leere führt, ist dann also ein klares Warnzeichen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Bevorzugen Sie da am besten immer Behörden, Fachverbände und etablierte Medien. Als dritten Schritt machen Sie eine Gegenprobe. Stellen Sie die Frage in einem neuen Chat anders oder fragen Sie ein zweites Modell."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Oder ich frage direkt: Was spricht gegen diese Aussage?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das ist eine hervorragende Frage für die KI. Der vierte Schritt betrifft das Rechnen. Lassen Sie sich jeden Rechenschritt zeigen und rechnen Sie im Kopf oder mit dem Taschenrechner grob selbst nach."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was ist der fünfte Schritt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die Risikostufe festlegen. Bei Rezeptideen reicht ein kurzer Blick. Bei Themen wie Gesundheit, Recht und Geld gilt aber: Die KI bereitet höchstens das Gespräch vor, entschieden wird mit Arzt, Anwältin, Bank oder Beratungsstelle."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ergibt Sinn. Wenn es um wichtige Dinge geht, muss ich eben besonders gründlich sein."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Nicht jede Antwort verdient die volle Routine, aber je höher das Risiko, desto mehr Schritte sollten Sie gehen. Und wenn Ihnen etwas komisch vorkommt, vertrauen Sie Ihrem Gefühl."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr guter Leitfaden. Gibt es dazu auch wieder einen Merksatz?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, merken Sie sich einfach: Markieren, Quellen selbst öffnen, Gegenprobe, nachrechnen – und je höher das Risiko, desto gründlicher."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie können unsere Zuhörerinnen und Zuhörer das jetzt am besten üben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie es aus! Nutzen Sie die Übung aus dem Kursmaterial: Kopieren Sie den dort angegebenen Text in Ihre KI-App, lesen Sie die Antwort, öffnen Sie mindestens zwei der genannten Quellen selbst und machen Sie die Gegenprobe in einem neuen Chat. Viel Erfolg dabei!"
+  }
+ ]
+}

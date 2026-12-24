@@ -1,0 +1,80 @@
+{
+ "lektion": "recherche-mit-ki",
+ "quelle": "1f670613b2",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen! Heute beschäftigen wir uns mit einem wichtigen Thema: Wie recherchieren wir mit einer KI und wie prüfen wir dabei die Quellen?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir! Eigentlich weiß eine KI doch schon unglaublich viel. Warum müssen wir denn überhaupt noch extra recherchieren oder im Web suchen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein Sprachmodell kennt nur das, womit es trainiert wurde, und dieses Wissen hat einen festen Stichtag. Aktuelle Informationen wie Nachrichten, Öffnungszeiten, Preise oder Gesetzesänderungen weiß es daher von sich aus nicht. Aus diesem Grund bieten die meisten Assistenten eine Websuche an: Die KI sucht im Internet, liest Seiten und fasst sie für Sie zusammen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das schaltet man dann einfach in der App ein, richtig? Und gibt es da Unterschiede bei der Art der Suche?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Je nach App heißt das zum Beispiel Suche oder Im Web suchen, und manchmal schaltet sie sich auch automatisch ein. Grundsätzlich gibt es zwei Stufen: Die normale Websuche ist schnell und eignet sich für eine konkrete Frage. Bei der Tiefenrecherche, manchmal Deep Research oder Ausführliche Recherche genannt, arbeitet die KI mehrere Minuten, liest viele Quellen und liefert einen ganzen Bericht mit Quellenangaben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wann nutze ich denn eine normale Suchmaschine und wann frage ich die KI?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Eine klassische Suchmaschine ist ideal, wenn Sie eine ganz bestimmte Seite ansteuern wollen, etwa einen Fahrplan, eine Behörde oder einen Shop. Die KI mit Websuche hilft dagegen, wenn Sie einen Überblick brauchen, Quellen zusammengeführt haben möchten oder die Frage eher wie ein Gespräch aufgebaut ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das heißt, die beiden schließen sich gar nicht aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Überhaupt nicht. Oft ist die KI der schnelle Einstieg und die Suchmaschine die Kontrolle. Denn eine Zusammenfassung der KI ist nicht die Originalquelle: Die KI gibt nur wieder, was sie verstanden hat, und das kann verkürzt oder sogar verdreht sein."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Worauf sollte ich also achten, wenn die KI mir ein Recherche-Ergebnis liefert?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Verlangen Sie immer Quellen und öffnen Sie die wichtigsten selbst. Schauen Sie nach: Gibt es die Seite wirklich, und steht dort tatsächlich, was die KI behauptet? Prüfen Sie auch das Datum, denn ein alter Artikel kann bei Preisen oder Regeln längst überholt sein. Achten Sie darauf, wer dahintersteckt, etwa eine Behörde, eine Verbraucherzentrale, ein Hersteller oder ein anonymer Blog. Bei wichtigen Dingen hilft eine Gegenprobe mit einer zweiten unabhängigen Quelle."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und woran erkenne ich schnell, dass eine Antwort auf wackeligem Boden steht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein Warnsignal ist es, wenn keine oder nur sehr allgemeine Quellen genannt werden, wie zum Beispiel Experten sagen. Verdächtig ist es auch, wenn Links ins Leere führen oder die Seite etwas ganz anderes behauptet. Auch sehr genaue Zahlen ohne Beleg oder Antworten, die viel zu glatt klingen, sollten Sie stutzig machen. Fragen Sie dann einfach nach: Woher genau stammt diese Angabe, und wie lautet die Stelle in der Quelle?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt einleuchtend. Wie formuliere ich denn am besten so eine Anfrage, damit die Recherche gelingt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Geben Sie der KI eine Struktur vor. Bitten Sie sie, im Web zu recherchieren und die Antwort zu gliedern, etwa in ein Kurzfazit, Vorteile, Nachteile, offene Fragen und Quellen mit Datum und Link. Weisen Sie die KI an, klar zwischen gesicherten Fakten und Einschätzungen zu trennen. Wenn sich Quellen widersprechen, soll sie beide Sichtweisen nennen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Mit so einer Gliederung erkennt man sofort, was wirklich belegt ist und wo noch Lücken sind."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Merken Sie sich für heute: Websuche macht die KI aktueller, aber nicht unfehlbar: Quellen verlangen, selbst öffnen, Datum prüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Probieren Sie das doch gleich aus: Überlegen Sie sich eine Frage, bei der Aktualität zählt, etwa zu einer Regelung, einem Produkt oder einer Veranstaltung. Schalten Sie die Websuche ein, fordern Sie eine gegliederte Antwort mit Quellen, und öffnen Sie danach mindestens zwei der Links zur Gegenprobe. Viel Erfolg dabei!"
+  }
+ ]
+}
