@@ -1,0 +1,72 @@
+{
+ "lektion": "skills-bauen",
+ "quelle": "a05ec98708",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu Lektion 36. Heute widmen wir uns der Frage, wie Sie Ihre Anweisungen dauerhaft für wiederkehrende Aufgaben festhalten können, anstatt sie jedes Mal neu zu tippen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das kenne ich gut. Man schreibt einen fantastischen Prompt, und beim nächsten Mal ist er im Chatverlauf verschwunden und ich bekomme ihn nicht mehr ganz so hin wie zuvor."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau da hilft ein Skill. Das ist ein gespeichertes, benanntes Anweisungspaket für genau eine Art von Aufgabe. Je nach verwendeter App heisst das Ganze Skill, eigener GPT, Gem, Projekt, Agent oder schlicht benutzerdefinierte Anweisung, aber das Prinzip bleibt überall exakt gleich."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie genau baue ich so einen Skill auf, damit die KI mich auch richtig versteht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein guter Skill braucht einen klaren Namen, der sofort verrät, worum es geht, zum Beispiel Protokoll aus Notizen. Dazu definieren Sie den Zweck, die erwarteten Eingaben, die nummerierten Arbeitsschritte und das gewünschte Ausgabeformat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Gibt es dabei Stolpersteine, auf die man achten sollte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unbedingt. Sehr wichtig sind Grenzen, also das, was der Skill niemals tun soll. Schreiben Sie klar dazu, wenn keine Zahlen erfunden oder bei Unklarheiten lieber nachgefragt werden soll. Ohne diese Grenzen füllt die KI Lücken allzu gerne mit eigenen Erfindungen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ergibt Sinn. Wie stelle ich denn fest, ob mein Skill auch wirklich zuverlässig arbeitet?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ind Sie ihn mit mindestens drei Testfällen prüfen. Dem Normalfall für die typische Eingabe, dem schwierigen Fall mit unvollständigen oder unordentlichen Daten und dem Grenzfall, den der Skill ablehnen oder bei dem er nachfragen soll."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn dabei etwas schiefgeht?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Dann ändern Sie immer nur eine einzige Sache an der Anweisung, damit Sie genau wissen, welche Änderung geholfen hat. Versehen Sie das Ganze zudem immer mit einer Versionszeile, damit Sie bei Verschlechterungen einfach einen Schritt zurückgehen können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Für die Technikfans unter uns gab es im Text ja noch einen Hinweis zu einer bestimmten Dateiendung, richtig?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig. In vielen Werkzeugen ist ein Skill eine einfache Textdatei namens SKILL.md. Im Kopf stehen der Name und eine kurze Beschreibung, damit die KI im Kontextfenster, also dem Arbeitsspeicher für das Gespräch, sparsam bleibt und den Rest erst bei Bedarf lädt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das hält die Arbeit mit vielen verschiedenen Skills wunderbar überschaubar."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Lassen Sie uns zum Abschluss den Merksatz dieser Lektion festhalten. Ein Skill ist eine benannte Anweisung mit Zweck, Eingaben, Schritten, Format und Grenzen, und wird erst nach drei Testfällen und mit Versionsstand verlässlich."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt nach einer sehr sauberen Arbeitsweise. Probieren Sie es am besten direkt einmal aus, indem Sie Ihre KI-App mit der in der Übung vorgeschlagenen Frage füttern und gemeinsam Ihren ersten eigenen Skill entwerfen."
+  }
+ ]
+}

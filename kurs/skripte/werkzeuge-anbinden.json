@@ -1,0 +1,72 @@
+{
+ "lektion": "werkzeuge-anbinden",
+ "quelle": "11c1fa6501",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo Anna! Schön, dass wir uns heute um das Thema Werkzeuge und Anbindungen kümmern. Ein Sprachmodell allein erzeugt ja nur Text, aber wie machen wir daraus ein System, das wirklich Dinge für uns tut?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Hallo Thomas! Genau das ist der entscheidende Schritt für alle, die über einfache Textabfragen hinausgehen wollen. Erst Werkzeuge auf Englisch Tools machen aus der KI ein System, das in Ihrem Kalender nachsehen, Dateien lesen oder im Web suchen kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie genau nutzt die KI diese Werkzeuge? Macht sie das alles ganz eigenständig im Hintergrund?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nicht ganz, und das ist auch gut so. Die KI führt das Werkzeug nicht selbst aus, sondern sie bittet darum. Sie gibt einen strukturierten Aufruf aus, zum Beispiel suche Termine, die App führt ihn aus und gibt das Ergebnis zurück, bevor die KI ihre Antwort formuliert."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt überschaubar. Aber jede App kocht da ihr eigenes Süppchen, oder? Gibt es da keine einheitlichen Standards?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Mittlerweile gibt es das Model Context Protocol, kurz MCP. Das ist ein offener Standard für Anbindungen zwischen KI-Anwendungen und Werkzeugen oder Datenquellen. Sie können sich das wie eine genormte Steckdose vorstellen, die den Anschluss in jeder kompatiblen Anwendung vereinfacht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Eine genormte Steckdose ist ein wunderbarer Vergleich. Worauf müssen Sie als Anwender bei diesen Steckdosen besonders achten, damit alles sicher bleibt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die goldene Regel lautet: Minimale Rechte. Geben Sie einer Anbindung immer nur die Rechte, die sie für den konkreten Zweck auch wirklich braucht. Fangen Sie am besten erst mit dem reinen Lesen an, bevor Sie Schreibrechte vergeben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das bedeutet also, der Kalenderzugriff zum reinen Anschauen genügt für den Anfang völlig. Schreibrechte kommen erst dazu, wenn das Lesen verlässlich funktioniert."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Begrenzen Sie auch den nötigen Bereich, also etwa nur einen einzelnen Ordner statt der gesamten Ablage. Und lassen Sie Mails oder Beiträge am besten immer erst als Entwurf anlegen, die Sie dann selbst abschicken."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das verhindert, dass ein kleines Missverständnis gleich an ein ganzes Dutzend Personen geht. Welche Sicherheitsvorkehrungen sollten Sie noch treffen, Anna?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Lassen Sie sich vor jeder Handlung mit Außenwirkung wie Senden, Löschen, Bezahlen oder Veröffentlichen immer um Bestätigung bitten. Prüfen Sie zudem die Protokolle, um zu sehen, welche Werkzeuge die KI aufgerufen hat, und nutzen Sie für den Start immer eine Testumgebung mit Beispieldaten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ein wichtiger Punkt ist ja auch die sogenannte Prompt Injection, wenn die KI fremde Inhalte liest und darin versteckte Anweisungen findet."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Wenn die KI eine Webseite oder Mail liest, könnten dort Manipulationen stehen. Genau deshalb helfen uns minimale Rechte und Freigaben so stark, denn was die KI nicht darf, kann auch eine eingeschleuste Anweisung nicht auslösen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das beruhigt mich sehr. Kommen wir zum Abschluss zu unserem Merksatz für Sie zu Hause."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Geben Sie Anbindungen nur die nötigsten Rechte, erst lesen, dann schreiben, verlangen Sie Freigaben, prüfen Sie Protokolle und testen Sie zuerst mit Testdaten. Probieren Sie doch einmal aus, einen eigenen Anbindungsplan für Ihr nächstes Vorhaben zu schreiben und die passenden Mindestrechte festzulegen. Viel Erfolg dabei!"
+  }
+ ]
+}

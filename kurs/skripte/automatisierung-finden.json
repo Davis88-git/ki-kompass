@@ -1,0 +1,60 @@
+{
+ "lektion": "automatisierung-finden",
+ "quelle": "6355548a75",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Hallo und herzlich willkommen zur heutigen Lektion. Wir beschäftigen uns mit der Frage, welche Aufgaben sich wirklich für eine Automatisierung lohnen und wo Sie Ihre Zeit besser investieren."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das kenne ich gut, Anna. Man neigt ja dazu, alles Mögliche automatisieren zu wollen, nur weil es machbar ist. Am Ende steckt man dann mehr Zeit in die Einrichtung als man jemals spart."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das ist der Punkt, Thomas. Bevor Sie als erfahrener Anwender etwas bauen, hilft eine nüchterne Auswahl anhand von drei Fragen. Bewerten Sie jeden Kandidaten mit Punkten von eins bis drei für Häufigkeit, Dauer und Risiko."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie genau funktioniert das mit dem Risiko? Das hat mich beim Lesen überrascht, weil es umgekehrt bewertet wird."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das stimmt. Ein Fehler in einem internen Entwurf ist unkritisch und bekommt drei Punkte. Ein Fehler in einer Rechnung oder einer Kundenzusage ist riskant und bekommt nur einen Punkt. Multiplizieren Sie die drei Werte miteinander, zeigt das Ergebnis überraschend klar, welcher Kandidat sich wirklich lohnt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt nach einer guten Methode, um das Bauchgefühl zu prüfen. Aber oft ist eine Aufgabe wie einen Newsletter schreiben ja ziemlich komplex. Wie gehe ich da vor?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Solche großen Aufgaben müssen Sie zuerst in Schritte zerlegen. Erst dann sehen Sie, welche Teilschritte sich gut an eine KI abgeben lassen, wie das Sammeln von Themen, und welche Urteilskraft verlangen, wie das Prüfen von Fakten."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und an dieser Stelle kommt sicher der Mensch ins Spiel, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig, das ist das Konzept Mensch im Loop. Das bedeutet, dass an definierten Stellen ein Mensch entscheidet, bevor es weitergeht. Eine gute Faustregel lautet: Die KI bereitet vor, Sie geben frei."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Worauf sollte ich denn achten, wenn ich merke, dass eine Aufgabe ein schlechter Kandidat für eine Automatisierung ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Achten Sie darauf, ob Sie die Aufgabe selbst überhaupt schon verstanden haben oder ob sich der Ablauf ständig ändert. Wenn die Prüfung am Ende genauso lange dauert wie die eigentliche Arbeit, lohnt sich der Aufwand kaum."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das leuchtet ein. Wie fange ich am besten an?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie die Übung aus. Notieren Sie drei wiederkehrende Aufgaben, nutzen Sie Ihre bevorzugte KI-App zur Bewertung und schauen Sie, welcher Kandidat gewinnt. Unser Merksatz für heute lautet: Automatisieren Sie, was häufig, zeitaufwendig und wenig riskant ist – und lassen Sie die KI vorbereiten, während Sie freigeben."
+  }
+ ]
+}

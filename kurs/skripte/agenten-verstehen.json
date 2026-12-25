@@ -1,0 +1,108 @@
+{
+ "lektion": "agenten-verstehen",
+ "quelle": "ed66c89dfc",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer Lektion über das Thema KI-Agenten verstehen. Heute schauen wir uns an, was ein Agent wirklich ist und wie Sie ihn sicher in Ihre Abläufe integrieren können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das Wort Agent hört man zurzeit ja gefühlt überall. Woran erkenne ich denn, ob ich es wirklich mit einem Agenten zu tun habe und nicht nur mit einem normalen Chat?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Gemeint ist ein KI-System, das nicht nur antwortet, sondern selbst Schritte ausführt, um ein Ziel zu erreichen. Wenn Sie die Bauteile verstehen, können Sie Versprechen dazu realistisch einschätzen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und aus welchen Bauteilen besteht so ein System im Kern?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das sind vier Bauteile. Erstens das Modell, also das Sprachmodell, das denkt und entscheidet. Zweitens Werkzeuge wie eine Suche, Dateizugriffe, Kalender oder E-Mail-Programme."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was kommt als Nächstes?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Drittens das Gedächtnis, bei dem alles Bisherige im Kontext steht, also in dem Text, den das Modell gerade vor sich hat. Manche Systeme speichern zusätzlich Notizen für spätere Läufe. Und viertens die Schleife."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie funktioniert diese Schleife genau?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Der Agent plant den nächsten Schritt, ruft ein Werkzeug auf, prüft das Ergebnis und wiederholt das so lange, bis das Ziel erreicht oder ein Abbruch ausgelöst ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wo genau liegt dann der Unterschied zu einem klassischen Chat oder einem Assistenten mit festen Anweisungen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Beim Chat fragen Sie und die KI antwortet, während jede Handlung bei Ihnen bleibt. Ein Assistent ist ein Chat mit festem Wissen, der aber nicht eigenständig handelt. Ein Agent dagegen erhält ein Ziel und arbeitet mehrere Schritte selbst ab."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Viele Apps nennen ja schon einen einfachen Chat mit Websuche einen Agenten. Worauf sollte ich da achten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Die Grenzen sind fließend. Fragen Sie deshalb immer: Was kann das System tatsächlich tun, ohne dass Sie zwischendurch bestätigen müssen?"
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das bringt uns wahrscheinlich direkt zum Thema Autonomie, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Es gibt drei Autonomiestufen. Erstens vorschlagen, wobei der Agent plant und Sie ausführen. Zweitens nach Freigabe handeln, wo er alles vorbereitet und vor jeder wirksamen Handlung nachfragt. Und drittens selbstständig, wo er ohne Rückfrage agiert."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Sie würden mir sicher raten, erst mal ganz unten anzufangen, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Beginnen Sie auf der untersten Stufe und steigen Sie erst auf, wenn Ergebnisse über viele Läufe verlässlich waren. Für Handlungen mit Außenwirkung bleibt die Freigabe immer sinnvoll."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Welche typischen Fehler lauern denn, wenn ich so einen Agenten einsetze?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Häufig sind es Endlosschleifen, bei denen der Agent denselben erfolglosen Schritt wiederholt. Setzen Sie daher immer eine Obergrenze für Schritte. Auch falsche Annahmen sind ein Risiko, weil ein früher Irrtum alle Folgeschritte beeinflusst."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und brauche ich für jede Aufgabe überhaupt zwingend einen Agenten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein. Ist der Weg immer gleich, genügt ein fester Workflow oder ein Skill. Ein Agent lohnt sich nur, wenn der Weg vom Zwischenergebnis abhängt und das System suchen, vergleichen und entscheiden muss."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was sollte ich einem Agenten bei einem Auftrag unbedingt mitgeben?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein klares Ziel mit erkennbarem Ende, erlaubte Werkzeuge, verbotene Handlungen sowie eine Obergrenze für Schritte oder Zeit. Fordern Sie zudem Zwischenberichte an, damit Sie nachvollziehen können, was passiert ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt nach einer spannenden Ergänzung für die tägliche Arbeit."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das ist es. Merken Sie sich bitte: Ein Agent ist Modell plus Werkzeuge, Gedächtnis und Schleife. Starten Sie mit Vorschlägen und Freigaben, und nutzen Sie ihn nur, wenn ein fester Ablauf nicht reicht. Probieren Sie die Übung am besten gleich in Ihrer bevorzugten KI-App aus."
+  }
+ ]
+}
