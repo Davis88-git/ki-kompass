@@ -1,0 +1,84 @@
+{
+ "lektion": "tokens-und-kontext",
+ "quelle": "ea40826ae4",
+ "modell": "gemini-3.8-flash",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Guten Tag und herzlich willkommen zu unserer heutigen Lektion. Wir beschäftigen uns mit einem Thema, das für Ihre tägliche Arbeit mit KI grundlegend ist: Tokens und das Kontextfenster, also das eigentliche Arbeitsgedächtnis eines Sprachmodells."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Hallo auch von mir. Wer viel mit KI arbeitet, kennt dieses Phänomen: Man führt einen längeren Chat, und plötzlich scheint das Modell frühere Anweisungen zu vergessen oder wird spürbar langsamer. Liegt das an diesen beiden Begriffen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau daran liegt es. Beginnen wir mit den Tokens. Ein Sprachmodell liest Texte nicht in Buchstaben oder ganzen Wörtern, sondern in Tokens, also in kleinen Textbausteinen. Ein kurzes deutsches Wort wie „und“ ist meist ein einzelner Token, während lange Wörter wie „Datenschutzgrundverordnung“ in mehrere Teile zerlegt werden. Auch Satzzeichen und Leerzeichen zählen dazu."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das bedeutet also, dass alles, was wir hineingeben, in dieser Einheit gerechnet wird?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig. Ihre Eingaben, hochgeladene Dateien, die Anweisungen im Hintergrund und auch die Antworten der KI, alles wird in Tokens gemessen. Und hier kommt der Schreibtisch ins Spiel, das sogenannte Kontextfenster. Das Kontextfenster bezeichnet die maximale Menge an Tokens, die ein Modell bei einer Antwort gleichzeitig vor Augen haben kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man kann sich das Kontextfenster also wie die Arbeitsfläche eines Schreibtisches vorstellen. Was darauf liegt, kann die KI nutzen, und was herunterfällt, existiert für sie nicht mehr."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein sehr passendes Bild. Wichtig ist dabei zu verstehen, wie ein Chat technisch abläuft. Die KI hat kein fortlaufendes Gedächtnis wie ein Mensch. Bei jeder neuen Nachricht wird der gesamte bisherige Verlauf als wachsender Papierstapel erneut komplett auf den Schreibtisch gelegt und von vorne bis hinten gelesen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und je länger der Chat wird, desto höher wird dieser Stapel. Was passiert dann genau, wenn der Schreibtisch voll ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ist die Grenze des Fensters erreicht, fallen ältere Teile heraus oder werden gekürzt. Das betrifft oft genau die ersten, grundlegenden Anweisungen, die Sie zu Beginn gegeben haben. Aber schon vor dieser Grenze bemerken Sie oft einen sogenannten Drift: Das Modell verliert die Linie, beachtet frühe Vorgaben weniger, vergisst Details in der Mitte oder übernimmt frühere Irrtümer plötzlich als angebliche Tatsachen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Dazu kommt vermutlich auch noch die Rechenzeit, oder? Denn ein riesiger Stapel braucht ja länger zum Lesen."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ganz genau. Längere Eingaben erfordern mehr Rechenaufwand. Die Antworten kommen spürbar langsamer, und bei Abrechnung nach Tokens steigen auch die Kosten. Der Rechenaufwand wächst mit der Länge des Kontexts. Deshalb sind zwischengespeicherte, gleichbleibende Anweisungen am Anfang oft günstiger als ständig wechselnder Text."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was ist also die beste Strategie für die Praxis?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Unsere klare Faustregel lautet: ein Chat pro Aufgabe. Sobald der Assistent beginnt, sich zu widersprechen, Anweisungen zu ignorieren oder sich zu wiederholen, ist ein Neustart meist deutlich schneller als mühsames Nachkorrigieren. Bitten Sie das Modell am Ende einfach um eine Übergabenotiz mit dem Ziel, getroffenen Entscheidungen, wichtigen Fakten und offenen Punkten. Diese prüfen Sie kurz und starten damit einen völlig frischen Chat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das spart Ballast und nimmt nur das Wesentliche mit. Du wolltest außerdem noch etwas zur Zufälligkeit und zur Modellwahl sagen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja. Welches Token als nächstes gewählt wird, ist nicht starr vorgegeben. Über eine Einstellung namens Temperatur lässt sich steuern, wie wahrscheinlich die gewählten Tokens sein müssen. Eine niedrige Temperatur sorgt für gleichmäßige, sachliche Antworten, eine hohe Temperatur für mehr Vielfalt und Überraschung. Nicht jede App lässt Sie das allerdings manuell einstellen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und bei den Modellen selbst wählt man je nach Aufgabe?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Kleine, schnelle Modelle reichen völlig für Zusammenfassungen, Sortieren oder Umformulierungen. Große Modelle lohnen sich für knifflige Analysen und lange Dokumente. Sogenannte Denk-Modelle erzeugen sogar Zwischenschritte aus Überlegungen vor der Antwort. Das hilft bei komplexer Logik, kostet aber zusätzliche Zeit und Tokens."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Halten wir zum Schluss den Merksatz dieser Lektion fest: Ein Chat ist ein Stapel, der bei jeder Nachricht komplett neu gelesen wird: Je länger er wird, desto eher geht die Linie verloren – lassen Sie zusammenfassen und starten Sie neu."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie das doch gleich in Ihrer gewohnten KI-App aus. Nehmen Sie einen längeren Chat, lassen Sie sich eine gegliederte Übergabenotiz erstellen und setzen Sie Ihre Arbeit in einem frischen Fenster fort. Sie werden sehen, wie präzise der Assistent sofort wieder reagiert. Viel Erfolg dabei!"
+  }
+ ]
+}

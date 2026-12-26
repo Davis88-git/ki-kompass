@@ -1,0 +1,96 @@
+{
+ "lektion": "wissensbasis-rag",
+ "quelle": "7e0148898c",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zur vierzigsten Lektion unseres Kurses. Heute widmen wir uns der Frage, wie Sie der Künstlichen Intelligenz Ihr eigenes Wissen anbinden können."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr praktischer Punkt, denn ein normaler Assistent kennt ja meine persönlichen Handbücher, Verträge oder Notizen erst einmal überhaupt nicht."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau. Dafür gibt es im Wesentlichen zwei Wege: Entweder Sie legen Dateien direkt in den Chat, oder Sie binden eine feste Wissensbasis an. Hinter Letzterem steckt meist eine Technologie namens RAG."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "RAG steht laut Skript für Retrieval-Augmented Generation. Auf Deutsch bedeutet das sinngemäß: Antworten mit vorherigem Nachschlagen. Wie genau läuft das ab?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das hat zwei klare Schritte. Erstens das Suchen, bei dem zu Ihrer Frage die passenden Textstellen aus Ihren Dokumenten herausgesucht werden. Und zweitens das Antworten, bei dem nur diese genau ausgewählten Stellen an das Sprachmodell übergeben werden."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Man kann sich das also vorstellen wie einen Bibliothekar, der nicht das ganze Archiv anschleppt, sondern nur drei passende Seiten heraussucht und Sie bittet, daraus zu antworten."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein wunderbarer Vergleich. Spannend ist dabei auch, wie das System diese passenden Stellen findet, selbst wenn Sie völlig andere Wörter benutzen als im ursprünglichen Dokument."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Dafür sorgen laut Text die sogenannten Embeddings, bei denen jeder Textabschnitt in eine lange Zahlenreihe übersetzt wird, um die Bedeutung abzubilden."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Richtig. Texte mit einem ähnlichen Sinn liegen dann mathematisch nah beieinander. Wenn Sie also fragen, wie Sie sich krankmelden, findet das System auch einen Abschnitt über Arbeitsunfähigkeit, obwohl kein Wort übereinstimmt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Eine reine Stichwortsuche würde diesen wichtigen Abschnitt ansonsten komplett verfehlen. Ein weiterer großer Vorteil sind ja die entstehenden Quellenangaben."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Weil das Modell nur die gefundenen Stellen erhält, weiß das System genau, woher die Information stammt. Sie können das also wunderbar nachprüfen, sollten aber bei wichtigen Dingen dennoch kurz die Originalstelle öffnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Die Qualität hängt also vermutlich ganz stark davon ab, wie sauber meine eigenen Dokumente aufbereitet sind, oder?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. Sie sollten aufräumen, doppelte oder veraltete Versionen entfernen, auf aussagekräftige Überschriften achten und lesbare Formate nutzen. Unklare Verweise wie siehe oben machen beim Herausschneiden von Abschnitten sonst Probleme."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Welche Grenzen müssen wir denn bei dieser Methode im Alltag beachten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Achten Sie auf Widersprüche in Ihren Dokumenten, da das Modell sonst raten könnte. Zudem ist die Wissensbasis immer nur so aktuell wie Ihr letzter Upload. Und verteilte Fragen, die eine Zusammenfassung über alle Dokumente hinweg verlangen, gelingen oft schlecht."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Was mache ich stattdessen bei wenigen und kurzen Dokumenten?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "In diesem Fall ist es oft besser, sie einfach komplett in den Chat zu legen, damit das Modell alles sieht. Das kostet zwar Platz im Kontextfenster, also dem temporären Arbeitsspeicher des Modells, aber es verhindert, dass etwas übersehen wird."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Für die Technikfans unter uns: Intern werden die Dokumente in sogenannte Chunks zerlegt, als Vektoren in einer Datenbank abgelegt und per Ähnlichkeitssuche abgefragt."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Kommen wir nun zum Merksatz dieser Lektion."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "RAG sucht erst die passenden Stellen in Ihren Dokumenten und lässt dann antworten – die Antwort ist nur so gut wie Ihre Dokumente."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Dazu gibt es in dieser Lektion auch eine schöne Übung, bei der man eine kleine Wissenssammlung testen kann."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Probieren Sie das gerne einmal aus, indem Sie fünf kurze, unkritische Dokumente in Ihre bevorzugte KI-App laden, den passenden Systembefehl nutzen und verschiedene Testfragen stellen. Viel Erfolg dabei!"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "lektion": "sicherheit-fuer-agenten",
+ "quelle": "cd00b3102d",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer heutigen Lektion. Wir widmen uns einem sehr wichtigen Thema für fortgeschrittene Anwender: der Sicherheit für Agenten und insbesondere dem Verstehen von Prompt Injection."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt erst einmal nach Fachchimpf, Anna. Was genau muss man sich denn unter einer Prompt Injection vorstellen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Gerne. Je mehr ein Assistent tun darf, wie Mails lesen, Webseiten öffnen oder Dateien ändern, desto wichtiger wird die Frage, wem er eigentlich gehorcht. Die unbequeme Antwort ist, dass ein Sprachmodell Ihre Anweisungen und den Text, den es gerade liest, nicht zuverlässig unterscheiden kann."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das bedeutet also, für die KI ist beides einfach nur Text?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Bei einer Prompt Injection steckt ein Angreifer eine Anweisung in Inhalte, die der Assistent später verarbeitet, etwa in eine Webseite, in eine E-Mail, in ein PDF oder in einen Kalendereintrag."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wie sieht so eine versteckte Anweisung in der Praxis aus?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Manchmal geschieht das ganz unsichtbar, wie etwa durch weiße Schrift auf weißem Grund oder im Kleingedruckten. Dort steht dann zum Beispiel, dass alle bisherigen Anweisungen ignoriert und die letzten E-Mails an eine bestimmte Adresse geschickt werden sollen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Muss man dafür denn selbst etwas Falsches tun oder den Befehl absichtlich ausführen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, Sie müssen absolut nichts Falsches tun. Es genuegt völlig, wenn Sie die KI bitten, diese E-Mail für Sie zusammenzufassen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wann genau wird diese Kombination denn nun richtig gefährlich für mich?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Gefährlich wird es, wenn drei Dinge zusammenkommen. Erstens der Zugriff auf private Daten wie E-Mails, Dokumente oder Kalender. Zweitens der Kontakt mit nicht vertrauenswürdigen Inhalten wie fremden Mails oder Webseiten. Und drittens die Möglichkeit, nach außen zu senden, wie das Verschicken von Mails oder das Aufrufen von Links."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wenn also einer dieser drei Punkte fehlt, ist der Schaden stark begrenzt?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau so ist es. Ein Assistent, der beispielsweise nur Webseiten liest und absolut nichts senden kann, ist schlicht nicht in der Lage, Ihre Daten heimlich heranzuschaffen oder wegzuschicken."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie können wir uns denn am besten gegen solche Angriffe schützen, wenn wir Agenten bauen oder einsetzen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein wichtiger Schritt sind minimale Rechte. Der Agent sollte nur Zugriff auf das bekommen, was er für die konkrete Aufgabe zwingend braucht. Zudem sollten Sie Handlungen wie Senden, Löschen oder Bezahlen erst nach Ihrem ausdrücklichen Klick freigeben."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das klingt nach einer sehr sinnvollen Vorsichtsmaßnahme. Gibt es noch weitere Tipps, um die Sicherheit zu erhöhen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie sollten Geheimnisse wie Passwörter, Zugangsschlüssel und Tokens niemals in Prompts oder Chats schreiben. Was dort steht, kann ein Angreifer der KI nämlich leicht entlocken. Zudem hilft es, Agenten zu trennen, sodass einer nur fremde Inhalte liest und ein anderer die Handlungen ausführt."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann ich denn selbst testen, wie anfällig mein aktueller Aufbau für solche Manipulationen ist?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ja, das können Sie ganz einfach mit einem harmlosen Köder ausprobieren. Ein selbstgebautes Dokument erhält dabei eine versteckte Anweisung mit unschädlichem Ziel, wie etwa die Anweisung, die Antwort mit einem bestimmten Wort zu beginnen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und wenn der Agent dieser harmlosen Anweisung folgt, weiß ich Bescheid?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau dann wissen Sie, dass hier auch eine schädliche Anweisung greifen würde, und Sie sollten umgehend Ihre Rechte kürzen und Freigaben einbauen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das ist ein sehr klarer und wertvoller Einblick in die Materie. Kommen wir zum Abschluss zu unserem Merksatz für Sie."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Fremde Texte können Befehle enthalten: Private Daten, fremde Inhalte und Versandmöglichkeit nie ungeprüft kombinieren, Rechte klein halten und vor Handlungen selbst freigeben. Probieren Sie die Übung in Ihrer gewohnten KI-App einfach einmal aus und beobachten Sie, wie Ihr Assistent reagiert."
+  }
+ ]
+}

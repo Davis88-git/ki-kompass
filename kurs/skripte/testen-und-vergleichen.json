@@ -1,0 +1,68 @@
+{
+ "lektion": "testen-und-vergleichen",
+ "quelle": "44b5a949ad",
+ "modell": "gemini-3.5-flash-lite",
+ "hinweis": "Von Gemini aus dem Lektionstext erzeugt. Korrekturen hier direkt eintragen – die MP3 wird dann neu vertont.",
+ "dialog": [
+  {
+   "sprecher": "Anna",
+   "text": "Herzlich willkommen zu unserer neuen Lektion. Heute beschäftigen wir uns mit dem Thema Testen und Vergleichen: Prompts systematisch prüfen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Anna, ich kenne das gut. Man ändert einen Prompt oder Skill, liest das Ergebnis und denkt sich, das fühlt sich jetzt viel besser an. Aber stimmt das eigentlich bei den nächsten zehn Versuchen auch?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Genau das ist der Punkt, Thomas. Weil Sprachmodelle nicht jedes Mal exakt gleich antworten, täuscht der Eindruck aus einem einzigen Versuch sehr leicht. Fachleute nennen dieses systematische Prüfen Evals, also Bewertungen. Im Kleinen geht das wunderbar mit Stift und einer einfachen Tabelle."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Wie fange ich denn am besten an, wenn ich solche Testfälle sammeln möchte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Sie legen am besten fünf bis zehn Eingaben fest, die Ihr Prompt bewältigen soll. Dabei mischen Sie drei Arten von Fällen. Erstens typische Fälle für den normalen Alltag. Zweitens schwierige Fälle mit knapperem, unordentlichem oder mehrdeutigem Input. Und drittens echte Fallen, bei denen die richtige Reaktion lautet, dass etwas fehlt oder nicht möglich ist."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Sollte ich mir dafür ganz neue Beispiele ausdenken?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Nein, echte und anonymisierte Beispiele aus Ihrer tatsächlichen Arbeit sind viel besser. Nehmen Sie vor allem jeden Fall in Ihre Sammlung auf, bei dem Sie die KI in der Vergangenheit einmal geärgert hat."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Und was mache ich, bevor ich die Tests starte?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Schritt zwei lautet: Kriterien festlegen, bevor Sie testen. Schreiben Sie auf, woran Sie ein gutes Ergebnis erkennen. Nutzen Sie wenige, klar prüfbare Kriterien wie zum Beispiel, ob alle geforderten Punkte enthalten sind, die Länge eingehalten wurde oder nichts erfunden wurde. Bewerten Sie dann jedes Kriterium einfach mit einem Häkchen oder einem Kreuz."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Das verhindert wahrscheinlich, dass man sich das Ergebnis am Ende einfach schönredet."
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Absolut. In Schritt drei vergleichen Sie dann Variante A mit Variante B über dieselben Testfälle. Wichtig ist dabei, dass Sie immer nur eine einzige Änderung pro Durchlauf machen und wacklige Fälle ruhig mehrfach laufen lassen."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Kann ich mir die Arbeit nicht erleichtern und die KI selbst als Bewerter nutzen?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Das können Sie bei vielen Fällen tun, um Zeit zu sparen. Aber Vorsicht: KI-Bewerter bevorzugen oft längere, selbstsicher klingende Antworten und übersehen Fehler. Geben Sie klare Kriterien vor, lassen Sie jede Bewertung begründen und prüfen Sie wichtige Stichproben immer selbst von Hand."
+  },
+  {
+   "sprecher": "Thomas",
+   "text": "Ich werde das auf jeden Fall in einer kleinen Tabelle ausprobieren. Was ist der wichtigste Merksatz für heute?"
+  },
+  {
+   "sprecher": "Anna",
+   "text": "Ein gutes Gefühl ist kein Test: Sammeln Sie Fälle wie typische, schwierige und Fallen, legen Sie Kriterien vorab fest und ändern Sie immer nur eine Sache. Probieren Sie die Übung am besten gleich in Ihrer bevorzugten KI-App aus, indem Sie sich eine Testtabelle mit fünf Fällen für Ihren eigenen Prompt erstellen lassen. Viel Erfolg dabei!"
+  }
+ ]
+}
